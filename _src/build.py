@@ -15,6 +15,7 @@ Tokens you can use inside page content:
 The builder writes <path>/index.html for every page, plus sitemap.xml.
 Shared parts live in _src/partials (sprite, header, footer).
 """
+import hashlib
 import html
 import json
 import re
@@ -27,14 +28,14 @@ SITE = 'https://nehalogistics.com'
 TODAY = date.today().isoformat()
 
 BUSINESS = {
-    "@type": "MovingCompany",
+    "@type": "LocalBusiness",
     "@id": SITE + "/#business",
-    "name": "Neha Logistics Packers and Movers",
-    "alternateName": "Neha Logistics",
+    "name": "Neha Logistics",
     "url": SITE + "/",
     "logo": SITE + "/assets/img/icon-512.png",
-    "image": [SITE + "/assets/img/og-image.jpg", SITE + "/assets/img/hero-truck-kalyan-movers-1400.webp"],
-    "description": "Neha Logistics is a Kalyan-based packers and movers company offering household shifting, office relocation, car and bike transport, warehousing and intercity moving from Mumbai to cities across India.",
+    "image": [SITE + "/assets/img/og-image.jpg", SITE + "/assets/img/neha-logistics-truck-mumbai-1400.webp"],
+    "description": "Neha Logistics is a Kalyan-based goods transport and logistics company offering full truck load and part load transport, tempo and truck hire, car and bike transport and warehousing across Mumbai, Navi Mumbai and Thane, and from Mumbai to cities across India.",
+    "knowsAbout": ["Goods transport", "Logistics", "Full truck load transport", "Part load transport", "Tempo service", "Car transport", "Bike transport", "Warehousing"],
     "telephone": "+91-9203209423",
     "email": "nehalogisticpackersandmovers@gmail.com",
     "priceRange": "₹₹",
@@ -52,13 +53,15 @@ BUSINESS = {
         {"@type": "ContactPoint", "telephone": "+91-9203209423", "contactType": "customer service", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]},
         {"@type": "ContactPoint", "telephone": "+91-8828785358", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]}
     ],
-    "areaServed": [{"@type": "City", "name": n} for n in ["Kalyan", "Dombivli", "Badlapur", "Thane", "Mumbai", "Navi Mumbai", "Panvel"]] + [{"@type": "Country", "name": "India"}],
+    "areaServed": [{"@type": "City", "name": n} for n in ["Mumbai", "Navi Mumbai", "Thane", "Kalyan", "Dombivli", "Badlapur", "Panvel"]] + [{"@type": "Country", "name": "India"}],
     "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Packing and Moving Services",
+        "name": "Transport and Logistics Services",
         "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in [
-            "Home Shifting in Kalyan", "Office Relocation", "Car Transport Services", "Bike Transport Services",
-            "Warehouse and Storage", "Packing and Unpacking", "Intercity Relocation from Mumbai"]]
+            "Goods Transport and Logistics Services in Mumbai", "Transport Services in Navi Mumbai",
+            "Full Truck Load Transport", "Part Load Transport", "Tempo and Truck on Hire",
+            "Car Transport Services", "Bike Transport Services", "Warehouse and Storage",
+            "Intercity Goods Transport from Mumbai"]]
     }
 }
 
@@ -78,14 +81,14 @@ BASE = """<!doctype html>
 <!-- Open Graph / social -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_IN">
-<meta property="og:site_name" content="Neha Logistics Packers and Movers">
+<meta property="og:site_name" content="Neha Logistics">
 <meta property="og:title" content="{{og_title}}">
 <meta property="og:description" content="{{description}}">
 <meta property="og:url" content="{{canonical}}">
 <meta property="og:image" content="{{site}}/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Neha Logistics packers and movers truck in Kalyan">
+<meta property="og:image:alt" content="Neha Logistics truck for goods transport and logistics in Mumbai">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{og_title}}">
 <meta name="twitter:description" content="{{description}}">
@@ -101,7 +104,7 @@ BASE = """<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {{head_extra}}
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v={{css_v}}">
 <script>document.documentElement.classList.add('js');</script>
 
 <!-- Structured data -->
@@ -117,10 +120,15 @@ BASE = """<!doctype html>
 </main>
 
 {{footer}}
-<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/main.js?v={{js_v}}" defer></script>
 </body>
 </html>
 """
+
+
+def asset_version(rel):
+    """Short content hash, so browsers re-download CSS/JS whenever the file changes."""
+    return hashlib.md5((ROOT / rel).read_bytes()).hexdigest()[:8]
 
 
 def read(p):
@@ -192,7 +200,7 @@ def schema_for(meta):
     url = SITE + meta['path']
     graph = [BUSINESS, {
         "@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/",
-        "name": "Neha Logistics Packers and Movers", "inLanguage": "en-IN",
+        "name": "Neha Logistics", "inLanguage": "en-IN",
         "publisher": {"@id": SITE + "/#business"}
     }]
     page = {
@@ -289,6 +297,8 @@ def build():
             '{{header}}': hdr,
             '{{footer}}': ftr,
             '{{content}}': content,
+            '{{css_v}}': asset_version('assets/css/style.css'),
+            '{{js_v}}': asset_version('assets/js/main.js'),
         }
         for k, v in reps.items():
             page_html = page_html.replace(k, v)

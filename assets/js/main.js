@@ -137,7 +137,9 @@
   /* ---------- Scroll-driven bits (header, progress, statement, hero parallax) ---------- */
   var header = document.getElementById('siteHeader');
   var hero = document.querySelector('.hero');
-  var heroInner = document.querySelector('.hero-inner');
+  // Parallax on the copy only; the lead form stays put.
+  var heroInner = document.querySelector('.hero-copy');
+  var wideMq = window.matchMedia('(min-width: 1081px)');
   var ticking = false;
   function onScroll() {
     ticking = false;
@@ -146,11 +148,14 @@
     document.documentElement.style.setProperty('--p', docH > 0 ? (y / docH).toFixed(4) : 0);
     header.classList.toggle('is-scrolled', y > 10);
 
-    if (!reduce && hero && heroInner) {
+    if (!reduce && hero && heroInner && !wideMq.matches) {
+      heroInner.style.translate = ''; heroInner.style.opacity = '';
+    } else if (!reduce && hero && heroInner) {
       var h = hero.offsetHeight;
       if (y < h) {
         var p = y / h;
-        heroInner.style.transform = 'translate3d(0,' + (p * 120).toFixed(1) + 'px,0)';
+        var shift = '0 ' + (p * 110).toFixed(1) + 'px';
+        heroInner.style.translate = shift;
         heroInner.style.opacity = String(Math.max(0, 1 - p * 1.4));
       }
     }
@@ -237,17 +242,17 @@
     var p = v.split('-');
     return p.length === 3 ? p[2] + '-' + p[1] + '-' + p[0] : v;
   }
-  var form = document.getElementById('quoteForm');
-  var msgEl = document.getElementById('formMsg');
-  var dateInput = document.getElementById('qDate');
-  if (dateInput) {
-    var t = new Date();
-    dateInput.min = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
-  }
-  if (form) {
+  // Every quote form (hero card, home quote section, contact page) shares one handler.
+  // Fields used: name, phone, from, to, size (required) and date, msg (optional).
+  function bindQuoteForm(form) {
+    var f = form.elements;
+    var msgEl = form.querySelector('.form-msg');
+    if (f.date) {
+      var t = new Date();
+      f.date.min = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var f = form.elements;
       var name = f.name.value.trim();
       var phone = f.phone.value.replace(/\D/g, '');
       var from = f.from.value.trim();
@@ -256,8 +261,8 @@
       [f.name, f.phone, f.from, f.to].forEach(function (el) { el.classList.remove('is-invalid'); });
       if (!name) { errors.push('your name'); f.name.classList.add('is-invalid'); }
       if (!/^[6-9]\d{9}$/.test(phone)) { errors.push('a valid 10-digit mobile number'); f.phone.classList.add('is-invalid'); }
-      if (!from) { errors.push('moving from'); f.from.classList.add('is-invalid'); }
-      if (!to) { errors.push('moving to'); f.to.classList.add('is-invalid'); }
+      if (!from) { errors.push('pickup location'); f.from.classList.add('is-invalid'); }
+      if (!to) { errors.push('delivery location'); f.to.classList.add('is-invalid'); }
       if (errors.length) {
         msgEl.textContent = 'Please add ' + errors.join(', ') + '.';
         msgEl.classList.add('is-error');
@@ -265,12 +270,14 @@
       }
       msgEl.classList.remove('is-error');
       msgEl.textContent = 'Opening WhatsApp… If it does not open, call us on 92032 09423.';
-      openWhatsApp('Hi Neha Logistics, I need a shifting quote.\nName: ' + name + '\nMobile: ' + phone +
-        '\nFrom: ' + from + '\nTo: ' + to + '\nMoving: ' + f.size.value + '\nDate: ' + formatDate(f.date.value) +
-        (f.msg.value.trim() ? '\nNotes: ' + f.msg.value.trim() : ''));
+      var notes = f.msg && f.msg.value.trim();
+      openWhatsApp('Hi Neha Logistics, I need a transport quote.\nName: ' + name + '\nMobile: ' + phone +
+        '\nFrom: ' + from + '\nTo: ' + to + '\nGoods: ' + f.size.value +
+        '\nDate: ' + formatDate(f.date ? f.date.value : '') + (notes ? '\nNotes: ' + notes : ''));
     });
-    form.phone.addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 10); });
+    f.phone.addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 10); });
   }
+  document.querySelectorAll('form[data-quote-form]').forEach(bindQuoteForm);
 
   var footerForm = document.getElementById('footerForm');
   if (footerForm) {
@@ -281,7 +288,7 @@
       var v = fPhone.value.replace(/\D/g, '');
       if (!/^[6-9]\d{9}$/.test(v)) { fPhone.focus(); fPhone.style.borderColor = '#E8323C'; return; }
       fPhone.style.borderColor = '';
-      openWhatsApp('Hi Neha Logistics, please call me back about shifting. My number: ' + v);
+      openWhatsApp('Hi Neha Logistics, please call me back about a transport booking. My number: ' + v);
     });
   }
 

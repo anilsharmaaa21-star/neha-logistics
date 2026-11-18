@@ -2,7 +2,9 @@
 
 Single source of truth for this project: business facts, SEO plan, page plan, design system, how to build, and status. **Read this first in every new session and update the status table when work is done.**
 
-_Last updated: 17 November 2026_
+_Last updated: 18 November 2026_
+
+> **18 Nov 2026 – repositioned.** The client is **not** a packers & movers company; they do the **logistics/transport part only** (vehicle + driver + delivery, no packing). The whole site was rewritten to "goods transport & logistics". Never show in-home packing, sofa wrapping, families unpacking, bubble-wrapping, or trucks lettered "Packers & Movers". Old images are in `_archive/img-packers-movers/`.
 
 ---
 
@@ -10,25 +12,27 @@ _Last updated: 17 November 2026_
 
 | Item | Value |
 |---|---|
-| Business | Neha Logistics Packers and Movers |
+| Business | Neha Logistics (brand used on site; sheet/email say "Neha Logistics Packers and Movers") |
 | Domain | nehalogistics.com (canonical: `https://nehalogistics.com/`, non-www) |
 | Address | Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306 (Kalyan East) |
 | Phones | +91 92032 09423 (main, also WhatsApp), +91 88287 85358 |
 | Email | nehalogisticpackersandmovers@gmail.com |
-| Services | Home shifting, office relocation, car transport, bike transport, warehouse & storage, packing & unpacking, intercity moving |
+| Services (site, since 18 Nov) | Full truck load (FTL), part load (PTL), tempo & truck on hire, car transport, bike transport, warehouse & storage, intercity goods transport from Mumbai. **No packing / unpacking.** |
 
-**Still to confirm with the owner:** WhatsApp number, "Kalyan East" locality, building spelling (sheet says "Dharshan", site uses "Darshan"), opening hours ("7 days"), payment modes (cash/UPI/bank transfer), real customer reviews, real price ranges, transit times, founding year/founder story, cancellation windows and refund %, claim window, social media links, Google Business Profile link (for an exact map pin).
+**Still to confirm with the owner:** whether "Packers and Movers" is part of the registered name (site now says just "Neha Logistics"), vehicle types they run or arrange (site says mini tempo, pickup, 14/19 ft trucks, up to 32 ft containers), the vehicle-based price table on the home page (invented indicative ranges), whether they offer loading/unloading labour (site says "tell us while booking"), LR issued on every consignment (site says yes), WhatsApp number, "Kalyan East" locality, building spelling (sheet says "Dharshan", site uses "Darshan"), opening hours ("7 days"), payment modes (cash/UPI/bank transfer), real customer reviews, real price ranges, transit times, founding year/founder story, cancellation windows and refund %, claim window, social media links, Google Business Profile link (for an exact map pin).
 
 ---
 
 ## 2. SEO strategy
 
-- **Primary keyword:** packers and movers in Kalyan → targeted by the **home page** (`/`).
-- **Long-tail on home:** Kalyan West / Kalyan East, best packers and movers in Kalyan, house/home shifting in Kalyan, packers and movers Kalyan charges, bike transport services in Kalyan, Mumbai to [city].
-- **City pages** target "packers and movers in [locality]".
-- **Route pages** target "packers and movers Mumbai to [city]".
-- Keyword source: Google autocomplete (Semrush had no API units on 17 Nov 2026).
-- Every page: unique title (≤60 chars), meta description (≤160), one H1, breadcrumbs, JSON-LD (MovingCompany + WebPage type + BreadcrumbList + FAQPage built automatically from on-page FAQs).
+- **Home primary (Mumbai, rich long-tail):** **goods transport and logistics services in Mumbai** → title, H1, about/services/pricing/FAQ/guide headings. Covers the autocomplete heads "goods transport services in mumbai", "logistics services in mumbai", "transport services in mumbai".
+- **Home secondary (Navi Mumbai):** **transport services in Navi Mumbai** → in the title ("… Mumbai & Navi Mumbai"), meta description, areas H2 + H3 card, an FAQ and a guide H3. Do **not** build a separate Navi Mumbai hub page targeting the same phrase (would cannibalise the home page); Navi Mumbai locality pages should link up to home.
+- **Supporting long-tails on home:** goods transport charges in Mumbai, full truck load / part load transport, tempo service in Mumbai, car & bike transport, goods transport from Mumbai to [city], transport services in Kalyan/Thane.
+- Avoid "logistics company in mumbai" / "transport company in mumbai" as primaries: their autocomplete is dominated by job-seeker intent (vacancy, jobs, freshers).
+- **City pages (re-planned 18 Nov, not built):** `/transport-services-in-{locality}/` targeting "transport services in [locality]" + "goods transport in [locality]".
+- **Route pages (re-planned 18 Nov, not built):** `/mumbai-to-{city}-transport/` targeting "mumbai to [city] transport" / "goods transport from mumbai to [city]" / "part load transport mumbai to [city]".
+- Keyword source: Google autocomplete (Semrush had no API units on 17 or 18 Nov 2026).
+- Every page: unique title (≤60 chars), meta description (≤160), one H1, breadcrumbs, JSON-LD (LocalBusiness + WebPage type + BreadcrumbList + FAQPage built automatically from on-page FAQs).
 
 ---
 
@@ -48,77 +52,77 @@ _Last updated: 17 November 2026_
 | 404 | `/404.html` (noindex) |
 
 ### 3b. City pages (from the sheet's Mumbai + Navi Mumbai lists) – 23 + 2
-Pattern: `/packers-and-movers-in-{locality}/`
+Pattern: `/transport-services-in-{locality}/` (changed 18 Nov from `/packers-and-movers-in-…/`)
 
 | # | Locality (sheet) | URL slug | Group |
 |---|---|---|---|
-| – | Kalyan | **home page `/`** (no separate page, to avoid competing with the home page) | Mumbai |
-| 1 | Kalyan West (sub-locality) | `packers-and-movers-in-kalyan-west` | Mumbai |
-| 2 | Kalyan East (sub-locality) | `packers-and-movers-in-kalyan-east` | Mumbai |
-| 3 | Dombivli | `packers-and-movers-in-dombivli` | Mumbai |
-| 4 | Badlapur | `packers-and-movers-in-badlapur` | Mumbai |
-| 5 | Thane | `packers-and-movers-in-thane` | Mumbai |
-| 6 | Santa Cruz | `packers-and-movers-in-santacruz` | Mumbai |
-| 7 | Bhandup | `packers-and-movers-in-bhandup` | Mumbai |
-| 8 | Wadala | `packers-and-movers-in-wadala` | Mumbai |
-| 9 | Goregaon | `packers-and-movers-in-goregaon` | Mumbai |
-| 10 | Bandra | `packers-and-movers-in-bandra` | Mumbai |
-| 11 | Andheri | `packers-and-movers-in-andheri` | Mumbai |
-| 12 | Jogeshwari | `packers-and-movers-in-jogeshwari` | Mumbai |
-| 13 | Byculla ("bhai khalla") | `packers-and-movers-in-byculla` | Mumbai |
-| 14 | CSMT Mumbai | `packers-and-movers-in-csmt` | Mumbai |
-| 15 | Chembur | `packers-and-movers-in-chembur` | Mumbai |
-| 16 | Airoli ("aroli") | `packers-and-movers-in-airoli` | Navi Mumbai |
-| 17 | Kopar Khairane | `packers-and-movers-in-kopar-khairane` | Navi Mumbai |
-| 18 | Ghansoli ("ghansauli") | `packers-and-movers-in-ghansoli` | Navi Mumbai |
-| 19 | Panvel | `packers-and-movers-in-panvel` | Navi Mumbai |
-| 20 | Kharghar | `packers-and-movers-in-kharghar` | Navi Mumbai |
-| 21 | Kamothe | `packers-and-movers-in-kamothe` | Navi Mumbai |
-| 22 | Belapur (CBD Belapur) | `packers-and-movers-in-belapur` | Navi Mumbai |
-| 23 | Nerul | `packers-and-movers-in-nerul` | Navi Mumbai |
-| 24 | Ulwe | `packers-and-movers-in-ulwe` | Navi Mumbai |
+| – | Kalyan | `transport-services-in-kalyan` (own page now that home targets Mumbai) | Mumbai |
+| 1 | Kalyan West (sub-locality) | `transport-services-in-kalyan-west` | Mumbai |
+| 2 | Kalyan East (sub-locality) | `transport-services-in-kalyan-east` | Mumbai |
+| 3 | Dombivli | `transport-services-in-dombivli` | Mumbai |
+| 4 | Badlapur | `transport-services-in-badlapur` | Mumbai |
+| 5 | Thane | `transport-services-in-thane` | Mumbai |
+| 6 | Santa Cruz | `transport-services-in-santacruz` | Mumbai |
+| 7 | Bhandup | `transport-services-in-bhandup` | Mumbai |
+| 8 | Wadala | `transport-services-in-wadala` | Mumbai |
+| 9 | Goregaon | `transport-services-in-goregaon` | Mumbai |
+| 10 | Bandra | `transport-services-in-bandra` | Mumbai |
+| 11 | Andheri | `transport-services-in-andheri` | Mumbai |
+| 12 | Jogeshwari | `transport-services-in-jogeshwari` | Mumbai |
+| 13 | Byculla ("bhai khalla") | `transport-services-in-byculla` | Mumbai |
+| 14 | CSMT Mumbai | `transport-services-in-csmt` | Mumbai |
+| 15 | Chembur | `transport-services-in-chembur` | Mumbai |
+| 16 | Airoli ("aroli") | `transport-services-in-airoli` | Navi Mumbai |
+| 17 | Kopar Khairane | `transport-services-in-kopar-khairane` | Navi Mumbai |
+| 18 | Ghansoli ("ghansauli") | `transport-services-in-ghansoli` | Navi Mumbai |
+| 19 | Panvel | `transport-services-in-panvel` | Navi Mumbai |
+| 20 | Kharghar | `transport-services-in-kharghar` | Navi Mumbai |
+| 21 | Kamothe | `transport-services-in-kamothe` | Navi Mumbai |
+| 22 | Belapur (CBD Belapur) | `transport-services-in-belapur` | Navi Mumbai |
+| 23 | Nerul | `transport-services-in-nerul` | Navi Mumbai |
+| 24 | Ulwe | `transport-services-in-ulwe` | Navi Mumbai |
 
 Hub page: `/areas-we-serve/` (links to every city page).
 
 ### 3c. Route pages (only the sheet's "Mumbai to" list) – 23
-Pattern: `/packers-and-movers-mumbai-to-{city}/`
+Pattern: `/mumbai-to-{city}-transport/` (changed 18 Nov from `/packers-and-movers-mumbai-to-…/`)
 
 | # | City | URL slug | ≈ km | Transit |
 |---|---|---|---|---|
-| 1 | Pune | `packers-and-movers-mumbai-to-pune` | 150 | 1 day |
-| 2 | Nashik | `packers-and-movers-mumbai-to-nashik` | 170 | 1 day |
-| 3 | Alibaug | `packers-and-movers-mumbai-to-alibaug` | 95 | same day |
-| 4 | Pen ("pain") | `packers-and-movers-mumbai-to-pen` | 75 | same day |
-| 5 | Mahad | `packers-and-movers-mumbai-to-mahad` | 170 | 1 day |
-| 6 | Surat | `packers-and-movers-mumbai-to-surat` | 285 | 1–2 days |
-| 7 | Gujarat | `packers-and-movers-mumbai-to-gujarat` | 525 (Ahmedabad) | 2 days |
-| 8 | Goa | `packers-and-movers-mumbai-to-goa` | 590 | 2–3 days |
-| 9 | Indore | `packers-and-movers-mumbai-to-indore` | 590 | 2–3 days |
-| 10 | Amravati | `packers-and-movers-mumbai-to-amravati` | 670 | 2–3 days |
-| 11 | Hyderabad | `packers-and-movers-mumbai-to-hyderabad` | 710 | 2–3 days |
-| 12 | Bhopal | `packers-and-movers-mumbai-to-bhopal` | 780 | 3 days |
-| 13 | Nagpur | `packers-and-movers-mumbai-to-nagpur` | 830 | 3 days |
-| 14 | Bangalore | `packers-and-movers-mumbai-to-bangalore` | 985 | 3–4 days |
-| 15 | Jabalpur | `packers-and-movers-mumbai-to-jabalpur` | 1,080 | 3–4 days |
-| 16 | Rewa (MP) | `packers-and-movers-mumbai-to-rewa` | 1,230 | 4–5 days |
-| 17 | Chennai | `packers-and-movers-mumbai-to-chennai` | 1,335 | 4–5 days |
-| 18 | Kanpur | `packers-and-movers-mumbai-to-kanpur` | 1,330 | 4–5 days |
-| 19 | Prayagraj (UP) | `packers-and-movers-mumbai-to-prayagraj` | 1,390 | 4–5 days |
-| 20 | Lucknow | `packers-and-movers-mumbai-to-lucknow` | 1,400 | 4–6 days |
-| 21 | Delhi | `packers-and-movers-mumbai-to-delhi` | 1,420 | 4–6 days |
-| 22 | Gurgaon | `packers-and-movers-mumbai-to-gurgaon` | 1,400 | 4–6 days |
-| 23 | Kolkata | `packers-and-movers-mumbai-to-kolkata` | 1,950 | 6–8 days |
+| 1 | Pune | `mumbai-to-pune-transport` | 150 | 1 day |
+| 2 | Nashik | `mumbai-to-nashik-transport` | 170 | 1 day |
+| 3 | Alibaug | `mumbai-to-alibaug-transport` | 95 | same day |
+| 4 | Pen ("pain") | `mumbai-to-pen-transport` | 75 | same day |
+| 5 | Mahad | `mumbai-to-mahad-transport` | 170 | 1 day |
+| 6 | Surat | `mumbai-to-surat-transport` | 285 | 1–2 days |
+| 7 | Gujarat | `mumbai-to-gujarat-transport` | 525 (Ahmedabad) | 2 days |
+| 8 | Goa | `mumbai-to-goa-transport` | 590 | 2–3 days |
+| 9 | Indore | `mumbai-to-indore-transport` | 590 | 2–3 days |
+| 10 | Amravati | `mumbai-to-amravati-transport` | 670 | 2–3 days |
+| 11 | Hyderabad | `mumbai-to-hyderabad-transport` | 710 | 2–3 days |
+| 12 | Bhopal | `mumbai-to-bhopal-transport` | 780 | 3 days |
+| 13 | Nagpur | `mumbai-to-nagpur-transport` | 830 | 3 days |
+| 14 | Bangalore | `mumbai-to-bangalore-transport` | 985 | 3–4 days |
+| 15 | Jabalpur | `mumbai-to-jabalpur-transport` | 1,080 | 3–4 days |
+| 16 | Rewa (MP) | `mumbai-to-rewa-transport` | 1,230 | 4–5 days |
+| 17 | Chennai | `mumbai-to-chennai-transport` | 1,335 | 4–5 days |
+| 18 | Kanpur | `mumbai-to-kanpur-transport` | 1,330 | 4–5 days |
+| 19 | Prayagraj (UP) | `mumbai-to-prayagraj-transport` | 1,390 | 4–5 days |
+| 20 | Lucknow | `mumbai-to-lucknow-transport` | 1,400 | 4–6 days |
+| 21 | Delhi | `mumbai-to-delhi-transport` | 1,420 | 4–6 days |
+| 22 | Gurgaon | `mumbai-to-gurgaon-transport` | 1,400 | 4–6 days |
+| 23 | Kolkata | `mumbai-to-kolkata-transport` | 1,950 | 6–8 days |
 
-Hub page: `/intercity-moving/` (links to every route page).
+Hub page: `/intercity-transport/` (links to every route page).
 
 ### 3d. Optional later
-Service pages (`/home-shifting-in-kalyan/`, `/office-relocation-in-kalyan/`, `/car-transport-in-kalyan/`, `/bike-transport-in-kalyan/`, `/warehouse-storage-in-kalyan/`, `/packing-and-unpacking-services/`), a dedicated FAQ page, reviews page, blog.
+Service pages (`/full-truck-load-transport/`, `/part-load-transport/`, `/tempo-service-in-mumbai/`, `/car-transport-services/`, `/bike-transport-services/`, `/warehouse-and-storage/`), a dedicated FAQ page, reviews page, blog. No packing pages.
 
 ### 3e. Content rules for city & route pages (to avoid thin / doorway pages)
 Each page must have genuinely unique content, ~900–1,300 words:
-- **City:** local sub-areas and landmarks, typical housing (towers, chawls, societies), access/traffic notes (lifts, narrow lanes, heavy-vehicle timings), distance from our Kalyan East office, local price table, 4–6 unique FAQs, links to 4–6 nearby city pages and 3–4 popular routes.
-- **Route:** highway route (e.g. Mumbai–Pune Expressway, Samruddhi Mahamarg, NH48), distance & transit time, full-truck vs part-load, price table by home size, car/bike transport on that route, what to expect at destination, 4–6 unique FAQs, links to related routes and city pages.
-- Same design system, same header/footer; breadcrumbs: Home › Areas We Serve › [City] or Home › Intercity Moving › Mumbai to [City].
+- **City:** local sub-areas, markets, MIDC/industrial areas and landmarks, access/traffic notes (narrow lanes, heavy-vehicle timings, which vehicle sizes fit), distance and route from our Kalyan East office, local vehicle price table, 4–6 unique FAQs, links to 4–6 nearby city pages and 3–4 popular routes.
+- **Route:** highway route (e.g. Mumbai–Pune Expressway, Samruddhi Mahamarg, NH48), distance & transit time, full-truck vs part-load, price table by vehicle type, car/bike transport on that route, what to expect at destination, 4–6 unique FAQs, links to related routes and city pages.
+- Same design system, same header/footer; breadcrumbs: Home › Areas We Serve › [City] or Home › Intercity Transport › Mumbai to [City].
 
 ---
 
@@ -147,6 +151,7 @@ assets/img/           ← all images (WebP, responsive sizes)
 - The builder writes `/<path>/index.html` for every page, plus `sitemap.xml` (indexable pages only) and the `/sitemap/` page list.
 - Tokens inside page content: `{{breadcrumb}}`, `{{sitemap_list}}`, `{{updated}}`.
 - Asset paths are made root-relative automatically (`assets/…` → `/assets/…`).
+- CSS/JS links get a content-hash version (`style.css?v=…`, `main.js?v=…`) so browsers never use a stale stylesheet. **Re-run the build after every CSS or JS edit**, not only after page edits (added 18 Nov after a stale-CSS mix-up).
 - **Never edit the generated `index.html` files directly**; edit `_src/` and rebuild.
 - Do not upload `_src/`, `_archive/`, `.claude/`, the PDF, the reference image or the original logo PNG to hosting (robots.txt and .htaccess also block `_src` and `_archive`).
 - Images were generated with ChatGPT (via Claude in Chrome) and converted to WebP with Pillow; transparent cut-outs need alpha ≥235 snapped to 255.
@@ -162,6 +167,8 @@ assets/img/           ← all images (WebP, responsive sizes)
 | Foundation | `sitemap.xml` (auto), `robots.txt`, `.htaccess`, `site.webmanifest` | ✅ Done |
 | Foundation | Structured data (MovingCompany, page type, breadcrumbs, FAQ auto) | ✅ Done |
 | Home | Home page – v3 design, SEO content, FAQ, pricing, routes, areas | ✅ Done |
+| Repositioning | Site rewritten from packers & movers to goods transport & logistics; home targets "goods transport and logistics services in Mumbai" + "transport services in Navi Mumbai"; 9 new ChatGPT images (re-lettered trucks, loading dock, forklift yard, pallet, 3 icons), new OG image and footer line art | ✅ Done 18 Nov |
+| Home hero | Redesigned 18 Nov: header logo left + number/menu right; hero = left-aligned copy + WhatsApp lead form card (`#heroForm`, shared `data-quote-form` handler); forklift, truck, location label and scroll arrow removed; background photo `hero-bg-mumbai-expressway-trucks-{1536,960}.webp` at 26% opacity, luminosity blend | ✅ Done 18 Nov |
 | Company | About Us | ✅ Done |
 | Company | Contact Us (cards, WhatsApp quote form, map, booking FAQ) | ✅ Done |
 | Policies | Privacy Policy | ✅ Done – owner/legal review needed |
@@ -174,7 +181,7 @@ assets/img/           ← all images (WebP, responsive sizes)
 | City pages | `/areas-we-serve/` hub | ⬜ To do |
 | Route pages | Data file + route template in builder | ⬜ To do |
 | Route pages | 23 "Mumbai to …" pages | ⬜ To do |
-| Route pages | `/intercity-moving/` hub | ⬜ To do |
+| Route pages | `/intercity-transport/` hub | ⬜ To do |
 | Linking | Point home/footer area chips & route cards to the real pages | ⬜ To do (after pages exist) |
 | Optional | 6 service pages, FAQ page, reviews page, blog | ⬜ Later |
 | Owner input | Items listed in section 1 "Still to confirm" | ⏳ Waiting on owner |
