@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_src/
+Disallow: /_archive/
+
+Sitemap: https://nehalogistics.com/sitemap.xml

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / local tool settings
+.vscode/
+.idea/
+.claude/settings.local.json
