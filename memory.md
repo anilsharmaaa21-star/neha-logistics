@@ -2,9 +2,13 @@
 
 Single source of truth for this project: business facts, SEO plan, page plan, design system, how to build, and status. **Read this first in every new session and update the status table when work is done.**
 
-_Last updated: 18 November 2026_
+_Last updated: 19 November 2026_
+
+> **19 Nov 2026 – new theme (v4).** The client sent a new reference (full-bleed truck photo hero, white display headline left, white "quote" button + text link, three big stats along the bottom, transparent nav with an outlined button). The whole site was re-themed to match and the home page sections were re-laid out. See section 4. Section images are now **stock photos** (Pexels, via the keys in `.env`), not ChatGPT renders.
 
 > **18 Nov 2026 – repositioned.** The client is **not** a packers & movers company; they do the **logistics/transport part only** (vehicle + driver + delivery, no packing). The whole site was rewritten to "goods transport & logistics". Never show in-home packing, sofa wrapping, families unpacking, bubble-wrapping, or trucks lettered "Packers & Movers". Old images are in `_archive/img-packers-movers/`.
+
+> **19 Nov 2026 – client WhatsApp changes.** (1) Quote-form dropdown "What are you sending?": the client asked to add **Local household** and **Domestic household** – done on the home and Contact forms (they replace the single "Household goods" option). (2) Under the "Your Goods Delivered" band the client wrote **"domestic packing"** – a "Domestic Packing" pill was added to the band (links to the quote form). This conflicts with the 18 Nov "no packing" rule and with the FAQ "Are you packers and movers? No…". The client said "kal bataunga" (will explain tomorrow), so **the packing scope is unconfirmed**: do not write packing service copy or change the FAQ until the client explains what "domestic packing" covers.
 
 ---
 
@@ -126,7 +130,19 @@ Each page must have genuinely unique content, ~900–1,300 words:
 
 ---
 
-## 4. Design system (v3 – modelled on the client's reference video, "FoCargo")
+## 4. Design system (v4 – cinematic photo theme, 19 Nov 2026)
+
+- Colours: near-black `#0B0D0C` (dark sections, header once scrolled, footer), warm white `#F4F4EF` (page), white cards, logo blue `#0A78D1` on light / `#3DB2FF` on dark as the only accent (eyebrow dots, numbers, links). No lime, no brand-blue hero any more.
+- Fonts: **Clash Display** (headings, self-hosted variable woff2 in `assets/fonts/`, free Fontshare licence) and **Inter** (body, Google Fonts).
+- Shapes: 12px buttons with a round arrow dot, 22px photo cards, dark/white sections are inset rounded panels (`.sec--dark`, `.why`, `.pricing`, `.quote`).
+- Header: transparent over the hero, glass-dark after scroll; logo left, centred text nav, outlined phone button right; hamburger + full-screen circle menu below 1080px.
+- Home layout, top to bottom: photo hero (H1, text, "Get a Free Quote" + "Our Services", 3 stats) → About (big H2, truck photo + small warehouse photo, lead text, 3 points) → outlined-text ticker → Services (dark panel, 6 photo cards in a 7/5 alternating grid) → Why (white panel, driver photo with LR note, numbered list) → photo band with link pills → scroll-lit statement → Routes (dark panel, sticky photo + 2-column line list, `id="intercity"`) → Areas (3 expanding photo panels, `#areaPanels`) → Pricing (table + dark "what decides your price" card) → Testimonials (side heading + white quote card, counter `#tCount`) → Quote (dark panel + form) → FAQ (numbered line accordion) → Guide → footer with CTA and giant wordmark.
+- Removed from home: intro circle reveal, SVG ribbons, hero lead form (`#heroForm`), globe/pins section, crane image, 3D service icons (still used on the About page mini cards).
+- Motion: hero photo zoom-settle + scroll parallax, split-word headings, scroll reveals, photo wipe-in, counters, marquees, expanding area panels, band photo parallax (`data-parallax`), scroll-lit statement, hover zooms. Respects `prefers-reduced-motion`.
+- Stock photos (all Pexels, free licence, no attribution required; IDs kept so they can be re-downloaded): hero 8994766 · about truck 29057946 · about racks 27111449 · FTL 2199293 · part load 34221998 · tempo 38319788 · car carrier 29566910 · bike 18432410 · warehouse 4170172 · driver 32972333 · band/inner-page hero 8360517 · expressway tunnel 41028689 · sea link 33350001 · highway hills (captioned Navi Mumbai) 33898148 · suburbs aerial 35172558. They are generic stock, not the client's own trucks or staff; swap in real photos when the owner sends them.
+- Inner pages (About, Contact, policies, sitemap, 404) share the new header/footer/colours/fonts automatically; their page hero uses the misty-highway photo. Their section layouts were not redesigned.
+
+### Previous design (v3, replaced 19 Nov) – modelled on the client's reference video, "FoCargo"
 
 - Brand blue `#0877D4` (deepened logo cyan `#00A5FB`) replaces the video's orange.
 - Near-black `#1C1C1C`, light-grey cards `#F3F4F6`, lime accent `#C5F23C` (arrow dots, buttons), red highlight `#E8323C`.
@@ -169,6 +185,8 @@ assets/img/           ← all images (WebP, responsive sizes)
 | Home | Home page – v3 design, SEO content, FAQ, pricing, routes, areas | ✅ Done |
 | Repositioning | Site rewritten from packers & movers to goods transport & logistics; home targets "goods transport and logistics services in Mumbai" + "transport services in Navi Mumbai"; 9 new ChatGPT images (re-lettered trucks, loading dock, forklift yard, pallet, 3 icons), new OG image and footer line art | ✅ Done 18 Nov |
 | Home hero | Redesigned 18 Nov: header logo left + number/menu right; hero = left-aligned copy + WhatsApp lead form card (`#heroForm`, shared `data-quote-form` handler); forklift, truck, location label and scroll arrow removed; background photo `hero-bg-mumbai-expressway-trucks-{1536,960}.webp` at 26% opacity, luminosity blend | ✅ Done 18 Nov |
+| Theme v4 | 19 Nov: whole-site re-theme to the new photo-hero reference; home page hero matched to the reference and every home section re-laid out with stock photos; header/footer rebuilt; `.env` added to `.gitignore` | ✅ Done 19 Nov (not yet committed) |
+| Theme v4 | Inner pages: redesign section layouts to match the new home (currently only re-skinned); replace the ChatGPT truck/staff cut-outs in the About and Contact heroes | ⬜ To do |
 | Company | About Us | ✅ Done |
 | Company | Contact Us (cards, WhatsApp quote form, map, booking FAQ) | ✅ Done |
 | Policies | Privacy Policy | ✅ Done – owner/legal review needed |

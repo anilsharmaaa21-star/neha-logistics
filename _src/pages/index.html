@@ -6,7 +6,6 @@
   "description": "Goods transport and logistics services in Mumbai: full & part load trucks, tempo hire, car & bike transport. Transport services in Navi Mumbai. Call 9203209423",
   "page_type": "WebPage",
   "body_class": "page-home",
-  "intro": true,
   "nav": "home",
   "priority": "1.0",
   "changefreq": "weekly",
@@ -15,100 +14,66 @@
 }
 -->
 <!--head-->
-<link rel="preload" as="image" type="image/webp" href="assets/img/hero-bg-mumbai-expressway-trucks-1536.webp" media="(min-width: 761px)">
-<link rel="preload" as="image" type="image/webp" href="assets/img/hero-bg-mumbai-expressway-trucks-960.webp" media="(max-width: 760px)">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-truck-highway-1600.webp" imagesrcset="assets/img/hero-truck-highway-1600.webp 1600w, assets/img/hero-truck-highway-2400.webp 2400w" imagesizes="100vw" media="(min-width: 761px)">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-truck-highway-m-1000.webp" media="(max-width: 760px)">
 <!--/head-->
 <!-- ============ HERO ============ -->
 <section class="hero" id="home" aria-labelledby="hero-title">
-  <svg class="ribbon hero-ribbon" viewBox="0 0 1440 820" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-120 560 C 140 420 330 760 620 600 S 980 160 1180 250 S 1520 560 1600 420">
-      <animate attributeName="d" dur="16s" repeatCount="indefinite"
-        values="M-120 560 C 140 420 330 760 620 600 S 980 160 1180 250 S 1520 560 1600 420;
-                M-120 520 C 160 480 360 700 640 560 S 960 220 1200 300 S 1500 500 1600 380;
-                M-120 560 C 140 420 330 760 620 600 S 980 160 1180 250 S 1520 560 1600 420"/>
-    </path>
-  </svg>
+  <picture class="hero-bg">
+    <source media="(max-width: 760px)" srcset="assets/img/hero-truck-highway-m-1000.webp" width="1000" height="1520">
+    <img src="assets/img/hero-truck-highway-1600.webp" srcset="assets/img/hero-truck-highway-1600.webp 1600w, assets/img/hero-truck-highway-2400.webp 2400w" sizes="100vw" width="2400" height="1500" alt="White goods truck with covered trailers driving on a highway past green forested hills" fetchpriority="high" decoding="async">
+  </picture>
 
   <div class="container hero-inner">
     <div class="hero-copy">
-      <h1 class="hero-title split" id="hero-title"><span class="hl">Goods <span class="nw">Transport &amp;</span> Logistics</span> <span class="hl">Services in Mumbai</span></h1>
+      <h1 class="hero-title split" id="hero-title"><span class="hl">Goods Transport &amp;</span> <span class="hl">Logistics Services</span> <span class="hl">in Mumbai.</span></h1>
       <p class="hero-text">Neha Logistics moves your goods by road with full-truck, part-load and tempo services across Mumbai, Thane and Kalyan, fast transport services in Navi Mumbai, and daily trucks from Mumbai to every major city in India.</p>
-      <ul class="hero-points">
-        <li><svg class="ic"><use href="#i-check"/></svg> Written quote first</li>
-        <li><svg class="ic"><use href="#i-check"/></svg> Full truck &amp; part load</li>
-        <li><svg class="ic"><use href="#i-check"/></svg> 20+ cities from Mumbai</li>
-      </ul>
       <div class="hero-btns">
-        <a class="btn btn-white" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> Call 92032 09423</a>
-        <a class="btn btn-black" href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20transport%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp us</a>
+        <a class="btn btn-white btn-arrow" href="#quote">Get a Free Quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a class="hero-link" href="#services">Our Services</a>
       </div>
     </div>
 
-    <form class="hero-form" id="heroForm" data-quote-form aria-labelledby="hf-title" novalidate>
-      <div class="hf-head">
-        <p class="hf-tag">Free quote · No obligation</p>
-        <h2 class="hf-title" id="hf-title">Get Your Transport Quote</h2>
-        <p class="hf-sub">Tell us what you are sending. We call back with a clear price.</p>
-      </div>
-      <div class="hf-grid">
-        <div class="field">
-          <label for="hName">Your name</label>
-          <input id="hName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Patil" required>
-        </div>
-        <div class="field">
-          <label for="hPhone">Mobile number</label>
-          <input id="hPhone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile" pattern="[0-9]{10}" maxlength="10" required>
-        </div>
-        <div class="field">
-          <label for="hFrom">Pickup from</label>
-          <input id="hFrom" name="from" type="text" placeholder="e.g. Andheri East" required>
-        </div>
-        <div class="field">
-          <label for="hTo">Deliver to</label>
-          <input id="hTo" name="to" type="text" placeholder="e.g. Pune" required>
-        </div>
-        <div class="field field--full">
-          <label for="hGoods">What are you sending?</label>
-          <select id="hGoods" name="size">
-            <option>Shop / office goods</option><option>Commercial / factory load</option><option selected>Household goods</option>
-            <option>Part load (a few items)</option><option>Full truck load</option><option>Car</option><option>Bike</option>
-          </select>
-        </div>
-        <button class="btn btn-black btn-block field--full" type="submit"><svg class="ic"><use href="#i-whatsapp"/></svg> Get free quote on WhatsApp</button>
-        <p class="form-msg field--full" role="status" aria-live="polite"></p>
-      </div>
-      <p class="hf-note"><svg class="ic"><use href="#i-shield"/></svg> Your number is only used to call you about this quote.</p>
-    </form>
+    <dl class="hero-stats">
+      <div class="hero-stat"><dt><span data-count="23">23</span>+</dt><dd>Areas Served in Mumbai &amp; Navi Mumbai</dd></div>
+      <div class="hero-stat"><dt><span data-count="20">20</span>+</dt><dd>Intercity Routes from Mumbai</dd></div>
+      <div class="hero-stat"><dt><span data-count="7">7</span> Days</dt><dd>Booking &amp; Support Every Week</dd></div>
+    </dl>
   </div>
-
 </section>
 
 <!-- ============ ABOUT ============ -->
-<section class="about" id="about" aria-labelledby="about-title">
-  <div class="about-grid">
-    <figure class="about-img about-img--left rv rv-left">
-      <img src="assets/img/goods-loading-dock-mumbai-800.webp" srcset="assets/img/goods-loading-dock-mumbai-480.webp 480w, assets/img/goods-loading-dock-mumbai-800.webp 800w" sizes="(max-width: 900px) 60vw, 30vw" width="800" height="1200" alt="Logistics staff loading a pallet of cartons into a container truck in Mumbai" loading="lazy">
-    </figure>
-    <div class="about-copy">
+<section class="sec about" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-head">
+      <p class="side-label"><span>About Neha Logistics</span></p>
       <h2 id="about-title" class="split">Reliable Goods Transport Services in Mumbai, Run From Kalyan</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-media">
+        <figure class="about-photo rv">
+          <img src="assets/img/goods-truck-indian-highway-900.webp" srcset="assets/img/goods-truck-indian-highway-900.webp 900w, assets/img/goods-truck-indian-highway-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 52vw" width="1600" height="1067" alt="Loaded goods truck with a tarpaulin-covered trailer parked beside an Indian highway" loading="lazy">
+        </figure>
+        <figure class="about-photo-sm rv">
+          <img src="assets/img/warehouse-cartons-on-racks-480.webp" srcset="assets/img/warehouse-cartons-on-racks-480.webp 480w, assets/img/warehouse-cartons-on-racks-800.webp 800w" sizes="(max-width: 900px) 34vw, 18vw" width="800" height="1000" alt="Cartons stacked on warehouse racks ready for transport" loading="lazy">
+        </figure>
+        <p class="about-badge rv"><svg class="ic"><use href="#i-pin"/></svg><span><strong>Kalyan East base</strong>Malangad Road, Dwarli Gaon</span></p>
+      </div>
       <div class="about-body">
-        <p class="rv">Neha Logistics is a road transport and logistics company. We focus on one job: getting your goods from pickup to delivery safely and on time. Our office is on Malangad Road in Dwarli Gaon, Kalyan East, so our trucks reach Thane, the Mumbai suburbs and Navi Mumbai quickly every day.</p>
+        <p class="lead rv">Neha Logistics is a road transport and logistics company. We focus on one job: getting your goods from pickup to delivery safely and on time.</p>
+        <p class="rv">Our office is on Malangad Road in Dwarli Gaon, Kalyan East, so our trucks reach Thane, the Mumbai suburbs and Navi Mumbai quickly every day.</p>
         <p class="rv">Book a mini tempo for a few cartons in Andheri, a 14 ft truck for shop stock from Bhandup to Airoli, or a full container from Mumbai to Delhi. You get the right vehicle, an experienced driver and one clear price for the trip.</p>
-        <a class="btn btn-black rv" href="#quote">Get a free quote</a>
+        <ul class="about-points">
+          <li class="rv"><svg class="ic"><use href="#i-check"/></svg> Written quote first</li>
+          <li class="rv"><svg class="ic"><use href="#i-check"/></svg> Full truck &amp; part load</li>
+          <li class="rv"><svg class="ic"><use href="#i-check"/></svg> 20+ cities from Mumbai</li>
+        </ul>
+        <div class="btn-row rv">
+          <a class="btn btn-black btn-arrow" href="#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+          <a class="link-arrow" href="/about-us/">More about us <svg class="ic ic-sm"><use href="#i-arrow-ur"/></svg></a>
+        </div>
       </div>
     </div>
-    <figure class="about-img about-img--right rv rv-right">
-      <img src="assets/img/mumbai-intercity-goods-transport-truck-900.webp" width="900" height="600" alt="Neha Logistics truck on the highway for intercity goods transport from Mumbai" loading="lazy">
-    </figure>
-  </div>
-
-  <div class="container">
-    <dl class="stats">
-      <div class="stat rv"><dt><span data-count="23">23</span>+</dt><dd>Areas Served</dd></div>
-      <div class="stat rv"><dt><span data-count="20">20</span>+</dt><dd>Intercity Routes</dd></div>
-      <div class="stat rv"><dt><span data-count="6">6</span></dt><dd>Transport Services</dd></div>
-      <div class="stat rv"><dt><span data-count="7">7</span> Days</dt><dd>Booking &amp; Support</dd></div>
-    </dl>
   </div>
 </section>
 
@@ -147,183 +112,164 @@
 </section>
 
 <!-- ============ SERVICES ============ -->
-<section class="sec services" id="services" aria-labelledby="services-title">
+<section class="sec sec--dark services" id="services" aria-labelledby="services-title">
   <div class="container sec-wrap">
     <p class="side-label"><span>Our Services</span></p>
     <div class="sec-head">
       <h2 id="services-title" class="split">Transport &amp; Logistics Services in Mumbai</h2>
       <div class="sec-head-side rv">
         <p>Whatever the load, from a single bike to a full container of factory stock, we match it with the right vehicle and deliver it on schedule across Mumbai, Navi Mumbai and the rest of India.</p>
-        <a class="btn btn-black" href="#quote">Book a truck</a>
+        <a class="btn btn-white btn-arrow" href="#quote">Book a truck <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
       </div>
     </div>
 
     <div class="svc-grid">
       <article class="svc-card rv">
+        <img class="svc-photo" src="assets/img/full-truck-load-transport-800.webp" srcset="assets/img/full-truck-load-transport-800.webp 800w, assets/img/full-truck-load-transport-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 56vw" width="1400" height="935" alt="Three white trucks on a highway for full truck load transport" loading="lazy">
+        <span class="svc-num">01</span>
+        <span class="svc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span>
         <div class="svc-copy">
-          <h3>Full Truck Load<br>Transport</h3>
+          <h3><a href="#quote">Full Truck Load Transport</a></h3>
           <p>A dedicated truck or closed container for your goods only, driven straight from pickup to delivery.</p>
         </div>
-        <img class="svc-icon" src="assets/img/svc-full-truck-load.webp" width="360" height="300" alt="3D icon of a container truck for full truck load transport" loading="lazy">
-        <a class="learn" href="#quote">Learn more <span class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a>
       </article>
       <article class="svc-card rv">
+        <img class="svc-photo" src="assets/img/part-load-transport-cartons-800.webp" srcset="assets/img/part-load-transport-cartons-800.webp 800w, assets/img/part-load-transport-cartons-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 40vw" width="1400" height="933" alt="Stacks of wrapped cartons in a warehouse waiting for part load transport" loading="lazy">
+        <span class="svc-num">02</span>
+        <span class="svc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span>
         <div class="svc-copy">
-          <h3>Part Load<br>Transport</h3>
+          <h3><a href="#quote">Part Load Transport</a></h3>
           <p>Send smaller consignments in a shared truck and pay only for the space and weight you use.</p>
         </div>
-        <img class="svc-icon" src="assets/img/svc-part-load.webp" width="360" height="300" alt="3D icon of a pallet of cartons for part load transport" loading="lazy">
-        <a class="learn" href="#quote">Learn more <span class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a>
       </article>
       <article class="svc-card rv">
+        <img class="svc-photo" src="assets/img/tempo-pickup-truck-hire-800.webp" srcset="assets/img/tempo-pickup-truck-hire-800.webp 800w, assets/img/tempo-pickup-truck-hire-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 40vw" width="1400" height="933" alt="Pickup truck with a covered cargo body, the kind used for tempo service in Mumbai" loading="lazy">
+        <span class="svc-num">03</span>
+        <span class="svc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span>
         <div class="svc-copy">
-          <h3>Tempo &amp; Truck<br>on Hire</h3>
+          <h3><a href="#quote">Tempo &amp; Truck on Hire</a></h3>
           <p>Mini tempos, pickups and 14 to 19 ft trucks for local trips across Mumbai, Thane and Navi Mumbai.</p>
         </div>
-        <img class="svc-icon" src="assets/img/svc-tempo-hire.webp" width="360" height="300" alt="3D icon of a mini tempo for tempo service in Mumbai" loading="lazy">
-        <a class="learn" href="#quote">Learn more <span class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a>
       </article>
       <article class="svc-card rv">
+        <img class="svc-photo" src="assets/img/car-transport-carrier-800.webp" srcset="assets/img/car-transport-carrier-800.webp 800w, assets/img/car-transport-carrier-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 56vw" width="1400" height="933" alt="Car being loaded onto a car carrier truck for car transport" loading="lazy">
+        <span class="svc-num">04</span>
+        <span class="svc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span>
         <div class="svc-copy">
-          <h3>Car Transport<br>Services</h3>
+          <h3><a href="#quote">Car Transport Services</a></h3>
           <p>Door-to-door car transport on car carriers or in closed containers, with proper paperwork.</p>
         </div>
-        <img class="svc-icon" src="assets/img/svc-car-transport.webp" width="360" height="300" alt="3D icon of a car on a car carrier for car transport" loading="lazy">
-        <a class="learn" href="#quote">Learn more <span class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a>
       </article>
       <article class="svc-card rv">
+        <img class="svc-photo" src="assets/img/bike-transport-motorcycle-800.webp" srcset="assets/img/bike-transport-motorcycle-800.webp 800w, assets/img/bike-transport-motorcycle-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 56vw" width="1400" height="933" alt="Motorcycle parked on a street, ready for bike transport services in Mumbai" loading="lazy">
+        <span class="svc-num">05</span>
+        <span class="svc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span>
         <div class="svc-copy">
-          <h3>Bike Transport<br>Services</h3>
+          <h3><a href="#quote">Bike Transport Services</a></h3>
           <p>Two-wheelers secured upright on the truck with tie-down straps, for local and intercity routes.</p>
         </div>
-        <img class="svc-icon" src="assets/img/svc-bike-transport.webp" width="360" height="300" alt="3D icon of a scooter for bike transport services in Mumbai" loading="lazy">
-        <a class="learn" href="#quote">Learn more <span class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a>
       </article>
       <article class="svc-card rv">
+        <img class="svc-photo" src="assets/img/warehouse-storage-aisle-800.webp" srcset="assets/img/warehouse-storage-aisle-800.webp 800w, assets/img/warehouse-storage-aisle-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 40vw" width="1400" height="933" alt="Warehouse aisle with goods stored on tall racks" loading="lazy">
+        <span class="svc-num">06</span>
+        <span class="svc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span>
         <div class="svc-copy">
-          <h3>Warehouse<br>&amp; Storage</h3>
+          <h3><a href="#quote">Warehouse &amp; Storage</a></h3>
           <p>Short and long-term storage for stock and goods between pickup and delivery.</p>
         </div>
-        <img class="svc-icon" src="assets/img/svc-warehouse-storage.webp" width="360" height="300" alt="3D icon of a warehouse with stacked boxes for storage" loading="lazy">
-        <a class="learn" href="#quote">Learn more <span class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="sec why" id="why" aria-labelledby="why-title">
+  <div class="container why-grid">
+    <div class="why-media rv rv-left">
+      <img src="assets/img/truck-driver-at-the-wheel-700.webp" srcset="assets/img/truck-driver-at-the-wheel-700.webp 700w, assets/img/truck-driver-at-the-wheel-1200.webp 1200w" sizes="(max-width: 1080px) 92vw, 42vw" width="1200" height="1333" alt="Experienced truck driver resting his arms on the steering wheel of his truck" loading="lazy">
+      <p class="why-note"><svg class="ic"><use href="#i-clipboard"/></svg><span>Every consignment travels with a lorry receipt (LR) and an item list, so you always know what was loaded and what was delivered.</span></p>
+    </div>
+    <div class="why-copy">
+      <p class="side-label"><span>Why Choose Us?</span></p>
+      <h2 id="why-title" class="split">Why Mumbai Businesses Trust Neha Logistics</h2>
+      <p class="muted rv">Mumbai has hundreds of transporters. Shops, traders, factories and families book Neha Logistics because we answer the phone, quote honestly and deliver when we say we will.</p>
+      <ol class="why-list">
+        <li class="rv"><span class="why-n">01</span><div><h3>Honest, written quotes</h3><p>Freight, tolls and any labour are written down before you book.</p></div></li>
+        <li class="rv"><span class="why-n">02</span><div><h3>Right vehicle for every load</h3><p>From a mini tempo to a 32 ft container, matched to your goods.</p></div></li>
+        <li class="rv"><span class="why-n">03</span><div><h3>Experienced drivers</h3><p>Drivers who know Mumbai's lanes, entry timings and highways.</p></div></li>
+        <li class="rv"><span class="why-n">04</span><div><h3>On-time delivery</h3><p>Pickup and delivery planned around traffic and heavy-vehicle rules.</p></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
 <!-- ============ BAND ============ -->
 <section class="band" aria-labelledby="band-title">
-  <svg class="ribbon band-ribbon" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-80 160 C 220 -40 460 120 560 300 S 820 560 1020 400 S 1340 120 1560 320">
-      <animate attributeName="d" dur="14s" repeatCount="indefinite"
-        values="M-80 160 C 220 -40 460 120 560 300 S 820 560 1020 400 S 1340 120 1560 320;
-                M-80 200 C 240 20 440 180 580 320 S 840 500 1040 380 S 1360 180 1560 280;
-                M-80 160 C 220 -40 460 120 560 300 S 820 560 1020 400 S 1340 120 1560 320"/>
-    </path>
-  </svg>
+  <img class="band-bg" src="assets/img/trucks-highway-morning-mist-1400.webp" srcset="assets/img/trucks-highway-morning-mist-1400.webp 1400w, assets/img/trucks-highway-morning-mist-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="" loading="lazy" data-parallax>
   <div class="container">
     <h2 id="band-title" class="split">Your Goods Delivered,<br>Safely and On Time!</h2>
     <ul class="band-links">
-      <li class="rv"><a href="#areas" class="is-first">Local Transport <span class="circ"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a></li>
-      <li class="rv"><a href="#intercity">Intercity Transport <span class="circ"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a></li>
-      <li class="rv"><a href="#services">Car &amp; Bike Transport <span class="circ"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a></li>
-      <li class="rv"><a href="#services">Storage &amp; Warehousing <span class="circ"><svg class="ic"><use href="#i-chevron-r"/></svg></span></a></li>
+      <li class="rv"><a href="#areas">Local Transport <span class="circ"><svg class="ic"><use href="#i-arrow"/></svg></span></a></li>
+      <li class="rv"><a href="#intercity">Intercity Transport <span class="circ"><svg class="ic"><use href="#i-arrow"/></svg></span></a></li>
+      <li class="rv"><a href="#services">Car &amp; Bike Transport <span class="circ"><svg class="ic"><use href="#i-arrow"/></svg></span></a></li>
+      <li class="rv"><a href="#services">Storage &amp; Warehousing <span class="circ"><svg class="ic"><use href="#i-arrow"/></svg></span></a></li>
+      <li class="rv"><a href="#quote">Domestic Packing <span class="circ"><svg class="ic"><use href="#i-arrow"/></svg></span></a></li>
     </ul>
-  </div>
-</section>
-
-<!-- ============ WHY ============ -->
-<section class="sec why" id="why" aria-labelledby="why-title">
-  <div class="container sec-wrap why-grid">
-    <p class="side-label"><span>Why Choose Us?</span></p>
-    <div class="why-copy">
-      <h2 id="why-title" class="split">Why Mumbai Businesses Trust Neha Logistics</h2>
-      <p class="muted rv">Mumbai has hundreds of transporters. Shops, traders, factories and families book Neha Logistics because we answer the phone, quote honestly and deliver when we say we will.</p>
-      <ul class="checks">
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Honest, written quotes</li>
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Right vehicle for every load</li>
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Experienced drivers</li>
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> On-time delivery</li>
-      </ul>
-      <p class="note rv">Every consignment travels with a lorry receipt (LR) and an item list, so you always know what was loaded and what was delivered.</p>
-    </div>
-    <div class="why-art">
-      <img class="crane-box" src="assets/img/container-crane-neha-logistics-900.webp" srcset="assets/img/container-crane-neha-logistics-560.webp 560w, assets/img/container-crane-neha-logistics-900.webp 900w" sizes="(max-width: 900px) 70vw, 40vw" width="900" height="1350" alt="Neha Logistics shipping container lifted by a crane" loading="lazy">
-    </div>
   </div>
 </section>
 
 <!-- ============ STATEMENT ============ -->
 <section class="statement" aria-label="About Neha Logistics in one line">
   <div class="container">
-    <p class="statement-text" id="statement">Step into <span class="pill"><img src="assets/img/pill-truck.webp" width="240" height="96" alt="" loading="lazy"></span> Neha Logistics, where every load from Mumbai <span class="pill"><img src="assets/img/pill-pallets.webp" width="240" height="96" alt="" loading="lazy"></span> moves on time with the right truck, <span class="pill"><img src="assets/img/pill-loading.webp" width="240" height="96" alt="" loading="lazy"></span> careful handling and <span class="pill"><img src="assets/img/pill-warehouse.webp" width="240" height="96" alt="" loading="lazy"></span> safe delivery across Navi Mumbai and India.</p>
-  </div>
-</section>
-
-<!-- ============ PRESENCE / GLOBE ============ -->
-<section class="presence" id="intercity" aria-labelledby="presence-title">
-  <div class="container presence-head">
-    <h2 id="presence-title" class="split">We deliver goods to more than <em>20 cities</em> across India</h2>
-    <p class="rv">From Mumbai and Navi Mumbai to Pune, Surat, Bangalore, Delhi, Hyderabad and beyond, we run full-truck and part-load transport with door-to-door delivery.</p>
-  </div>
-  <div class="globe-wrap">
-    <div class="globe-spin">
-      <img class="globe" src="assets/img/globe-india-network-1200.webp" srcset="assets/img/globe-india-network-700.webp 700w, assets/img/globe-india-network-1200.webp 1200w" sizes="(max-width: 760px) 130vw, 900px" width="1200" height="1200" alt="Globe showing India, where Neha Logistics transports goods between cities" loading="lazy">
-      <ul class="pins" aria-label="Major cities we serve">
-        <li class="pin pin--home pin--l" style="--x:42.67%;--y:32.69%;--i:0"><span class="pin-dot"></span><span class="pin-label">Mumbai &amp; Navi Mumbai</span></li>
-        <li class="pin pin--n" style="--x:44.17%;--y:33.69%;--i:1"><span class="pin-dot"></span><span class="pin-label">Pune</span></li>
-        <li class="pin pin--l" style="--x:41.67%;--y:28.19%;--i:2"><span class="pin-dot"></span><span class="pin-label">Ahmedabad</span></li>
-        <li class="pin pin--l" style="--x:44.00%;--y:37.70%;--i:3"><span class="pin-dot"></span><span class="pin-label">Goa</span></li>
-        <li class="pin pin--l" style="--x:46.92%;--y:39.87%;--i:4"><span class="pin-dot"></span><span class="pin-label">Bangalore</span></li>
-        <li class="pin pin--r" style="--x:50.25%;--y:39.70%;--i:5"><span class="pin-dot"></span><span class="pin-label">Chennai</span></li>
-        <li class="pin pin--r" style="--x:47.67%;--y:35.70%;--i:6"><span class="pin-dot"></span><span class="pin-label">Hyderabad</span></li>
-        <li class="pin pin--r" style="--x:48.33%;--y:31.69%;--i:7"><span class="pin-dot"></span><span class="pin-label">Nagpur</span></li>
-        <li class="pin pin--n" style="--x:45.42%;--y:30.03%;--i:8"><span class="pin-dot"></span><span class="pin-label">Indore</span></li>
-        <li class="pin pin--l" style="--x:46.50%;--y:24.35%;--i:9"><span class="pin-dot"></span><span class="pin-label">Delhi</span></li>
-        <li class="pin pin--r" style="--x:50.00%;--y:25.44%;--i:10"><span class="pin-dot"></span><span class="pin-label">Lucknow</span></li>
-        <li class="pin pin--r" style="--x:54.58%;--y:29.61%;--i:11"><span class="pin-dot"></span><span class="pin-label">Kolkata</span></li>
-      </ul>
-    </div>
+    <p class="statement-text" id="statement">Step into <span class="pill"><img src="assets/img/pill-truck-highway-300.webp" width="300" height="120" alt="" loading="lazy"></span> Neha Logistics, where every load from Mumbai <span class="pill"><img src="assets/img/pill-cartons-300.webp" width="300" height="120" alt="" loading="lazy"></span> moves on time with the right truck, <span class="pill"><img src="assets/img/pill-expressway-300.webp" width="300" height="120" alt="" loading="lazy"></span> careful handling and <span class="pill"><img src="assets/img/pill-warehouse-aisle-300.webp" width="300" height="120" alt="" loading="lazy"></span> safe delivery across Navi Mumbai and India.</p>
   </div>
 </section>
 
 <!-- ============ ROUTES ============ -->
-<section class="sec routes" aria-labelledby="routes-title">
+<section class="sec sec--dark routes" id="intercity" aria-labelledby="routes-title">
   <div class="container sec-wrap">
     <p class="side-label"><span>Intercity Routes</span></p>
     <div class="sec-head">
       <h2 id="routes-title" class="split">Goods Transport from Mumbai to Anywhere in India</h2>
       <div class="sec-head-side rv">
-        <p>Approximate road distance and usual transit time for a full truck load. Part loads can take a day or two longer, and cars and bikes can travel on the same route.</p>
-        <a class="btn btn-black" href="#quote">Get intercity quote</a>
+        <p>We deliver goods to more than <strong>20 cities</strong> across India. From Mumbai and Navi Mumbai to Pune, Surat, Bangalore, Delhi, Hyderabad and beyond, we run full-truck and part-load transport with door-to-door delivery.</p>
       </div>
     </div>
-    <ul class="route-grid">
-      <li><a href="#quote"><strong>Mumbai to Pune</strong><span>≈150 km · 1 day</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Nashik</strong><span>≈170 km · 1 day</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Alibaug</strong><span>≈95 km · same day</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Pen</strong><span>≈75 km · same day</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Mahad</strong><span>≈170 km · 1 day</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Surat</strong><span>≈285 km · 1–2 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Gujarat</strong><span>Ahmedabad ≈525 km · 2 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Goa</strong><span>≈590 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Indore</strong><span>≈590 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Amravati</strong><span>≈670 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Hyderabad</strong><span>≈710 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Bhopal</strong><span>≈780 km · 3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Nagpur</strong><span>≈830 km · 3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Bangalore</strong><span>≈985 km · 3–4 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Jabalpur</strong><span>≈1,080 km · 3–4 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Rewa</strong><span>≈1,230 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Chennai</strong><span>≈1,335 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Kanpur</strong><span>≈1,330 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Prayagraj</strong><span>≈1,390 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Lucknow</strong><span>≈1,400 km · 4–6 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Delhi</strong><span>≈1,420 km · 4–6 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Gurgaon</strong><span>≈1,400 km · 4–6 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote"><strong>Mumbai to Kolkata</strong><span>≈1,950 km · 6–8 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-      <li><a href="#quote" class="route-more"><strong>Your city not listed?</strong><span>Call 92032 09423</span><i class="dot-arrow"><svg class="ic"><use href="#i-chevron-r"/></svg></i></a></li>
-    </ul>
+    <div class="routes-grid">
+      <aside class="routes-side">
+        <figure class="routes-photo rv">
+          <img src="assets/img/expressway-hill-tunnel-700.webp" srcset="assets/img/expressway-hill-tunnel-700.webp 700w, assets/img/expressway-hill-tunnel-1200.webp 1200w" sizes="(max-width: 1080px) 92vw, 340px" width="1200" height="1500" alt="Multi-lane expressway curving into a tunnel through a green hillside" loading="lazy">
+        </figure>
+        <p class="routes-note rv">Approximate road distance and usual transit time for a full truck load. Part loads can take a day or two longer, and cars and bikes can travel on the same route.</p>
+        <a class="btn btn-white btn-arrow rv" href="#quote">Get intercity quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+      </aside>
+      <ul class="route-grid">
+        <li><a href="#quote"><strong>Mumbai to Pune</strong><span>≈150 km · 1 day</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Nashik</strong><span>≈170 km · 1 day</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Alibaug</strong><span>≈95 km · same day</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Pen</strong><span>≈75 km · same day</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Mahad</strong><span>≈170 km · 1 day</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Surat</strong><span>≈285 km · 1–2 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Gujarat</strong><span>Ahmedabad ≈525 km · 2 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Goa</strong><span>≈590 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Indore</strong><span>≈590 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Amravati</strong><span>≈670 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Hyderabad</strong><span>≈710 km · 2–3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Bhopal</strong><span>≈780 km · 3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Nagpur</strong><span>≈830 km · 3 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Bangalore</strong><span>≈985 km · 3–4 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Jabalpur</strong><span>≈1,080 km · 3–4 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Rewa</strong><span>≈1,230 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Chennai</strong><span>≈1,335 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Kanpur</strong><span>≈1,330 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Prayagraj</strong><span>≈1,390 km · 4–5 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Lucknow</strong><span>≈1,400 km · 4–6 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Delhi</strong><span>≈1,420 km · 4–6 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Gurgaon</strong><span>≈1,400 km · 4–6 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote"><strong>Mumbai to Kolkata</strong><span>≈1,950 km · 6–8 days</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+        <li><a href="#quote" class="route-more"><strong>Your city not listed?</strong><span>Call 92032 09423</span><i class="dot-arrow"><svg class="ic"><use href="#i-arrow"/></svg></i></a></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -337,63 +283,88 @@
         <p>Need a truck or tempo near you? Our vehicles run every day across the Mumbai Metropolitan Region. If your area is not listed, call us. We most likely cover it.</p>
       </div>
     </div>
-    <div class="area-grid">
-      <div class="area-card rv">
-        <h3>Goods Transport in Mumbai</h3>
-        <p>Local and outstation goods transport from the Central, Harbour and Western suburbs and South Mumbai, with loading times planned around heavy-vehicle entry rules.</p>
-        <ul class="chips">
-          <li>Andheri</li><li>Bandra</li><li>Santacruz</li><li>Jogeshwari</li><li>Goregaon</li><li>Chembur</li><li>Bhandup</li><li>Wadala</li><li>Byculla</li><li>CSMT</li>
-        </ul>
-      </div>
-      <div class="area-card rv">
-        <h3>Transport Services in Navi Mumbai</h3>
-        <p>Daily trucks and tempos along the Thane-Belapur industrial belt, around Taloja and Panvel, and to the new nodes near Ulwe and the JNPA port, for shops, offices, warehouses and homes.</p>
-        <ul class="chips">
-          <li>Airoli</li><li>Ghansoli</li><li>Kopar Khairane</li><li>Nerul</li><li>CBD Belapur</li><li>Kharghar</li><li>Kamothe</li><li>Panvel</li><li>Ulwe</li>
-        </ul>
-      </div>
-      <div class="area-card rv">
-        <h3>Thane, Kalyan &amp; Nearby</h3>
-        <p>Our base on Malangad Road, Kalyan East, serves Kalyan West and East, Dombivli including the MIDC area, Badlapur and Thane with same-day vehicles.</p>
-        <ul class="chips">
-          <li>Thane</li><li>Kalyan West</li><li>Kalyan East</li><li>Dombivli</li><li>Badlapur</li>
-        </ul>
-      </div>
+    <div class="area-panels rv" id="areaPanels">
+      <article class="area-panel is-active" tabindex="0">
+        <img src="assets/img/mumbai-bandra-worli-sea-link-800.webp" srcset="assets/img/mumbai-bandra-worli-sea-link-800.webp 800w, assets/img/mumbai-bandra-worli-sea-link-1400.webp 1400w" sizes="(max-width: 900px) 92vw, 60vw" width="1400" height="933" alt="Bandra-Worli Sea Link with the Mumbai skyline behind it" loading="lazy">
+        <div class="area-body">
+          <span class="area-count">10 localities</span>
+          <h3>Goods Transport in Mumbai</h3>
+          <div class="area-more"><div>
+            <p>Local and outstation goods transport from the Central, Harbour and Western suburbs and South Mumbai, with loading times planned around heavy-vehicle entry rules.</p>
+            <ul class="chips">
+              <li>Andheri</li><li>Bandra</li><li>Santacruz</li><li>Jogeshwari</li><li>Goregaon</li><li>Chembur</li><li>Bhandup</li><li>Wadala</li><li>Byculla</li><li>CSMT</li>
+            </ul>
+          </div></div>
+        </div>
+      </article>
+      <article class="area-panel" tabindex="0">
+        <img src="assets/img/navi-mumbai-highway-hills-800.webp" srcset="assets/img/navi-mumbai-highway-hills-800.webp 800w, assets/img/navi-mumbai-highway-hills-1400.webp 1400w" sizes="(max-width: 900px) 92vw, 60vw" width="1400" height="933" alt="Trucks on a highway below green hills near Navi Mumbai" loading="lazy">
+        <div class="area-body">
+          <span class="area-count">9 localities</span>
+          <h3>Transport Services in Navi Mumbai</h3>
+          <div class="area-more"><div>
+            <p>Daily trucks and tempos along the Thane-Belapur industrial belt, around Taloja and Panvel, and to the new nodes near Ulwe and the JNPA port, for shops, offices, warehouses and homes.</p>
+            <ul class="chips">
+              <li>Airoli</li><li>Ghansoli</li><li>Kopar Khairane</li><li>Nerul</li><li>CBD Belapur</li><li>Kharghar</li><li>Kamothe</li><li>Panvel</li><li>Ulwe</li>
+            </ul>
+          </div></div>
+        </div>
+      </article>
+      <article class="area-panel" tabindex="0">
+        <img src="assets/img/mumbai-suburbs-aerial-view-800.webp" srcset="assets/img/mumbai-suburbs-aerial-view-800.webp 800w, assets/img/mumbai-suburbs-aerial-view-1400.webp 1400w" sizes="(max-width: 900px) 92vw, 60vw" width="1400" height="933" alt="Aerial view of Mumbai region suburbs along a railway line" loading="lazy">
+        <div class="area-body">
+          <span class="area-count">5 localities</span>
+          <h3>Thane, Kalyan &amp; Nearby</h3>
+          <div class="area-more"><div>
+            <p>Our base on Malangad Road, Kalyan East, serves Kalyan West and East, Dombivli including the MIDC area, Badlapur and Thane with same-day vehicles.</p>
+            <ul class="chips">
+              <li>Thane</li><li>Kalyan West</li><li>Kalyan East</li><li>Dombivli</li><li>Badlapur</li>
+            </ul>
+          </div></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ============ PRICING ============ -->
 <section class="sec pricing" id="pricing" aria-labelledby="pricing-title">
-  <div class="container sec-wrap pricing-grid">
+  <div class="container sec-wrap">
     <p class="side-label"><span>Pricing</span></p>
-    <div class="pricing-copy">
+    <div class="sec-head">
       <h2 id="pricing-title" class="split">Goods Transport Charges in Mumbai</h2>
-      <p class="muted rv">Wondering what a truck will cost? These are typical price ranges for a single trip. Your exact price depends on the vehicle, the distance and the load, so we always confirm it in a written quote first.</p>
-      <ul class="checks checks--sm">
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Vehicle size and type of goods</li>
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Distance, route and tolls</li>
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Access at the loading point and waiting time</li>
-        <li class="rv"><svg class="ic"><use href="#i-check-circle"/></svg> Full truck or part load, and the date</li>
-      </ul>
+      <div class="sec-head-side rv">
+        <p>Wondering what a truck will cost? These are typical price ranges for a single trip. Your exact price depends on the vehicle, the distance and the load, so we always confirm it in a written quote first.</p>
+      </div>
     </div>
-    <div class="price-wrap rv">
-      <table class="price-table">
-        <caption>Indicative transport charges per trip (2026)</caption>
-        <thead>
-          <tr><th scope="col">Vehicle</th><th scope="col">Within Mumbai / Navi Mumbai</th><th scope="col">Thane, Kalyan ↔ Mumbai, Navi Mumbai</th><th scope="col">Mumbai to Pune / Nashik</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Mini tempo (Tata Ace)</th><td>₹1,200 – ₹2,500</td><td>₹2,000 – ₹3,500</td><td>₹5,000 – ₹7,500</td></tr>
-          <tr><th scope="row">Pickup (Bolero / Dost)</th><td>₹1,800 – ₹3,000</td><td>₹2,800 – ₹4,500</td><td>₹6,500 – ₹9,000</td></tr>
-          <tr><th scope="row">14 ft truck</th><td>₹3,500 – ₹6,000</td><td>₹5,000 – ₹8,000</td><td>₹10,000 – ₹14,000</td></tr>
-          <tr><th scope="row">19–20 ft truck</th><td>₹6,000 – ₹9,000</td><td>₹8,000 – ₹12,000</td><td>₹14,000 – ₹19,000</td></tr>
-          <tr><th scope="row">32 ft container</th><td>₹10,000 – ₹15,000</td><td>₹12,000 – ₹18,000</td><td>₹20,000 – ₹28,000</td></tr>
-          <tr><th scope="row">Bike (per bike)</th><td>₹1,500 – ₹2,500</td><td>₹2,000 – ₹3,500</td><td>₹3,000 – ₹5,000</td></tr>
-        </tbody>
-      </table>
-      <p class="table-note">Prices are indicative and cover the vehicle, driver and fuel. Tolls, loading and unloading labour, GST and goods-in-transit insurance (if chosen) are extra. Part loads are priced by weight and volume.</p>
-      <a class="btn btn-black" href="#quote">Get my exact price</a>
+    <div class="pricing-grid">
+      <div class="price-wrap rv">
+        <table class="price-table">
+          <caption>Indicative transport charges per trip (2026)</caption>
+          <thead>
+            <tr><th scope="col">Vehicle</th><th scope="col">Within Mumbai / Navi Mumbai</th><th scope="col">Thane, Kalyan ↔ Mumbai, Navi Mumbai</th><th scope="col">Mumbai to Pune / Nashik</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Mini tempo (Tata Ace)</th><td>₹1,200 – ₹2,500</td><td>₹2,000 – ₹3,500</td><td>₹5,000 – ₹7,500</td></tr>
+            <tr><th scope="row">Pickup (Bolero / Dost)</th><td>₹1,800 – ₹3,000</td><td>₹2,800 – ₹4,500</td><td>₹6,500 – ₹9,000</td></tr>
+            <tr><th scope="row">14 ft truck</th><td>₹3,500 – ₹6,000</td><td>₹5,000 – ₹8,000</td><td>₹10,000 – ₹14,000</td></tr>
+            <tr><th scope="row">19–20 ft truck</th><td>₹6,000 – ₹9,000</td><td>₹8,000 – ₹12,000</td><td>₹14,000 – ₹19,000</td></tr>
+            <tr><th scope="row">32 ft container</th><td>₹10,000 – ₹15,000</td><td>₹12,000 – ₹18,000</td><td>₹20,000 – ₹28,000</td></tr>
+            <tr><th scope="row">Bike (per bike)</th><td>₹1,500 – ₹2,500</td><td>₹2,000 – ₹3,500</td><td>₹3,000 – ₹5,000</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">Prices are indicative and cover the vehicle, driver and fuel. Tolls, loading and unloading labour, GST and goods-in-transit insurance (if chosen) are extra. Part loads are priced by weight and volume.</p>
+      </div>
+      <aside class="price-side rv">
+        <h3>What decides your price</h3>
+        <ul class="price-factors">
+          <li><svg class="ic"><use href="#i-truck"/></svg> Vehicle size and type of goods</li>
+          <li><svg class="ic"><use href="#i-route"/></svg> Distance, route and tolls</li>
+          <li><svg class="ic"><use href="#i-clock"/></svg> Access at the loading point and waiting time</li>
+          <li><svg class="ic"><use href="#i-box"/></svg> Full truck or part load, and the date</li>
+        </ul>
+        <a class="btn btn-white btn-arrow" href="#quote">Get my exact price <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+      </aside>
     </div>
   </div>
 </section>
@@ -401,57 +372,52 @@
 <!-- ============ TESTIMONIAL ============ -->
 <!-- NOTE: Replace these sample reviews with real customer reviews (e.g. from your Google Business Profile) before going live. -->
 <section class="sec testi" aria-labelledby="testi-title">
-  <div class="container sec-wrap">
-    <p class="side-label"><span>Testimonial</span></p>
-    <h2 id="testi-title" class="visually-hidden">What our customers say about our transport services</h2>
-    <svg class="testi-q testi-q--l" aria-hidden="true"><use href="#i-quote"/></svg>
-    <svg class="testi-q testi-q--r" aria-hidden="true"><use href="#i-quote"/></svg>
-    <div class="testi-stage" id="testiStage">
-      <figure class="testi-slide is-active">
-        <span class="testi-avatar">SP</span>
-        <blockquote>“We send shop stock from Bhandup to our Pune branch every month by part load. It reaches the next day and the rate has never changed after booking.”</blockquote>
-        <figcaption><strong>Sanjay P.</strong><small>Bhandup → Pune</small></figcaption>
-      </figure>
-      <figure class="testi-slide">
-        <span class="testi-avatar">MD</span>
-        <blockquote>“Booked a 14 ft truck from Airoli to Panvel on short notice for our office material. The truck came on time and the price was exactly what they quoted.”</blockquote>
-        <figcaption><strong>Meera D.</strong><small>Airoli → Panvel</small></figcaption>
-      </figure>
-      <figure class="testi-slide">
-        <span class="testi-avatar">RK</span>
-        <blockquote>“Our goods and car went from Thane to Bangalore in one container. Regular updates on the phone and everything reached safely in four days.”</blockquote>
-        <figcaption><strong>Rohit K.</strong><small>Thane → Bangalore</small></figcaption>
-      </figure>
-      <figure class="testi-slide">
-        <span class="testi-avatar">IS</span>
-        <blockquote>“We use their 32 ft container for factory goods from Dombivli MIDC to Surat. Reliable drivers and a proper LR every single time.”</blockquote>
-        <figcaption><strong>Imran S.</strong><small>Dombivli → Surat</small></figcaption>
-      </figure>
+  <div class="container testi-grid">
+    <div class="testi-side">
+      <p class="side-label"><span>Testimonials</span></p>
+      <h2 id="testi-title" class="split">What Customers Say About Our Transport Services</h2>
+      <div class="testi-nav rv">
+        <button class="testi-btn" id="tPrev" aria-label="Previous review"><svg class="ic" style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+        <button class="testi-btn testi-btn--next" id="tNext" aria-label="Next review"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <span class="testi-count" id="tCount" aria-hidden="true">01 / 04</span>
+      </div>
     </div>
-    <div class="testi-nav">
-      <button class="testi-btn" id="tPrev" aria-label="Previous review"><svg class="ic" style="transform:rotate(180deg)"><use href="#i-chevron-r"/></svg></button>
+    <div class="testi-main rv">
+      <svg class="testi-q" aria-hidden="true"><use href="#i-quote"/></svg>
+      <div class="testi-stage" id="testiStage">
+        <figure class="testi-slide is-active">
+          <blockquote>“We send shop stock from Bhandup to our Pune branch every month by part load. It reaches the next day and the rate has never changed after booking.”</blockquote>
+          <figcaption><span class="testi-avatar">SP</span><span><strong>Sanjay P.</strong><small>Bhandup → Pune</small></span></figcaption>
+        </figure>
+        <figure class="testi-slide">
+          <blockquote>“Booked a 14 ft truck from Airoli to Panvel on short notice for our office material. The truck came on time and the price was exactly what they quoted.”</blockquote>
+          <figcaption><span class="testi-avatar">MD</span><span><strong>Meera D.</strong><small>Airoli → Panvel</small></span></figcaption>
+        </figure>
+        <figure class="testi-slide">
+          <blockquote>“Our goods and car went from Thane to Bangalore in one container. Regular updates on the phone and everything reached safely in four days.”</blockquote>
+          <figcaption><span class="testi-avatar">RK</span><span><strong>Rohit K.</strong><small>Thane → Bangalore</small></span></figcaption>
+        </figure>
+        <figure class="testi-slide">
+          <blockquote>“We use their 32 ft container for factory goods from Dombivli MIDC to Surat. Reliable drivers and a proper LR every single time.”</blockquote>
+          <figcaption><span class="testi-avatar">IS</span><span><strong>Imran S.</strong><small>Dombivli → Surat</small></span></figcaption>
+        </figure>
+      </div>
       <div class="testi-dots" id="tDots"></div>
-      <button class="testi-btn testi-btn--next" id="tNext" aria-label="Next review"><svg class="ic"><use href="#i-chevron-r"/></svg></button>
     </div>
   </div>
 </section>
 
 <!-- ============ QUOTE ============ -->
 <section class="quote" id="quote" aria-labelledby="quote-title">
-  <svg class="ribbon quote-ribbon" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-80 520 C 240 640 380 260 640 320 S 980 640 1180 460 S 1440 120 1560 200">
-      <animate attributeName="d" dur="15s" repeatCount="indefinite"
-        values="M-80 520 C 240 640 380 260 640 320 S 980 640 1180 460 S 1440 120 1560 200;
-                M-80 480 C 260 580 400 320 660 360 S 960 580 1160 420 S 1420 180 1560 240;
-                M-80 520 C 240 640 380 260 640 320 S 980 640 1180 460 S 1440 120 1560 200"/>
-    </path>
-  </svg>
   <div class="container quote-grid">
     <div class="quote-copy">
+      <p class="side-label"><span>Free quote · No obligation</span></p>
       <h2 id="quote-title" class="split">Get a Free Transport Quote in 2 Minutes</h2>
       <p class="rv">Tell us what you are sending and where, and we will call you back with a clear price. Prefer to talk? Call <a href="tel:+919203209423">92032 09423</a> or <a href="tel:+918828785358">88287 85358</a>.</p>
-      <img class="quote-mover" src="assets/img/logistics-staff-neha-560.webp" srcset="assets/img/logistics-staff-neha-360.webp 360w, assets/img/logistics-staff-neha-560.webp 560w" sizes="260px" width="560" height="1378" alt="" loading="lazy">
-      <img class="quote-boxes" src="assets/img/cartons-on-pallet-360.webp" width="360" height="420" alt="" loading="lazy">
+      <ul class="quote-contacts">
+        <li class="rv"><a href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg><span><small>Call us</small>+91 92032 09423</span></a></li>
+        <li class="rv"><a href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20transport%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg><span><small>WhatsApp</small>Chat with our team</span></a></li>
+      </ul>
     </div>
     <form class="quote-form rv" id="quoteForm" data-quote-form novalidate>
       <div class="field">
@@ -473,7 +439,7 @@
       <div class="field">
         <label for="qSize">What are you sending?</label>
         <select id="qSize" name="size">
-          <option>Shop / office goods</option><option>Commercial / factory load</option><option selected>Household goods</option>
+          <option>Shop / office goods</option><option>Commercial / factory load</option><option selected>Local household</option><option>Domestic household</option>
           <option>Part load (a few items)</option><option>Full truck load</option><option>Car</option><option>Bike</option>
         </select>
       </div>
@@ -500,7 +466,7 @@
       <p class="muted rv">Quick answers to what people ask us most before booking a truck. Still unsure? Call or WhatsApp us and talk to a real person.</p>
       <div class="btn-row rv">
         <a class="btn btn-black" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> 92032 09423</a>
-        <a class="btn btn-lime" href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20transport%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a>
+        <a class="btn btn-wa" href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20transport%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a>
       </div>
     </div>
     <div class="faq-list">
@@ -542,10 +508,12 @@
 
 <!-- ============ LOCAL GUIDE (long-form SEO content) ============ -->
 <section class="sec guide" aria-labelledby="guide-title">
-  <div class="container sec-wrap">
+  <div class="container sec-wrap guide-grid">
     <p class="side-label"><span>Transport Guide</span></p>
-    <div class="guide-wrap">
+    <div class="guide-side">
       <h2 id="guide-title" class="split">How to Choose Goods Transport &amp; Logistics Services in Mumbai</h2>
+    </div>
+    <div class="guide-wrap">
       <div class="guide-body" id="guideBody">
         <p>Mumbai is India's busiest commercial city. Every day thousands of trucks carry stock from wholesale markets, warehouses and factories to shops, offices and homes across the Mumbai Metropolitan Region, and out to Pune, Gujarat, Delhi and the south. With so many transporters to choose from, it pays to pick your <strong>goods transport services in Mumbai</strong> carefully.</p>
         <h3>Local goods transport inside Mumbai</h3>

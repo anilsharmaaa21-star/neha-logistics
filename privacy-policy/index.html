@@ -7,7 +7,7 @@
 <meta name="description" content="How Neha Logistics, Kalyan collects, uses and protects your personal information when you request a transport quote or contact us.">
 <link rel="canonical" href="https://nehalogistics.com/privacy-policy/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#1C1C1C">
+<meta name="theme-color" content="#0B0D0C">
 <meta name="geo.region" content="IN-MH">
 <meta name="geo.placename" content="Kalyan, Maharashtra">
 
@@ -36,8 +36,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=99876060">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/clash-display-variable.woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css?v=d58f59ef">
 <script>document.documentElement.classList.add('js');</script>
 
 <!-- Structured data -->
@@ -234,7 +235,7 @@
         "@type": "ImageObject",
         "url": "https://nehalogistics.com/assets/img/og-image.jpg"
       },
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-11-19",
       "breadcrumb": {
         "@id": "https://nehalogistics.com/privacy-policy/#breadcrumb"
       }
@@ -304,13 +305,20 @@
   <div class="hdr-bar">
     <a class="hdr-logo" href="/" aria-label="Neha Logistics – Home">
       <span class="hdr-logo-badge"><img src="/assets/img/logo-mark.webp" width="360" height="302" alt="Neha Logistics logo"></span>
-      <span class="hdr-logo-text">Neha Logistics</span>
+      <span class="hdr-logo-text">Neha <em>Logistics</em></span>
     </a>
+    <nav class="hdr-nav" aria-label="Primary">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/about-us/" data-nav="about">About Us</a>
+      <a href="/#services">Services</a>
+      <a href="/#intercity">Routes</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/contact-us/" data-nav="contact">Contact</a>
+    </nav>
     <div class="hdr-right">
-      <a class="hdr-phone" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> +91 92032 09423</a>
-      <a class="hdr-call" href="tel:+919203209423" aria-label="Call Neha Logistics"><svg class="ic"><use href="#i-phone"/></svg></a>
+      <a class="hdr-cta" href="tel:+919203209423" aria-label="Call Neha Logistics on 92032 09423"><svg class="ic"><use href="#i-phone"/></svg><span>92032 09423</span></a>
       <button class="hdr-menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel">
-        <span></span><span></span><span></span>
+        <span></span><span></span>
       </button>
     </div>
   </div>
@@ -334,7 +342,7 @@
         <a class="menu-mail" href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a>
         <p class="menu-label">Visit us</p>
         <p class="menu-addr">Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306</p>
-        <a class="btn btn-lime" href="/contact-us/#quote">Get a free quote <svg class="ic ic-sm"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-white btn-arrow" href="/contact-us/#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
       </div>
     </div>
   </nav>
@@ -351,7 +359,7 @@
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Privacy Policy</li></ol></nav>
       <h1 id="page-title" class="split">Privacy Policy</h1>
       <p class="lead">How Neha Logistics collects, uses and protects the information you share with us.</p>
-      <span class="updated">Last updated: 18 November 2026</span>
+      <span class="updated">Last updated: 19 November 2026</span>
     </div>
   </div>
 </section>
@@ -461,8 +469,15 @@
 
 <!-- ============ FOOTER ============ -->
 <footer class="ftr" id="contact">
-  <img class="ftr-art" src="/assets/img/truck-line-art.webp" width="1200" height="801" alt="" aria-hidden="true" loading="lazy">
   <div class="container">
+    <div class="ftr-cta">
+      <p class="ftr-cta-title">Have goods to move?<br>Let's get your truck booked.</p>
+      <div class="ftr-cta-btns">
+        <a class="btn btn-white btn-arrow" href="/contact-us/#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a class="btn btn-ghost" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> +91 92032 09423</a>
+      </div>
+    </div>
+
     <div class="ftr-grid">
       <nav class="ftr-col" aria-label="Company">
         <h3>Company</h3>
@@ -497,29 +512,28 @@
         </ul>
       </nav>
       <div class="ftr-col ftr-ask">
-        <h3>Have a Question? Write to Us!</h3>
+        <h3>Want a call back?</h3>
         <form class="ftr-form" id="footerForm" novalidate>
           <label class="visually-hidden" for="fPhone">Your mobile number</label>
           <input id="fPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="Your mobile number">
-          <button type="submit" aria-label="Request a call back on WhatsApp"><svg class="ic"><use href="#i-chevron-r"/></svg></button>
+          <button type="submit" aria-label="Request a call back on WhatsApp"><svg class="ic"><use href="#i-arrow"/></svg></button>
         </form>
-        <ul class="socials">
-          <li><a href="https://wa.me/919203209423" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-whatsapp"/></svg></a></li>
-          <li><a href="tel:+919203209423" aria-label="Call 92032 09423"><svg class="ic"><use href="#i-phone"/></svg></a></li>
-          <li><a href="mailto:nehalogisticpackersandmovers@gmail.com" aria-label="Email Neha Logistics"><svg class="ic"><use href="#i-mail"/></svg></a></li>
-          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Dwarli%2C+Malang+Road%2C+Kalyan+East%2C+Maharashtra+421306" target="_blank" rel="noopener" aria-label="Find us on Google Maps"><svg class="ic"><use href="#i-map"/></svg></a></li>
-        </ul>
         <address>
           <strong>Neha Logistics</strong><br>
           Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306<br>
           <a href="tel:+919203209423">+91 92032 09423</a> · <a href="tel:+918828785358">+91 88287 85358</a><br>
           <a href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a>
         </address>
+        <ul class="socials">
+          <li><a href="https://wa.me/919203209423" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-whatsapp"/></svg></a></li>
+          <li><a href="tel:+919203209423" aria-label="Call 92032 09423"><svg class="ic"><use href="#i-phone"/></svg></a></li>
+          <li><a href="mailto:nehalogisticpackersandmovers@gmail.com" aria-label="Email Neha Logistics"><svg class="ic"><use href="#i-mail"/></svg></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Dwarli%2C+Malang+Road%2C+Kalyan+East%2C+Maharashtra+421306" target="_blank" rel="noopener" aria-label="Find us on Google Maps"><svg class="ic"><use href="#i-map"/></svg></a></li>
+        </ul>
       </div>
     </div>
 
     <a class="ftr-logo" href="/" aria-label="Neha Logistics home">
-      <img src="/assets/img/logo-mark.webp" width="360" height="302" alt="" loading="lazy">
       <span>Neha Logistics</span>
     </a>
   </div>
@@ -538,6 +552,6 @@
   <a href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20transport%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a>
   <a href="/contact-us/#quote" class="mobile-bar-cta">Free Quote</a>
 </div>
-<script src="/assets/js/main.js?v=dd416e3f" defer></script>
+<script src="/assets/js/main.js?v=629a9b13" defer></script>
 </body>
 </html>

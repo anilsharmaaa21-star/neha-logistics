@@ -74,7 +74,7 @@ BASE = """<!doctype html>
 <meta name="description" content="{{description}}">
 <link rel="canonical" href="{{canonical}}">
 <meta name="robots" content="{{robots}}">
-<meta name="theme-color" content="#1C1C1C">
+<meta name="theme-color" content="#0B0D0C">
 <meta name="geo.region" content="IN-MH">
 <meta name="geo.placename" content="Kalyan, Maharashtra">
 
@@ -103,7 +103,8 @@ BASE = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {{head_extra}}
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/clash-display-variable.woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css?v={{css_v}}">
 <script>document.documentElement.classList.add('js');</script>
 
