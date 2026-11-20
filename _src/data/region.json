@@ -1,0 +1,52 @@
+{
+ "_note": "Traffic rules and tolls per zone, with the news reports they come from. Checked on the date below. Update here and every city page follows.",
+ "checked": "2026-11-19",
+ "locality_zones": {
+  "csmt": "south-mumbai", "byculla": "south-mumbai",
+  "wadala": "mumbai", "bandra": "mumbai", "santacruz": "mumbai", "andheri": "mumbai", "jogeshwari": "mumbai", "goregaon": "mumbai", "chembur": "mumbai", "bhandup": "mumbai",
+  "thane": "thane", "kalyan": "thane", "kalyan-west": "thane", "kalyan-east": "thane", "dombivli": "thane", "badlapur": "thane",
+  "airoli": "navi", "ghansoli": "navi", "kopar-khairane": "navi", "nerul": "navi", "belapur": "navi", "kharghar": "navi", "kamothe": "navi", "panvel": "navi", "ulwe": "navi"
+ },
+ "zones": {
+  "south-mumbai": {
+   "name": "South Mumbai",
+   "row_label": "Heavy trucks in South Mumbai",
+   "bands": [[0, 7, "ok", "Heavy trucks allowed"], [7, 24, "ban", "No heavy trucks, 7 am to midnight"]],
+   "summary": "Since 1 February 2026 the Mumbai Traffic Police bar heavy vehicles from South Mumbai between 7 am and midnight; they may enter only from midnight to 7 am. Vehicles carrying essential goods (vegetables, milk, bread, drinking water, fuel) are exempt. Heavy vehicles are banned on the Eastern Freeway round the clock. The reports do not define a heavy vehicle by weight; mini tempos and pickups are light commercial vehicles and are what transporters use for daytime work.",
+   "sources": [["Free Press Journal, 30 Jan 2026: Mumbai heavy-vehicle hours from 1 February", "https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not"]]
+  },
+  "mumbai": {
+   "name": "Mumbai city and suburbs",
+   "row_label": "Heavy trucks in Mumbai city",
+   "bands": [[8, 11, "ban", "8 to 11 am"], [17, 21, "ban", "5 to 9 pm"]],
+   "summary": "Since 1 February 2026 the Mumbai Traffic Police bar heavy vehicles across the city during peak hours, 8 am to 11 am and 5 pm to 9 pm. South Mumbai is stricter (heavy vehicles only from midnight to 7 am). Vehicles carrying essential goods are exempt. Heavy vehicles are banned on the Eastern Freeway round the clock. The reports do not define a heavy vehicle by weight; mini tempos and pickups are light commercial vehicles.",
+   "sources": [["Free Press Journal, 30 Jan 2026: Mumbai heavy-vehicle hours from 1 February", "https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not"]]
+  },
+  "thane": {
+   "name": "Thane, Kalyan, Dombivli and Badlapur (Thane Police Commissionerate)",
+   "row_label": "Multi-axle trucks, Thane police limits",
+   "bands": [[6, 11, "watch", "6 to 11 am"], [17, 23, "watch", "5 to 11 pm"]],
+   "summary": "We found no standing daily ban for the Thane commissionerate area. The Thane Traffic Police issue temporary orders instead. The order of 20 September to 2 October 2025 barred heavy multi-axle vehicles (10-wheelers and above) from 6 am to 11 am and 5 pm to 11 pm, and allowed them from 11 am to 5 pm and 11 pm to 6 am, with essential goods exempt. Check points named in it include Gandhari Chowk and Bapgaon (Kalyan), the Shahad bridge road, Kharwai Naka (Ambernath), Anandnagar check naka (Kopri), Model check post on LBS Road (Wagle Estate) and Gaimukh on Ghodbunder Road. Ghodbunder Road has had separate night-only orders for heavy vehicles during roadworks. Kalyan-Shil Road had night closures in 2026 for Metro Line 12 girder work.",
+   "sources": [["Free Press Journal, 20 Sep 2025: Thane peak-hour order for multi-axle vehicles", "https://www.freepressjournal.in/mumbai/thane-traffic-police-restricts-heavy-vehicles-during-peak-hours-to-ease-congestion-until-october-2-check-timings-restrictions-more"]]
+  },
+  "navi": {
+   "name": "Navi Mumbai and Panvel (Navi Mumbai Police Commissionerate)",
+   "row_label": "Heavy trucks, Navi Mumbai police limits",
+   "bands": [],
+   "empty": "No fixed daily ban found. Event-day orders are announced separately.",
+   "summary": "We found no standing daily heavy-vehicle ban for Navi Mumbai. The Navi Mumbai traffic police announce bans for specific days instead, for example 6 am to 10 pm on 8 October 2025 for the airport inauguration, and on festival and VIP-visit days. Trucks heading on into Mumbai meet the Mumbai peak-hour ban (8 to 11 am, 5 to 9 pm) at Vashi and Airoli, and trucks heading to Thane meet Thane's temporary orders.",
+   "sources": [["Free Press Journal, Oct 2025: an event-day heavy-vehicle ban in Navi Mumbai", "https://www.freepressjournal.in/amp/mumbai/heavy-vehicles-banned-across-navi-mumbai-on-october-8-for-nmia-inauguration-by-pm-modi"],
+               ["Free Press Journal, 30 Jan 2026: Mumbai heavy-vehicle hours from 1 February", "https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not"]]
+  }
+ },
+ "tolls": {
+  "summary": "At the five Mumbai entry points (Vashi, Airoli bridge, Mulund on LBS Road, Mulund on the Eastern Express Highway, Dahisar) cars have been toll-free since October 2024. Goods vehicles pay. From 1 October 2026 the reported rates per trip are Rs 90 for light commercial vehicles, Rs 180 for trucks and Rs 225 for heavy motor vehicles. The operator's contract was reported as due to expire in 2026, so the rates may change.",
+  "sources": [["Free Press Journal, 30 Sep 2026: Mumbai entry-point toll rates from 1 October", "https://www.freepressjournal.in/mumbai/mumbai-entry-toll-hike-from-october-1-may-push-up-vegetable-fruit-prices-trucks-to-pay-180"]]
+ },
+ "other_facts": [
+  "Samruddhi Mahamarg (Mumbai-Nagpur expressway) has been open end to end since 5 June 2025. Its Mumbai-side entry is at Amane near Bhiwandi, close to Padgha on the Mumbai-Nashik highway.",
+  "Navi Mumbai International Airport began commercial passenger flights on 25 December 2025 and dedicated freighter flights in August 2026. Mumbai airport (CSMIA) paused dedicated freighter operations from August 2026 until May 2027, so several cargo airlines moved to Navi Mumbai.",
+  "Atal Setu (Sewri to Nhava Sheva sea link) is tolled. Heavy vehicles are not allowed on the Eastern Freeway at its Mumbai end.",
+  "The Airoli-Katai Naka road (tunnel under Parsik Hill) was reported in May 2026 as nearly complete and due to open late 2026. Do not write that it is open unless you verify it."
+ ]
+}

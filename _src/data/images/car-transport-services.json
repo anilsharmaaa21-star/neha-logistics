@@ -1,0 +1,47 @@
+{
+ "car-carrier-truck-loaded-with-cars": {
+  "alt": "White truck with a two-deck car carrier trailer loaded with several cars, parked on a tree-lined road",
+  "caption": "A two-deck carrier like this takes several cars on one trip, so each owner pays for a share of the deck.",
+  "credit_label": "Loaded car carrier",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Elite Transport Solutions",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/car-transport-truck-on-road-in-heathwood-34539243/",
+   "changes": "cropped and resized"
+  }
+ },
+ "car-unloaded-from-enclosed-trailer": {
+  "alt": "Turquoise sports car with an orange stripe on the ramp of an enclosed transport trailer with its cover rolled up",
+  "caption": "In an enclosed body the car is shut away from rain, dust and stone chips for the whole trip.",
+  "credit_label": "Enclosed trailer",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Ashlyn Decorges",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/vibrant-sports-car-unloaded-from-transporter-39627575/",
+   "changes": "cropped and resized"
+  }
+ },
+ "car-wheels-strapped-on-flatbed": {
+  "alt": "Old red coupe on a three-axle flatbed trailer, held down by ratchet straps passed over its front and rear wheels",
+  "caption": "Straps over the wheels hold the car by its tyres, so the body and suspension are not pulled against the deck.",
+  "credit_label": "Car strapped on flatbed",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Mike Bird",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/red-coupe-on-flatbed-trailer-943930/",
+   "changes": "cropped and resized"
+  }
+ }
+}

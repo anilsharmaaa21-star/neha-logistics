@@ -1,0 +1,203 @@
+{
+ "slug": "full-truck-load-transport",
+ "name": "Full Truck Load Transport",
+ "short": "A dedicated truck or closed container for your goods only, driven straight from pickup to delivery.",
+ "img": "full-truck-load-transport",
+ "img_alt": "Three white trucks on a highway for full truck load transport",
+ "img2": [
+  "goods-truck-indian-highway-900.webp",
+  "goods-truck-indian-highway-1600.webp",
+  "Loaded goods truck with a covered trailer beside an Indian highway"
+ ],
+ "title": "Full Truck Load Transport from Mumbai | Neha Logistics",
+ "description": "Full truck load from Mumbai: truck sizes and capacity, indicative rates, when a whole truck is cheaper per kg, and heavy-vehicle hours and tolls in the region.",
+ "h1": [
+  "Full Truck Load",
+  "Transport from Mumbai"
+ ],
+ "lead": "A full truck load is a truck or closed container booked for your goods alone, loaded once at your gate and unloaded once at the destination. It pays off when the goods fill most of the vehicle, or are too fragile or urgent to share space.",
+ "facts": [
+  "14 ft to 32 ft vehicles",
+  "No reloading on the way",
+  "LR with every load"
+ ],
+ "label": "Full Truck Load (FTL)",
+ "intro_h2": "Full Truck Load vs Part Load",
+ "intro": [
+  "The difference is who else is on board. A part load shares the truck and often changes vehicles at a godown. A full truck drives from your pickup to your drop without reloading, so goods are handled once at each end.",
+  "For a few cartons, <a class=\"text-link\" href=\"/part-load-transport/\">part load from Mumbai</a> costs less. A whole household is booked as <a class=\"text-link\" href=\"/home-shifting-services/\">house shifting</a>, with packing by our crew."
+ ],
+ "points": [
+  "One customer per truck",
+  "Open trucks and closed containers",
+  "Local and intercity routes"
+ ],
+ "feat_h2": "What a Full Truck Booking Includes",
+ "feat_text": "What the fare for a dedicated vehicle buys.",
+ "features": [
+  [
+   "Dedicated vehicle",
+   "Only your goods are on board from loading to unloading."
+  ],
+  [
+   "Size matched to the load",
+   "From a 14 ft truck to a 32 ft container, picked from your weight and volume."
+  ],
+  [
+   "Written quote",
+   "Freight first, with tolls, loaders and GST listed separately."
+  ],
+  [
+   "Lorry receipt",
+   "Every load travels with an LR and an item list."
+  ]
+ ],
+ "opt_h2": "Truck Sizes and FTL Capacity",
+ "opt_text": "Typical payloads by class. Send the weight and photos and we suggest the size.",
+ "options": [
+  [
+   "14 ft truck",
+   "About 3.5 to 4 tonnes. Shop stock or a small factory dispatch."
+  ],
+  [
+   "19 to 20 ft truck",
+   "About 7 to 9 tonnes. Bulk cartons, wholesale stock and long items."
+  ],
+  [
+   "32 ft container",
+   "About 7 tonnes single axle, up to about 15 multi-axle. Closed body."
+  ],
+  [
+   "Not a full load?",
+   "Under a tonne or two, a tempo or a part load usually costs less."
+  ]
+ ],
+ "good_for": [
+  "Factory dispatches",
+  "Wholesale stock",
+  "Machinery",
+  "Fragile or urgent loads"
+ ],
+ "prices": [
+  2,
+  3,
+  4
+ ],
+ "price_h2": "Full Truck Load Charges from Mumbai",
+ "quote_option": "Full truck load",
+ "faq_h2": "Questions About Booking a Whole Truck",
+ "faqs": [
+  [
+   "How do I know if my goods fill a full truck?",
+   "Compare the total weight and volume with the payloads above. If the goods fill most of a truck's floor or weight, a full truck is usually the better buy. At half a truck or less, compare it with a part load quote. Send the list and we will name the size."
+  ],
+  [
+   "Who loads and unloads a full truck?",
+   "The driver handles the vehicle and ties the load. Loaders at either end are added at booking, and our crew can pack loose goods first."
+  ],
+  [
+   "How many days does a full truck take from Mumbai?",
+   "Usually a day to Pune or Nashik, 2 to 3 days to Hyderabad, 3 to 4 days to Bangalore and 4 to 6 days to Delhi. The <a class=\"text-link\" href=\"/intercity-transport/\">route list for moves from Mumbai</a> gives all 23 cities."
+  ]
+ ],
+ "sections": [
+  {
+   "after": "prices",
+   "label": "Cost per Kg",
+   "h2": "When a Whole Truck Is Cheaper per Kg",
+   "lead": "Half empty or full, a truck costs about the same.",
+   "paras": [
+    "The chart divides each indicative Mumbai to Pune or Nashik fare by the typical payload. Filled, a 19 to 20 ft truck works out at roughly ₹1.6 to ₹2.7 a kg, against ₹6.7 to ₹10 in a [mini tempo on hire](/tempo-service-in-mumbai/).",
+    "With only 3 tonnes on board, the same truck costs about ₹4.7 to ₹6.3 a kg, and a part load may cost less."
+   ],
+   "blocks": [
+    {
+     "type": "range",
+     "title": "Cost per kg at full payload, Mumbai to Pune or Nashik",
+     "sub": "Indicative fare divided by typical payload. Each bar runs from the low to the high end.",
+     "groups": [
+      {
+       "name": "",
+       "rows": [
+        [
+         "Mini tempo",
+         6.7,
+         10
+        ],
+        [
+         "Pickup",
+         4.3,
+         7.5
+        ],
+        [
+         "14 ft truck",
+         2.5,
+         4
+        ],
+        [
+         "19 to 20 ft truck",
+         1.6,
+         2.7
+        ],
+        [
+         "32 ft container",
+         1.3,
+         4
+        ]
+       ]
+      }
+     ],
+     "source": "Source: Neha Logistics calculation from its indicative 2026 fares and typical payloads, {{updated}}. The 32 ft range is wide because payload depends on the axle type. Tolls, loaders and GST are extra."
+    }
+   ]
+  },
+  {
+   "after": "prices",
+   "style": "white",
+   "label": "Hours and Tolls",
+   "h2": "Heavy-Vehicle Hours and Tolls Around Mumbai",
+   "lead": "Each police area sets its own truck hours, so a trip is planned around the strictest one on the way.",
+   "paras": [
+    "The Eastern Freeway is closed to heavy vehicles all day. Thane's police issue temporary orders rather than a fixed rule: the one in force from 20 September to 2 October 2025 kept multi-axle trucks out from 6 to 11 am and 5 to 11 pm.",
+    "Goods vehicles pay at the five Mumbai entry points, Vashi, Airoli, the two Mulund nakas and Dahisar: from 1 October 2026, a reported ₹180 a trip for a truck and ₹225 for a heavy motor vehicle."
+   ],
+   "blocks": [
+    {
+     "chart": "truck_hours"
+    },
+    {
+     "fig": "multi-axle-tata-truck-tarpaulin-load"
+    }
+   ]
+  },
+  {
+   "after": "prices",
+   "label": "Highways",
+   "h2": "Highways Out of the Mumbai Region",
+   "lead": "Our Kalyan East base sits close to the eastern gateways.",
+   "paras": [
+    "By road from Kalyan East, the Mumbai-Nashik highway at Padgha is about 28 km, the Expressway start at Kalamboli near [Panvel](/packers-and-movers-in-panvel/) about 30 km, the Goa highway at Palaspe about 37 km and NH48 towards Gujarat about 39 km.",
+    "Pune, Bangalore and Hyderabad loads take the Expressway, Nashik and Indore the Nashik highway, Surat and Delhi NH48. Nagpur can use the Samruddhi Mahamarg from Amane near Bhiwandi. Shifting a home instead? See [intercity moves](/intercity-transport/)."
+   ],
+   "blocks": [
+    {
+     "fig": "tata-container-truck-on-highway"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "Free Press Journal, 30 Jan 2026: Mumbai heavy-vehicle hours",
+   "https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not"
+  ],
+  [
+   "Free Press Journal, 20 Sep 2025: Thane order for multi-axle vehicles",
+   "https://www.freepressjournal.in/mumbai/thane-traffic-police-restricts-heavy-vehicles-during-peak-hours-to-ease-congestion-until-october-2-check-timings-restrictions-more"
+  ],
+  [
+   "Free Press Journal, 30 Sep 2026: Mumbai entry toll rates",
+   "https://www.freepressjournal.in/mumbai/mumbai-entry-toll-hike-from-october-1-may-push-up-vegetable-fruit-prices-trucks-to-pay-180"
+  ]
+ ]
+}

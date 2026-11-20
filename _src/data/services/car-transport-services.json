@@ -1,0 +1,244 @@
+{
+ "slug": "car-transport-services",
+ "name": "Car Transport Services",
+ "short": "Cars moved between cities on an open carrier or in a closed container, with the condition noted at pickup and checked at delivery.",
+ "img": "car-transport-carrier",
+ "img_alt": "Worker in a hi-vis jacket climbing a ladder beside a white car on the upper deck of a car carrier truck",
+ "img2": [
+  "car-carrier-truck-loaded-with-cars-800.webp",
+  "car-carrier-truck-loaded-with-cars-1400.webp",
+  "White truck with a two-deck car carrier trailer loaded with several cars, parked on a tree-lined road"
+ ],
+ "title": "Car Transport Services from Mumbai | Neha Logistics",
+ "description": "Car transport services from Mumbai, Thane and Kalyan by open carrier or closed container: papers, handover checks, transit days and re-registration rules.",
+ "h1": [
+  "Car Transport Services",
+  "From Mumbai to Other Cities"
+ ],
+ "lead": "Your car travels on a carrier or in a closed container while you travel separately. We collect it from your building and hand it over at the new address.",
+ "facts": [
+  "Open carrier or closed container",
+  "Condition checked at both ends",
+  "Written quote for your route"
+ ],
+ "label": "Car Transport",
+ "intro_h2": "Moving a Car to Another City Without Driving It",
+ "intro": [
+  "Our <strong>car transport services</strong> move a car from Mumbai, <a class=\"text-link\" href=\"/packers-and-movers-in-thane/\">Thane</a>, <a class=\"text-link\" href=\"/packers-and-movers-in-kalyan/\">Kalyan</a> or Navi Mumbai to another city on an open car carrier or in a closed container. We collect it at your building, note its condition with you, strap it down for the trip and hand it over at the new address against the same notes. The price for your route is quoted in writing first.",
+  "Driving to Bangalore yourself means about 985 km of fuel, tolls and tyre wear, and two long days at the wheel during a house move."
+ ],
+ "points": [
+  "Open carrier or closed container",
+  "Pickup from your building",
+  "Car and household on one booking"
+ ],
+ "feat_h2": "What Our Car Transport Services Cover",
+ "feat_text": "One booking takes the car from your gate to the new address.",
+ "features": [
+  [
+   "Condition noted",
+   "Scratches, dents and the odometer reading are written down with you."
+  ],
+  [
+   "Strapped for the trip",
+   "Wheels are strapped to the deck so the car cannot roll."
+  ],
+  [
+   "Handover check",
+   "At delivery you compare the car with the pickup notes."
+  ]
+ ],
+ "opt_h2": "Three Ways to Send Your Car",
+ "opt_text": "Send the car model, both cities and your date, and we will say which option suits it.",
+ "options": [
+  [
+   "Open car carrier",
+   "The usual choice. The car shares a two-deck carrier with other cars, which keeps the cost down."
+  ],
+  [
+   "Closed container",
+   "The car travels in an enclosed body, out of rain and road dust."
+  ],
+  [
+   "With your household",
+   "Moving home to the same city? Car and goods are planned together, with one quote."
+  ]
+ ],
+ "good_for": [
+  "Job transfers",
+  "Families moving city",
+  "Cars bought or sold in another city"
+ ],
+ "quote_option": "Car",
+ "faq_h2": "Car Transport Questions",
+ "faqs": [
+  [
+   "How much does car transport from Mumbai to Delhi or Bangalore cost?",
+   "We do not publish a fixed car rate, because the price depends on the car's size, carrier or container, and the exact pickup and delivery points. Delhi is about 1,420 km by road and Bangalore about 985 km, so Delhi costs more. Send the model, both pin codes and the date through our <a class=\"text-link\" href=\"/contact-us/\">contact page</a> for a written quote."
+  ],
+  [
+   "Can I leave luggage in the boot during car transport?",
+   "Please do not. Loose things slide about and mark the interior, and anything left in the car is not on the item list, so nobody can check it at delivery. Pack it with your household goods instead."
+  ],
+  [
+   "Do I have to re-register my car after moving to another state?",
+   "Only if it stays there more than 12 months, under section 47 of the Motor Vehicles Act, 1988. A car with a BH series number does not need a new one when you move."
+  ],
+  [
+   "Can my car travel with my household goods?",
+   "Yes. Book both together and we plan them for the same route and week, with one written quote. The household goes in its own truck. See our <a class=\"text-link\" href=\"/home-shifting-services/\">house shifting service</a> for that side of the move."
+  ]
+ ],
+ "sections": [
+  {
+   "after": "options",
+   "style": "white",
+   "layout": "split",
+   "label": "Carrier or Container",
+   "h2": "Open Carrier or Closed Container",
+   "lead": "They differ in exposure to the weather and in how many cars share the cost.",
+   "paras": [
+    "On an open carrier the car rides in the open air, so it collects road dust and, in the monsoon, muddy spray. For most everyday cars that only means a wash at the other end, and the shared deck keeps the price down.",
+    "A closed container costs more. It makes sense for a new or expensive car, a soft-top, or a car going down the Konkan to [Goa or beyond](/intercity-transport/) in July. Tell us if the car is lowered: carrier ramps are steep, and we check the angle first."
+   ],
+   "blocks": [
+    {
+     "type": "table",
+     "caption": "Open car carrier compared with a closed container",
+     "cols": [
+      "What changes",
+      "Open carrier",
+      "Closed container"
+     ],
+     "rows": [
+      [
+       "Rain and dust",
+       "Open air",
+       "Enclosed all the way"
+      ],
+      [
+       "Price",
+       "Lower, shared deck",
+       "Higher"
+      ],
+      [
+       "Usually chosen for",
+       "Everyday cars",
+       "New or expensive cars, soft-tops"
+      ]
+     ],
+     "wrap": [
+      2
+     ]
+    },
+    {
+     "fig": "car-unloaded-from-enclosed-trailer"
+    }
+   ]
+  },
+  {
+   "after": "options",
+   "style": "paper",
+   "layout": "split",
+   "label": "Before Pickup",
+   "h2": "Papers and Checks Before Your Car Is Loaded",
+   "lead": "Most delivery disputes start with something nobody wrote down at pickup.",
+   "paras": [
+    {
+     "h3": "Papers to keep ready"
+    },
+    {
+     "ul": [
+      "A copy of the RC (keep the original with you)",
+      "A copy of the current insurance policy",
+      "Photo ID of the owner"
+     ]
+    },
+    {
+     "h3": "Preparing the car"
+    },
+    {
+     "ul": [
+      "Leave a little fuel, enough to drive off the carrier and reach a pump",
+      "Empty the cabin and boot of cash, papers and loose things",
+      "Switch off the alarm and hand over the car keys",
+      "Check the battery: a car that will not start is pushed up the ramp"
+     ]
+    },
+    "At pickup we walk round the car with you and mark every scratch and dent on the handover sheet, with the odometer reading. Add your own dated photos, and check the car against that sheet before you sign at delivery. Sending a two-wheeler too? See [bike transport](/bike-transport-services/)."
+   ],
+   "blocks": [
+    {
+     "fig": "car-wheels-strapped-on-flatbed"
+    }
+   ]
+  },
+  {
+   "after": "how",
+   "style": "white",
+   "layout": "split",
+   "label": "Transit and RTO",
+   "h2": "Transit Days and Registration in the New State",
+   "lead": "How long the car is on the road, and what the RTO expects if it stays in the new state.",
+   "paras": [
+    "Car transport from Mumbai to Delhi covers about 1,420 km and to Bangalore about 985 km. A carrier that loads other cars on the way can take longer than the chart shows.",
+    "Under section 47 of the Motor Vehicles Act, 1988, a car registered in Maharashtra may stay in another state for 12 months. After that it needs a new registration there: a no-objection certificate from the old RTO, road tax paid pro rata in the new state, and a pro rata refund claim in the old one.",
+    "Government and defence staff, and employees of private companies with offices in four or more states or union territories, can choose the Bharat (BH) series, whose number stays valid when you move. Forms differ by state, so ask the new RTO."
+   ],
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "Usual days on the road from Mumbai, by destination",
+     "sub": "Longer end of the usual window; the note gives road distance and the full window.",
+     "rows": [
+      [
+       "Pune",
+       1,
+       "150 km, about 1 day"
+      ],
+      [
+       "Goa",
+       3,
+       "590 km, 2 to 3 days"
+      ],
+      [
+       "Hyderabad",
+       3,
+       "710 km, 2 to 3 days"
+      ],
+      [
+       "Bangalore",
+       4,
+       "985 km, 3 to 4 days"
+      ],
+      [
+       "Delhi",
+       6,
+       "1,420 km, 4 to 6 days"
+      ],
+      [
+       "Kolkata",
+       8,
+       "1,950 km, 6 to 8 days"
+      ]
+     ],
+     "highlight": [
+      "Bangalore",
+      "Delhi"
+     ],
+     "source": "Source: Neha Logistics route list (rounded road km, usual transit for a dedicated vehicle), {{updated}}. More routes on our [house shifting from Mumbai](/intercity-transport/) page."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "Press Information Bureau: BH series and the section 47 re-registration steps (28 Aug 2021)",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1749764"
+  ],
+  [
+   "Press Information Bureau: Registration of vehicles under BH series (15 Dec 2022)",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1883738"
+  ]
+ ]
+}

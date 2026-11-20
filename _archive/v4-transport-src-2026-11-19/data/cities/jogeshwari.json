@@ -1,0 +1,172 @@
+{
+ "slug": "jogeshwari",
+ "name": "Jogeshwari",
+ "zone": "mumbai",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Jogeshwari | Tempo & Truck Hire",
+ "description": "Tempo and truck booking in Jogeshwari East and West. Link road access, Oshiwara furniture market pickups, household and shop loads, with a written quote.",
+ "h1": ["Transport Services", "in Jogeshwari"],
+ "lead": "Tempos and trucks for goods transport in Jogeshwari, on both sides of the Western line. We work the Oshiwara furniture market, the lanes of Meghwadi and Majas, and the link road that ties the western suburbs to Thane and Navi Mumbai.",
+ "facts": ["Where the JVLR meets the highway", "Jogeshwari East and West", "Booking 7 days a week"],
+ "quote_option": "Local household",
+
+ "intro_h2": "Goods Transport in Jogeshwari and Oshiwara",
+ "answer": "Neha Logistics provides transport services in Jogeshwari with mini tempos, pickups and 14 ft trucks for local work, and 19 ft trucks and containers up to 32 ft for bigger loads. Our vehicles come from Kalyan East, 48 km away, and enter the western suburbs along the Jogeshwari-Vikhroli Link Road. A mini tempo trip within Mumbai is ₹1,200 to ₹2,500, indicative, with a written quote before you book.",
+ "intro": [
+  "Jogeshwari sits where the Jogeshwari-Vikhroli Link Road meets the Western Express Highway. A vehicle coming from Thane, Kalyan, Bhiwandi or Navi Mumbai enters the western suburbs at this junction, before it reaches [Andheri](/transport-services-in-andheri/) or [Goregaon](/transport-services-in-goregaon/).",
+  "The suburb itself is compact and crowded. Jogeshwari East rises from the highway into Meghwadi, Majas and the lanes around the Jogeshwari Caves. Jogeshwari West runs from the station along S V Road to Behram Baug and Oshiwara, where furniture shops line the road near the Oshiwara bridge. There is no large industrial estate here. The freight is furniture, shop stock, household goods and material for small workshops.",
+  "We carry goods and do not pack them. If you have bought a cupboard at Oshiwara or are shifting a flat in Behram Baug, have everything wrapped and ready, and tell us if you want labour for loading."
+ ],
+ "glance": [
+  ["Vehicles", "Mini tempos and pickups for the lanes, trucks up to 32 ft on the highway side"],
+  ["Mini tempo trip in Mumbai", "₹1,200 to ₹2,500, indicative"],
+  ["Truck ban hours", "Heavy vehicles barred 8 to 11 am and 5 to 9 pm, Mumbai police order of 1 February 2026"],
+  ["Roads in", "JVLR, Western Express Highway, S V Road, Balasaheb Thackeray flyover"],
+  ["PIN codes", "400060 (East) and 400102 (West)"]
+ ],
+
+ "moves": {
+  "h2": "What People Send From Jogeshwari",
+  "text": "Small loads, short notice and narrow lanes describe most Jogeshwari jobs. The exceptions are on the highway and at Oshiwara.",
+  "items": [
+   ["Furniture from Oshiwara", "The second-hand and antique furniture shops near the Oshiwara bridge on S V Road sell teak cupboards, beds and dining sets. Buyers book a mini tempo or pickup to take a piece home, or a [part load](/part-load-transport/) to send it to another city."],
+   ["Household shifting", "Flats in Behram Baug, Patliputra Nagar and the towers beside the highway, and rooms in Meghwadi and Majas. Most moves fit a pickup or a 14 ft truck. Pack before we arrive."],
+   ["Shop and market stock", "Grocers, hardware shops and garment stores on S V Road, Caves Road and around both station exits restock in small lots through the week, which suits a [mini tempo by the trip](/tempo-service-in-mumbai/)."],
+   ["Workshop material", "Small units, such as those in Hema Industrial Estate in Jogeshwari East, receive raw material and send finished goods a few cartons or one pallet at a time."],
+   ["Loads passing through", "The link road starts here, so trucks between the western suburbs and Thane, Bhiwandi or Navi Mumbai pass Jogeshwari anyway. A gate close to the highway is an easy stop on such a run."],
+   ["Bikes and cars", "Two-wheelers go to other cities upright and strapped in a truck. Cars travel on a carrier or in a container. Details are on the [bike transport](/bike-transport-services/) and [car transport](/car-transport-services/) pages."]
+  ]
+ },
+
+ "access": {
+  "h2": "Roads In and Out of Jogeshwari",
+  "lead": "Two roads carry nearly everything: the link road to the east and the highway running north and south. The railway splits the suburb, and the Balasaheb Thackeray flyover is the main way across.",
+  "paras": [
+   "From our base, a vehicle takes the Eastern Express Highway to Vikhroli and then the link road past Powai and SEEPZ, meeting the Western Express Highway at Jogeshwari East. Metro Line 6 is being built above the link road and was still under construction when we reviewed this page. Lanes narrow at the work sites, and the Powai stretch is slow at both peaks.",
+   "To reach Jogeshwari West, vehicles use the Balasaheb Thackeray flyover, which runs from the highway junction over the railway to S V Road. It saves a detour through the Andheri or Goregaon crossings. East of the highway, Caves Road and the lanes of Meghwadi climb and narrow, in places to the width of one vehicle."
+  ],
+  "areas": [
+   ["Highway and link road junction", "Service roads on both sides of the Western Express Highway have room for a truck to stop briefly. Towers and commercial buildings here load from a basement or podium, so ask your building about vehicle height."],
+   ["Meghwadi, Majas and Caves Road", "Dense housing on a slope, with lanes that take a mini tempo and no more. Where the lane is too tight, the vehicle waits on the nearest wider road and goods are carried to it, so ask for loading labour."],
+   ["Station East and West", "Crowded with autos and hawkers from morning to night. Early morning is the comfortable loading time, and only for a mini tempo or pickup."],
+   ["S V Road, Behram Baug and Oshiwara", "S V Road is wide enough for a 14 ft truck but busy all day. The furniture shops load on the roadside, so a quick pickup works better than a vehicle that has to wait."],
+   ["Relief Road and the Ram Mandir side", "The road beside the railway towards Ram Mandir station is a useful back way north. The Mrinal Tai Gore flyover extension, opened in June 2026, links this side to the highway in Goregaon."]
+  ]
+ },
+
+ "clock": {
+  "h2": "When to Load in Jogeshwari",
+  "lead": "The city-wide ban on heavy vehicles covers Jogeshwari. The link road has its own rush hours, and they last longer than the ban does.",
+  "rows": [
+   {"label": "Link road and highway traffic", "bands": [[8, 11.5, "slow", "Morning peak"], [17, 22, "slow", "Evening peak"]]},
+   {"label": "Mini tempo and pickup in the lanes", "bands": [[6, 9, "best", "Before shops open"], [12, 16, "ok", "Afternoon"], [22, 24, "ok", ""]]},
+   {"label": "14 ft truck and larger", "bands": [[0, 7, "ok", "Night"], [11, 16.5, "best", "Midday window"], [21.5, 24, "ok", ""]]}
+  ],
+  "paras": [
+   "Since 1 February 2026 the Mumbai Traffic Police have barred heavy vehicles from city roads from 8 to 11 am and from 5 to 9 pm. Essential goods are exempt. The published reports give no weight limit, so we treat 14 ft trucks and anything larger as covered and send mini tempos and pickups for work inside those hours.",
+   "In the lanes of Jogeshwari East and around the station, timing has more to do with people than with police orders. Shops open and hawkers set up from about 9 am. A mini tempo that loads between 6 and 9 am gets in and out without blocking anyone.",
+   "The furniture market runs to a different clock. Many shops at Oshiwara open late in the morning, so pickups there tend to happen in the afternoon, and deliveries to other suburbs then meet the evening traffic. If a piece is going far, ask the shop whether it can be collected at opening time."
+  ]
+ },
+
+ "fit": {
+  "h2": "The Right Vehicle for Jogeshwari's Lanes",
+  "paras": [
+   "Most Jogeshwari addresses are reached by a mini tempo or a pickup. Larger trucks are for the highway side, S V Road and loads that are only passing through.",
+   "A single cupboard or a bed from Oshiwara fits a mini tempo. A one-bedroom flat needs a pickup or a 14 ft truck, depending on how much furniture there is. Send us a list or a few photos and we will suggest the size."
+  ],
+  "cols": ["Meghwadi, Majas and Caves Road lanes", "Station roads, East and West", "S V Road and Oshiwara market", "Highway service roads and towers"],
+  "rows": [
+   ["y", "t:before 9 am", "y", "y"],
+   ["t:wider lanes only", "t:before 9 am", "y", "y"],
+   ["n", "n", "t:outside ban hrs", "t:outside ban hrs"],
+   ["n", "n", "t:night only", "t:11 am to 5 pm"],
+   ["n", "n", "n", "t:midday or night"]
+  ]
+ },
+
+ "distance": {
+  "h2": "Road Distances From Jogeshwari",
+  "lead": "Measured from Jogeshwari station. The link road makes the eastern suburbs and Navi Mumbai closer than they look on a map.",
+  "paras": [
+   "Bhandup on the Eastern Express Highway is 14 km away and Thane is 20.5 km, both along the link road. The TTC industrial area at Rabale is under 24 km by way of the Airoli bridge. For a western suburb those are short figures.",
+   "The airport cargo complex at Sahar is 6 km south and the Wadala truck terminal about 16 km. NH48 towards Gujarat is 21.5 km north, at the Fountain Hotel junction.",
+   "Going south-east takes longer. Vashi's APMC market is 29 km, the Mumbai-Pune Expressway at Kalamboli is 43 km and the JNPA port is 50 km. Our own base in Kalyan East is 48 km from Jogeshwari, which is why a same-day request here depends on where our vehicles already are."
+  ]
+ },
+
+ "trips": {"rows": ["andheri", "goregaon", "bandra", "bhandup", "thane", "airoli", "pune", "nashik"]},
+
+ "pricing": {
+  "h2": "Transport Charges in Jogeshwari",
+  "lead": "Indicative per-trip charges for journeys from Jogeshwari. A written quote confirms your figure before booking.",
+  "paras": [
+   "A furniture pickup from Oshiwara to a flat in Andheri or Goregaon is a local mini tempo trip, ₹1,200 to ₹2,500 on our table. The same vehicle going to Thane falls in the next band, ₹2,000 to ₹3,500, because of the distance. Trips to Navi Mumbai stay in the local band. Both directions pay the Mumbai entry toll, at Mulund for Thane and at the Airoli bridge or Vashi for Navi Mumbai.",
+   "The reported toll from 1 October 2026 is ₹90 per trip for a light commercial vehicle and ₹180 for a truck. Loading labour is separate too. Some furniture shops load the piece for you. Ask them, because it changes what you need from us."
+  ],
+  "drivers": [
+   ["The last 100 metres", "If the tempo cannot reach the door, someone has to carry the goods. The length of that carry and the number of floors decide the labour charge."],
+   ["One piece or a houseful", "A single item is quick. A full flat means two or three hours of loading, and the vehicle's waiting time counts along with the distance."],
+   ["Direction of travel", "Towards Thane and Navi Mumbai the link road is direct. Towards South Mumbai the vehicle spends longer in traffic, and the quote reflects those hours."],
+   ["Day and hour", "Sundays and early mornings are the easiest slots in Jogeshwari's lanes. Evening pickups take longer and may need a smaller vehicle making two trips."]
+  ]
+ },
+
+ "services": {
+  "h2": "Services We Run in Jogeshwari",
+  "text": "Local tempo trips suit most Jogeshwari jobs. The other five services are available here as well.",
+  "items": [
+   ["tempo-service-in-mumbai", "The everyday choice here: a mini tempo or pickup with a driver for furniture, shop stock and room shifting."],
+   ["part-load-transport", "One cupboard or a few cartons to Pune, Nashik, Surat or further, sharing a truck and paying by weight and volume."],
+   ["full-truck-load-transport", "A whole truck for a larger household or a commercial consignment, loaded on the highway side and driven direct."],
+   ["car-transport-services", "Cars handed over in Jogeshwari are checked with you, then moved by carrier or container to the destination city."],
+   ["bike-transport-services", "A price per bike for scooters and motorcycles, tied down upright for the journey."],
+   ["warehouse-and-storage", "A place to keep furniture or stock for a few days or longer when the new address is not ready."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Sending Goods From Jogeshwari to Other Cities",
+  "paras": [
+   "North is the short way out. From Jogeshwari the Western Express Highway runs past Borivali and Dahisar to NH48, with the Fountain Hotel junction 21.5 km away. Trucks for Surat, Vadodara and Ahmedabad are on the open highway soon after.",
+   "For Nashik and the Samruddhi Mahamarg, the link road leads to the Eastern Express Highway and Thane. Padgha is 55 km. Pune-bound loads cross to the Sion-Panvel highway and join the expressway at Kalamboli, 43 km from Jogeshwari. By road it is about 155 km to Pune and 168 km to Nashik. Our [intercity transport](/intercity-transport/) page lists every route we run."
+  ],
+  "routes": ["surat", "gujarat", "nashik", "pune", "indore", "delhi"]
+ },
+
+ "checklist": {
+  "h2": "Details That Help Us Quote a Jogeshwari Job",
+  "text": "Lanes here differ from one building to the next, so a little detail saves a wasted trip.",
+  "items": [
+   "East or West, with a landmark such as the caves, Majas depot, Behram Baug or the Oshiwara bridge.",
+   "How close a vehicle can get to the door, and whether the lane is wide enough for a pickup.",
+   "The floor and whether there is a lift. Many older buildings here have none.",
+   "For furniture: the size of the largest piece and whether the shop will load it.",
+   "The drop address and floor, so we can check the route and the timing at the other end.",
+   "Loading labour, if you need it: at pickup, at delivery or at both ends."
+  ]
+ },
+
+ "faq_h2": "Jogeshwari Transport Questions",
+ "faqs": [
+  ["What is the tempo fare from Oshiwara furniture market to my home?", "Within Mumbai a mini tempo is usually ₹1,200 to ₹2,500 and a pickup ₹1,800 to ₹3,000, depending on distance and waiting time. To Thane, Kalyan or Dombivli a mini tempo is ₹2,000 to ₹3,500. These are indicative. Toll and labour are added, and we confirm the amount in writing."],
+  ["Is a same-day tempo possible in Jogeshwari?", "It depends on where our vehicles are that day. They start from Kalyan East, 48 km away, and are often at work in the western suburbs. Call or WhatsApp early and we will tell you plainly whether one can reach you. Booking a day ahead removes the doubt."],
+  ["Can a truck come into Meghwadi or the lanes near the caves?", "A mini tempo can enter most of these lanes, and a pickup can manage the wider ones. A 14 ft truck cannot. For a bigger load the truck parks on the nearest road that takes it and the goods are carried to it, which needs loading labour."],
+  ["What hours are trucks banned in Jogeshwari?", "Heavy vehicles are not allowed on Mumbai's roads from 8 to 11 am and from 5 to 9 pm. The order has applied since 1 February 2026 and exempts essential goods. A mini tempo or a pickup is a light commercial vehicle, so it can work through those hours."],
+  ["Do you pack furniture or household goods?", "No. We provide the vehicle, the driver and delivery. Wrap furniture and box loose items before pickup. If you tell us in advance, we add loading and unloading labour to the quote."],
+  ["Can you take furniture from Jogeshwari to Pune or Nashik?", "Yes. A single piece or a small lot goes as a part load on a shared truck. A full flat goes in its own truck as a [full truck load](/full-truck-load-transport/). Pune is about 155 km and Nashik about 168 km by road from Jogeshwari."],
+  ["Which route do your vehicles take to Jogeshwari?", "From Kalyan through Thane, down the Eastern Express Highway to Vikhroli and across the link road. Goods vehicles pay the Mumbai entry toll at Mulund. Metro Line 6 construction slows parts of the link road, so we avoid the peak hours."],
+  ["Do you have an office in Jogeshwari?", "No. Our office is on Malangad Road in Kalyan East, and vehicles are sent from there. Booking is by phone on 92032 09423 or on WhatsApp, and the address is on our [contact page](/contact-us/)."]
+ ],
+
+ "nearby": ["andheri", "goregaon", "santacruz", "bandra", "bhandup", "thane"],
+ "nearby_text": "The suburbs on either side of Jogeshwari and the areas at the far end of the link road, with road distances from Jogeshwari station.",
+
+ "sources": [
+  ["Free Press Journal, 2026: Mumbai Metro Line 6 on the link road still under construction", "https://www.freepressjournal.in/mumbai/mumbai-metro-line-6-may-begin-services-without-full-depot-as-mmrda-plans-temporary-maintenance-facility-at-vikhroli"],
+  ["Housing.com: guide to the Oshiwara furniture market", "https://housing.com/news/oshiwara-furniture-market-mumbai"],
+  ["Free Press Journal, 2026: Mrinal Tai Gore flyover extension opens", "https://www.freepressjournal.in/mumbai/mumbai-infra-update-long-delayed-mrinal-tai-gore-flyover-extension-opens-travel-time-between-goregaon-and-andheri-cut-to-5-10-minutes"]
+ ],
+
+ "images": {}
+}

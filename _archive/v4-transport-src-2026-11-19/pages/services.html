@@ -1,0 +1,72 @@
+<!--meta
+{
+  "path": "/services/",
+  "title": "Our Services | Truck, Tempo, Car & Bike Transport, Storage",
+  "og_title": "Transport Services by Neha Logistics, Mumbai",
+  "description": "All Neha Logistics services: full truck load, part load, tempo and truck hire, car and bike transport, and storage across Mumbai, Navi Mumbai and India.",
+  "page_type": "CollectionPage",
+  "body_class": "page-services",
+  "nav": "services",
+  "breadcrumb": [["Home", "/"], ["Services", "/services/"]],
+  "priority": "0.9",
+  "sitemap_group": "Services",
+  "sitemap_order": 1,
+  "sitemap_label": "All Services"
+}
+-->
+<section class="page-hero" aria-labelledby="page-title" style="--hero-img:url(assets/img/hero-truck-highway-1600.webp)">
+  <div class="container">
+    <div class="page-hero-copy">
+      {{breadcrumb}}
+      <h1 id="page-title" class="split"><span class="hl">Transport Services,</span> <span class="hl">From One Carton to a Full Truck</span></h1>
+      <p class="lead">Six services, one team. Pick the one that fits your load, or tell us what you are sending and we will suggest the cheapest way to move it safely.</p>
+      <div class="hero-btns">
+        <a class="btn btn-white btn-arrow" href="#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a class="btn btn-ghost" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> Call 92032 09423</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark sec--first" aria-labelledby="all-title">
+  <div class="container sec-wrap">
+    <p class="side-label"><span>Our Services</span></p>
+    <div class="sec-head">
+      <h2 id="all-title" class="split">Everything We Move, and How</h2>
+      <div class="sec-head-side rv"><p>Local trips inside Mumbai, Thane and Navi Mumbai, intercity loads to more than 20 cities, vehicles, and storage when your goods need to wait.</p></div>
+    </div>
+    {{service_cards}}
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="pick-title">
+  <div class="container duo">
+    <div class="duo-side">
+      <p class="side-label"><span>Which One?</span></p>
+      <h2 id="pick-title" class="split">Not Sure Which Service You Need?</h2>
+      <p class="muted rv">Most enquiries fit one of these five situations. If yours does not, call us and describe the load in your own words.</p>
+      <div class="btn-row rv"><a class="btn btn-black" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> 92032 09423</a></div>
+    </div>
+    <ol class="why-list">
+      <li class="rv"><span class="why-n">01</span><div><h3>A few cartons or one pallet to another city</h3><p>Share a truck and pay for your space only with <a class="text-link" href="/part-load-transport/">part load transport</a>.</p></div></li>
+      <li class="rv"><span class="why-n">02</span><div><h3>Enough goods to fill a vehicle</h3><p>Book a dedicated truck or container with <a class="text-link" href="/full-truck-load-transport/">full truck load transport</a>.</p></div></li>
+      <li class="rv"><span class="why-n">03</span><div><h3>A local trip inside the Mumbai region</h3><p>Hire a mini tempo, pickup or truck by the trip with our <a class="text-link" href="/tempo-service-in-mumbai/">tempo service in Mumbai</a>.</p></div></li>
+      <li class="rv"><span class="why-n">04</span><div><h3>A car or a two-wheeler</h3><p>Use <a class="text-link" href="/car-transport-services/">car transport</a> or <a class="text-link" href="/bike-transport-services/">bike transport</a>, on their own or with your goods.</p></div></li>
+      <li class="rv"><span class="why-n">05</span><div><h3>Goods that cannot be delivered yet</h3><p>Keep them safe until the date suits you with <a class="text-link" href="/warehouse-and-storage/">warehouse and storage</a>.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-labelledby="how-title">
+  <div class="container sec-wrap">
+    <p class="side-label"><span>How It Works</span></p>
+    <div class="sec-head">
+      <h2 id="how-title" class="split">Your Shipment in Four Simple Steps</h2>
+      <div class="sec-head-side rv"><p>Every service follows the same clear process, so you always know what happens next.</p></div>
+    </div>
+    {{steps}}
+  </div>
+</section>
+
+{{quote_section}}
+<div class="page-end"></div>

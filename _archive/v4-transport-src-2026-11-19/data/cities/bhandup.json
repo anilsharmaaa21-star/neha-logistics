@@ -1,0 +1,171 @@
+{
+ "slug": "bhandup",
+ "name": "Bhandup",
+ "zone": "mumbai",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Bhandup | Tempo & Truck Hire",
+ "description": "Tempo and truck hire in Bhandup West and East. Loads from LBS Marg industrial estates, shop stock and household goods, timed around Mumbai truck hours.",
+ "h1": ["Transport Services", "in Bhandup"],
+ "lead": "Tempos and trucks for goods transport in Bhandup, from the industrial estates on LBS Marg to the housing societies on both sides of the station. Each trip is planned around Mumbai's peak-hour truck ban and quoted in writing.",
+ "facts": ["LBS Marg and Eastern Express Highway", "Thane 9 km, Airoli 10 km", "Booking 7 days a week"],
+ "quote_option": "Commercial / factory load",
+
+ "intro_h2": "Goods Transport in Bhandup, West and East",
+ "answer": "Neha Logistics offers transport services in Bhandup with mini tempos, pickups, 14 ft and 19 ft trucks and containers up to 32 ft, each with a driver. We work in Bhandup West along LBS Marg, in Bhandup East beside the Eastern Express Highway, and in Nahur and Kanjurmarg next door. Local trips by mini tempo begin at about ₹1,200, an indicative figure, and you get a written quote before the booking is fixed.",
+ "intro": [
+  "Bhandup lies between two roads that run the length of the eastern suburbs. LBS Marg passes through Bhandup West, with the station market on one side and rows of industrial estates on the other. The Eastern Express Highway runs along Bhandup East. The railway separates the two, and most of the people, shops and workshops are on the west.",
+  "The suburb is an old manufacturing address. Many of the big factory compounds have become towers and malls, but galas in the Bhandup, Bharat and Sonapur-side industrial estates still make and despatch goods every working day. A large working population lives around them, so shop stock and household moves make up the rest of the freight.",
+  "Our vehicles come from Kalyan East, 34 km away, and usually reach Bhandup through [Thane](/transport-services-in-thane/) or over the Airoli bridge. We carry goods and do not pack them, so have cartons sealed and furniture wrapped before the vehicle reports. A lorry receipt goes with every load, and loaders can be added if you ask when booking."
+ ],
+ "glance": [
+  ["Vehicles", "Mini tempo, pickup, 14 ft and 19 ft trucks, containers"],
+  ["Local mini tempo trip", "₹1,200 to ₹2,500, indicative"],
+  ["Truck ban hours", "Heavy vehicles are barred in Mumbai 8 to 11 am and 5 to 9 pm"],
+  ["Main roads", "LBS Marg, Eastern Express Highway, Mulund-Goregaon Link Road at Nahur"],
+  ["PIN codes", "400078 (West), 400042 (East)"]
+ ],
+
+ "moves": {
+  "h2": "What Bhandup Ships",
+  "text": "Small industry, a station market and dense housing share the same few roads. These are the loads we carry here.",
+  "items": [
+   ["Industrial gala despatches", "Units in the Bhandup, Bharat and Anandraj industrial estates send finished goods and job-work in cartons, in crates and on pallets. A pickup or a 14 ft truck handles most consignments."],
+   ["Raw material coming in", "The same units bring in raw material and components from Bhiwandi godowns and from the TTC industrial area across the creek. Rabale is under 12 km away by the Airoli bridge."],
+   ["Station market stock", "Shops on Station Road and the lanes off it take deliveries of groceries, garments, hardware and plastics. Only a mini tempo fits, and unloading has to be done before the market fills."],
+   ["Household moves", "Families shift between societies in Bhandup, Nahur and Kanjurmarg, or out to Thane and Navi Mumbai. We transport packed household goods. The packing and the society paperwork stay with you."],
+   ["Outstation part loads", "A gala that sends ten cartons to Pune or one machine to Nashik does not need a whole truck. [Part load transport](/part-load-transport/) charges for the space and weight used."],
+   ["Cars and bikes", "Vehicles go from Bhandup to other cities by [car carrier](/car-transport-services/), or strapped upright in a truck as [bike transport](/bike-transport-services/)."]
+  ]
+ },
+
+ "access": {
+  "h2": "Getting In and Out of Bhandup With a Load",
+  "lead": "Bhandup West has one main road, LBS Marg, and everything feeds into it. Bhandup East opens straight onto the Eastern Express Highway. The side you are on changes the vehicle and the timing.",
+  "paras": [
+   "LBS Marg is the working road. Industrial estates, malls, the station turn-off and Sonapur junction are all on it. Metro Line 4 is being built on a viaduct down its middle, and the work has taken lanes away for several years. A truck entering an estate often has to wait for a gap in two streams of traffic.",
+   "The quickest ways out are at the two ends. To the north, the Mulund-Goregaon Link Road at Nahur crosses the railway to the highway, a short run from the Airoli bridge road. To the south, LBS Marg reaches Kanjurmarg and the Jogeshwari-Vikhroli Link Road for [Andheri](/transport-services-in-andheri/) and the airport. Heavy vehicles heading for South Mumbai cannot use the Eastern Freeway at any hour."
+  ],
+  "areas": [
+   ["Station Road and Bhandup West market", "Narrow, lined with stalls and crowded from 9 am until late evening. We send mini tempos only, and early. Someone should be at the shop to receive goods by 8 am."],
+   ["LBS Marg industrial estates", "Gated compounds with internal lanes and loading bays. A 14 ft truck gets into most of them. Tell us the estate name, the gala number and the time the gate closes."],
+   ["Sonapur and Village Road", "Workshops and small estates on roads that tighten as they leave LBS Marg. A pickup is usually the largest vehicle that reaches the door."],
+   ["Tembipada, Khindipada and the hill side", "Dense housing on rising ground west of LBS Marg, with steep and narrow lanes. A mini tempo waits on the nearest wide road and goods are carried to it."],
+   ["Bhandup East", "A smaller pocket between the tracks and the highway. Entry from the Eastern Express Highway side is easy for a truck, which makes this the simpler side for a larger vehicle."],
+   ["Nahur and Kanjurmarg edges", "Newer towers with basements and goods lifts stand near the link road at Nahur, and older estates run towards Kanjurmarg. Societies here usually fix goods hours, so check before you book."]
+  ]
+ },
+
+ "clock": {
+  "h2": "Loading Hours in Bhandup Under Mumbai's Truck Ban",
+  "lead": "Bhandup is inside Mumbai city limits, so the traffic police ban on heavy vehicles applies in full. The chart shows the two banned windows and where our loading slots fall around them.",
+  "rows": [
+   {"label": "Traffic on LBS Marg and the highway", "bands": [[8, 11.5, "slow", "Morning peak"], [17, 21.5, "slow", "Evening peak"]]},
+   {"label": "Mini tempo and pickup", "bands": [[6, 8, "ok", ""], [11.5, 16.5, "best", "Late morning to 4.30 pm"], [21.5, 24, "ok", ""]]},
+   {"label": "14 ft truck and larger", "bands": [[5, 8, "ok", "Before the ban"], [11, 17, "best", "Between the two bans"], [21, 24, "ok", "After 9 pm"]]}
+  ],
+  "paras": [
+   "Since 1 February 2026 the Mumbai Traffic Police have barred heavy vehicles from the city's roads between 8 and 11 am and between 5 and 9 pm. Vehicles carrying essential goods such as vegetables, milk and drinking water are exempt. The published reports do not define a heavy vehicle by weight, so we treat every truck above a pickup as covered and time it accordingly.",
+   "That leaves three windows for a truck: before 8 am, from 11 am to 5 pm, and after 9 pm. The midday window suits factory gates, which are staffed then. Night loading works for estates with a watchman and for outstation trucks that want to be on the highway by midnight.",
+   "Mini tempos and pickups are light commercial vehicles and run through the day. Their problem is LBS Marg itself, which is slowest from 8 to 11.30 am and from 5 to 9.30 pm. A shop delivery near the station is best done at 7 am."
+  ]
+ },
+
+ "fit": {
+  "h2": "Which Vehicle Reaches Which Part of Bhandup",
+  "paras": [
+   "Bhandup has addresses a 32 ft container can back into and addresses a hand cart struggles to reach, sometimes off the same road. The estate or the lane decides the vehicle.",
+   "Timed entries in the grid follow the city's truck hours. The size and payload of each vehicle are on the [tempo and truck hire](/tempo-service-in-mumbai/) page, and a quick photo of your gate settles most doubts."
+  ],
+  "cols": ["Station Road market lanes", "Tembipada and hill-side lanes", "LBS Marg industrial estates", "Bhandup East, highway side"],
+  "rows": [
+   ["y", "y", "y", "y"],
+   ["y", "t:lower lanes only", "y", "y"],
+   ["t:before 8 am", "n", "t:not 8-11, 5-9", "t:not 8-11, 5-9"],
+   ["n", "n", "t:11 am to 5 pm", "t:11 am to 5 pm"],
+   ["n", "n", "t:night, wide gate", "t:night only"]
+  ]
+ },
+
+ "distance": {
+  "h2": "How Far Bhandup Is From Freight Points and Highways",
+  "lead": "Road distances from Bhandup station. Five of the region's main freight points are within 19 km.",
+  "paras": [
+   "The nearest industrial area is across the creek. Rabale in the TTC belt is under 12 km by the Airoli bridge. The airport cargo complex at Sahar is 14 km along the Jogeshwari-Vikhroli Link Road.",
+   "Wadala truck terminal is 17 km down the Eastern Express Highway, Bhiwandi's godowns are 18 km through Thane, and the Vashi APMC market is 19 km. Each is a half-day round trip for a pickup that leaves outside peak hours.",
+   "The highways are further. The Gujarat highway junction at Fountain Hotel is 25 km through Thane and Ghodbunder Road. The Pune expressway begins 33 km away at Kalamboli, and Padgha on the Nashik highway is 41 km. The JNPA port is 42 km, a run we plan for the midday window or the night."
+  ]
+ },
+
+ "trips": {"rows": ["andheri", "chembur", "airoli", "cargo", "thane", "bhiwandi", "pune", "nashik"]},
+
+ "pricing": {
+  "h2": "Transport Charges From Bhandup",
+  "lead": "Indicative per-trip charges for common runs out of Bhandup. They cover the vehicle, the driver and fuel, and the final price is given in writing.",
+  "paras": [
+   "Bhandup to anywhere in Mumbai or Navi Mumbai falls in our first band. That includes Andheri at 16 km, Chembur at 14 km and Airoli at 10 km. Trips to Thane, Bhiwandi and the Kalyan side use the second band.",
+   "Bhandup is close to three of Mumbai's five toll points: Mulund on LBS Marg, Mulund on the Eastern Express Highway and the Airoli bridge. A goods vehicle leaving the city by any of them pays the entry toll, reported at ₹90 for a light commercial vehicle and ₹180 for a truck per trip from 1 October 2026. Runs to Andheri, Chembur or Wadala stay inside the city and pay none."
+  ],
+  "drivers": [
+   ["Which way out", "Thane, Airoli and Bhiwandi trips cross a toll point. Trips west along the link road or south on the highway do not. Any toll is itemised in the quote."],
+   ["Truck hours", "A truck that reaches your gate at 8.15 am sits idle until 11. Pick a slot inside the allowed hours and the vehicle's time is not wasted."],
+   ["Gala access", "Upper-floor galas, shared lifts and narrow estate lanes slow the loading. Tell us the floor and whether a goods lift works."],
+   ["Carry distance", "On the hill-side lanes and in the market, goods are carried by hand to where the tempo can stand. The longer the carry, the more labour the job needs."]
+  ]
+ },
+
+ "services": {
+  "h2": "Transport Services You Can Use in Bhandup",
+  "text": "All six of our services are available in Bhandup. Here is where each one fits.",
+  "items": [
+   ["tempo-service-in-mumbai", "Mini tempos and pickups hired by the trip for market deliveries, gala despatches and single-room moves."],
+   ["part-load-transport", "Shared-truck space for a few cartons or one machine going from a Bhandup unit to another city."],
+   ["full-truck-load-transport", "A dedicated 14 ft to 32 ft vehicle for a full consignment, loaded in the permitted truck hours and sent direct."],
+   ["car-transport-services", "Cars moved from Bhandup to another city on a carrier or inside a closed container."],
+   ["bike-transport-services", "Motorcycles and scooters loaded upright and tied at several points, for local or interstate moves."],
+   ["warehouse-and-storage", "Storage for stock that has outgrown a gala, or for household goods between two homes, for a few days or for months."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Sending Goods Out of Mumbai From Bhandup",
+  "paras": [
+   "Three exits are close. For Nashik, Indore and Nagpur a truck goes north through Thane to the Nashik highway and reaches Padgha in 41 km. For Gujarat and Delhi it turns up Ghodbunder Road at Thane to the Fountain Hotel junction, 25 km from Bhandup. For Pune, Goa and the south it crosses the Airoli bridge or goes by Vashi to the expressway at Kalamboli, 33 km away.",
+   "Outstation trucks are heavy vehicles, so they load in the midday window or after 9 pm. A night departure clears the city and Thane while the roads are empty. By road, Pune is about 145 km and Nashik about 154 km from Bhandup station. The distances in the list are the Mumbai figures we use for transit estimates."
+  ],
+  "routes": ["nashik", "pune", "surat", "gujarat", "nagpur", "goa"]
+ },
+
+ "checklist": {
+  "h2": "What to Share When You Book in Bhandup",
+  "text": "These details save a second phone call and stop the wrong vehicle from turning up.",
+  "items": [
+   "West or East, and the exact spot: estate name and gala number, or society name and wing.",
+   "A landmark on the main road, for example Sonapur junction, the station turn-off on LBS Marg or the Nahur link road.",
+   "What the load is, in cartons, pallets or pieces, with the weight of anything heavy.",
+   "The hours your estate or society allows goods vehicles, and when the gate closes.",
+   "How close a truck can get to the door, and how far goods must be carried.",
+   "A note if you need loaders, insurance for the goods or a storage stop on the way."
+  ]
+ },
+
+ "faq_h2": "Bhandup Transport FAQs",
+ "faqs": [
+  ["What does a tempo cost in Bhandup?", "For a trip inside Mumbai or to Navi Mumbai, a mini tempo is ₹1,200 to ₹2,500 and a pickup ₹1,800 to ₹3,000, indicative. Bhandup to Thane, Bhiwandi or Kalyan is ₹2,000 to ₹3,500 for a mini tempo. Tolls, loaders and GST are extra and are itemised in the written quote."],
+  ["Can a truck come to Bhandup in the morning?", "A mini tempo or pickup can. Heavy vehicles are barred from Mumbai's roads from 8 to 11 am and from 5 to 9 pm under the traffic police order in force since 1 February 2026. We send trucks before 8 am, between 11 am and 5 pm, or after 9 pm."],
+  ["Do you pick up from industrial galas on LBS Marg?", "Yes. Give us the estate, the gala number and the floor. We check the vehicle size against the estate's lane and gate, and time a truck inside the permitted hours. Each consignment gets a lorry receipt."],
+  ["Is same-day tempo booking possible in Bhandup?", "It is possible when a vehicle is free. Our base is in Kalyan East, 34 km away, so the earlier you call, the better the odds. Regular despatches are easier to cover if you tell us the day before."],
+  ["Can you deliver from Bhandup to the airport cargo complex?", "Yes. The Sahar cargo complex is about 14 km from Bhandup station by the Jogeshwari-Vikhroli Link Road. Give us the agent's cut-off time and we work back from it. Mumbai airport paused dedicated freighter flights from August 2026 until May 2027 and several cargo airlines moved to Navi Mumbai International Airport, 31 km from Bhandup, so ask your agent which airport the cargo is booked from."],
+  ["Do you shift household goods from Bhandup?", "Yes, as transport only. We bring a mini tempo, a pickup or a 14 ft truck according to the volume, and loaders if you ask. Packing is yours to do beforehand. On hill-side lanes the vehicle may have to stand on the main road while goods are carried down."],
+  ["Can I send a part load from Bhandup to Pune or Nashik?", "Yes. Small consignments travel on a shared truck and are charged by weight and volume. Expect a day or two more than a dedicated vehicle. If the goods fill a truck, a [full truck load](/full-truck-load-transport/) goes direct."],
+  ["Which areas around Bhandup do you cover?", "Bhandup West and East, Sonapur, Tembipada, Khindipada, Nahur and Kanjurmarg. We also work in [Thane](/transport-services-in-thane/), [Airoli](/transport-services-in-airoli/) and [Chembur](/transport-services-in-chembur/), the nearest areas with their own pages."]
+ ],
+
+ "nearby": ["thane", "airoli", "ghansoli", "chembur", "jogeshwari", "goregaon", "andheri"],
+ "nearby_text": "The nearest areas we cover, with the road distance from Bhandup station. Thane and Airoli are across a toll point. The others are inside Mumbai.",
+
+ "sources": [
+  ["Free Press Journal, 2026: Metro Line 4 steel spans launched at Bhandup West", "https://www.freepressjournal.in/mumbai/metro-line-4-achieves-major-milestone-as-325-tonne-steel-spans-are-successfully-launched-at-bhandup-west"]
+ ],
+
+ "images": {}
+}

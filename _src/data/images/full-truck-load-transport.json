@@ -1,0 +1,32 @@
+{
+ "tata-container-truck-on-highway": {
+  "alt": "Tata goods truck with a closed brown container body travelling on a divided highway with trees along both sides",
+  "caption": "A closed container body keeps rain and dust off a full load for the whole of a long highway run.",
+  "credit_label": "Container truck on a highway",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Shantum Singh",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/indian-truck-on-sawaimadhopur-highway-40973747/",
+   "changes": "cropped and resized"
+  }
+ },
+ "multi-axle-tata-truck-tarpaulin-load": {
+  "alt": "Front of a multi-axle Tata truck with a painted cab and an open body covered by a tarpaulin, parked beside another loaded truck",
+  "caption": "Multi-axle trucks like this one were the vehicles named in the Thane police's 2025 peak-hour order.",
+  "credit_label": "Multi-axle truck",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Shantum Singh",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/colorful-indian-tata-truck-on-highway-29057947/",
+   "changes": "cropped and resized"
+  }
+ }
+}

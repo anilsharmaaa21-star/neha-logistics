@@ -1,0 +1,273 @@
+{
+ "slug": "part-load-transport",
+ "name": "Part Load Transport",
+ "short": "Send smaller consignments in a shared truck and pay only for the space and weight you use.",
+ "img": "part-load-transport-cartons",
+ "img_alt": "Stacks of wrapped cartons in a warehouse waiting for part load transport",
+ "img2": [
+  "warehouse-cartons-on-racks-800.webp",
+  "warehouse-cartons-on-racks-1400.webp",
+  "Cartons stacked on warehouse racks ready for dispatch"
+ ],
+ "title": "Part Load Transport from Mumbai, Explained | Neha Logistics",
+ "description": "Part load transport from Mumbai: what it means, how shared loads are priced by weight and volume, transit days against a dedicated truck, and when to choose it.",
+ "h1": [
+  "Part Load Transport",
+  "From Mumbai"
+ ],
+ "lead": "Part load transport means your goods travel in a truck shared with other senders going the same way, and you pay for the weight and space they take. It suits a few cartons, a pallet or one crated machine for another city, when a slower trip costs less than a whole truck.",
+ "facts": [
+  "Priced by weight and volume",
+  "For a few pieces to a few pallets",
+  "LR with every consignment"
+ ],
+ "label": "Part Load (PTL)",
+ "intro_h2": "Part Load Transport Meaning, and Where It Stops",
+ "intro": [
+  "A shared truck is filled from several consignments. Goods are usually gathered at a transporter's godown, loaded with others bound for the same route and unloaded at a godown in the destination city, where they are collected or sent on locally. Every transfer is one more handling, so packing matters more than on a dedicated truck.",
+  "Part load is not how a household should move. A home needs packing and one careful loading by the same crew, which is what our <a class=\"text-link\" href=\"/intercity-transport/\">intercity house shifting from Mumbai</a> does. A few household pieces, such as a fridge or some cartons for a relative, can still go this way."
+ ],
+ "points": [
+  "Pay for your share of the truck",
+  "Lorry receipt and item list",
+  "Packing by our crew on request"
+ ],
+ "feat_h2": "What a Part Load Booking Includes",
+ "feat_text": "Sending a small consignment should not mean guessing the price or the paperwork.",
+ "features": [
+  [
+   "Written quote",
+   "Worked out from the weight, size and number of pieces you send us."
+  ],
+  [
+   "Lorry receipt",
+   "Every consignment travels with an LR and a list of the pieces in it."
+  ],
+  [
+   "Packing on request",
+   "Our crew can carton and wrap loose goods so they survive the transfers."
+  ],
+  [
+   "Optional insurance",
+   "Goods-in-transit cover can be added for costly or fragile goods."
+  ]
+ ],
+ "opt_h2": "What Travels Well by Part Load",
+ "opt_text": "Firm, sealed and labelled goods do best. Loose or fragile pieces need packing first.",
+ "options": [
+  [
+   "Cartons of stock",
+   "Trade goods, spare parts or online orders in sealed cartons."
+  ],
+  [
+   "Pallets",
+   "Stretch-wrapped pallets that a forklift or pallet jack can move in one go."
+  ],
+  [
+   "A crated machine",
+   "Single machines or equipment boxed or crated for the trip."
+  ],
+  [
+   "A few household items",
+   "An appliance, a cot or some cartons going to family in another city."
+  ]
+ ],
+ "good_for": [
+  "Traders and wholesalers",
+  "Online sellers",
+  "Small factories",
+  "Branch transfers"
+ ],
+ "quote_option": "Part load (a few items)",
+ "faq_h2": "Part Load Questions",
+ "faqs": [
+  [
+   "What is the difference between part load and full truck load?",
+   "In part load you share the truck and pay for your portion, and goods may change trucks at a godown. In a <a class=\"text-link\" href=\"/full-truck-load-transport/\">full truck load</a> the vehicle carries only your goods from door to door, which costs more but is faster."
+  ],
+  [
+   "Can I send one fridge or a sofa to another city by part load?",
+   "Yes, if it is packed for several handlings: a fridge in a carton or wrapped with corner protection, a sofa in stretch film and blankets. A motorcycle is better sent through our <a class=\"text-link\" href=\"/bike-transport-services/\">bike transport service</a>, where it is strapped upright."
+  ],
+  [
+   "Do part load goods need an e-way bill?",
+   "Business goods above a value limit need a GST e-way bill before they move, and the limit differs for a trip inside Maharashtra and one to another state. The sender usually generates it, with the transport details filled in. Ask your accountant if unsure."
+  ],
+  [
+   "How should cartons be marked for a shared truck?",
+   "Write the receiver's name, phone number and city on two sides of every piece, and number them, for example 3 of 12. Mark fragile cartons and the side that stays up, and photograph the goods before handing them over."
+  ],
+  [
+   "Is part load worth it for goods going within Mumbai?",
+   "Usually not. Shared loads mostly run between cities. Inside the region a <a class=\"text-link\" href=\"/tempo-service-in-mumbai/\">mini tempo or pickup on hire</a> goes straight to the drop and often costs less."
+  ]
+ ],
+ "sections": [
+  {
+   "after": "options",
+   "style": "white",
+   "label": "Pricing",
+   "h2": "How Part Load Charges Are Worked Out",
+   "lead": "A shared truck runs out of space before it runs out of weight with light, bulky goods, so both are measured.",
+   "paras": [
+    "Carriers compare the actual weight of a consignment with a weight worked out from its volume, and charge on the higher of the two. The factor that turns volume into weight differs from one carrier to the next, so ask for it in the quote.",
+    "To measure, multiply length, width and height in centimetres and divide by 1,000,000 for cubic metres. Multiply cubic metres by 35.3 for cubic feet.",
+    {
+     "h3": "What else changes the price"
+    },
+    {
+     "ul": [
+      "The route: busy routes such as Pune or Surat fill trucks faster than remote towns.",
+      "Pickup from your door and delivery to the receiver's door, against godown to godown.",
+      "Loading labour, packing and optional insurance."
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "table",
+     "caption": "Volume of common part load pieces",
+     "cols": [
+      "Piece",
+      "Size (cm)",
+      "Cubic metres",
+      "Cubic feet"
+     ],
+     "rows": [
+      [
+       "Small carton",
+       "45 x 30 x 30",
+       "0.04",
+       "1.4"
+      ],
+      [
+       "Medium carton",
+       "60 x 45 x 45",
+       "0.12",
+       "4.3"
+      ],
+      [
+       "Large carton",
+       "75 x 50 x 50",
+       "0.19",
+       "6.6"
+      ],
+      [
+       "Crated machine",
+       "100 x 80 x 100",
+       "0.80",
+       "28.3"
+      ],
+      [
+       "Pallet stacked 1.2 m high",
+       "120 x 100 x 120",
+       "1.44",
+       "50.9"
+      ]
+     ],
+     "note": "Volumes are simple arithmetic from the sizes shown. Measure your own pieces, including any crate or pallet, and send us the totals with the weight."
+    },
+    {
+     "fig": "forklift-moving-wrapped-pallet-warehouse"
+    }
+   ],
+   "layout": "stack"
+  },
+  {
+   "after": "options",
+   "label": "Shared or Dedicated",
+   "h2": "Part Load or a Dedicated Truck: Transit and Cost",
+   "lead": "A shared truck waits to fill and stops at godowns on the way, so it is slower than a vehicle booked for you alone.",
+   "paras": [
+    "On the routes in the chart, a shared load usually takes one or two days more than a dedicated truck. For stock that is not needed on a fixed date, that wait is the price of a lower fare.",
+    "Choose a dedicated vehicle when goods are fragile, needed by a date, or fill a large part of a truck. Past that point the per-piece saving of sharing disappears, and our [full truck load](/full-truck-load-transport/) page explains where the line falls.",
+    "Sending regular dispatches from a shop in [Kalyan](/packers-and-movers-in-kalyan/) or a godown near [Thane](/packers-and-movers-in-thane/)? Tell us the usual weight and route once, and each booking afterwards is quicker."
+   ],
+   "blocks": [
+    {
+     "type": "range",
+     "money": false,
+     "title": "Transit days from Mumbai: dedicated truck against a shared load",
+     "sub": "Usual days on the road. Each bar runs from the shortest to the longest normal transit.",
+     "groups": [
+      {
+       "name": "Dedicated truck",
+       "rows": [
+        [
+         "Surat",
+         1,
+         2
+        ],
+        [
+         "Goa",
+         2,
+         3
+        ],
+        [
+         "Hyderabad",
+         2,
+         3
+        ],
+        [
+         "Bangalore",
+         3,
+         4
+        ],
+        [
+         "Delhi",
+         4,
+         6
+        ],
+        [
+         "Kolkata",
+         6,
+         8
+        ]
+       ]
+      },
+      {
+       "name": "Shared load (planning guide)",
+       "rows": [
+        [
+         "Surat",
+         2,
+         4
+        ],
+        [
+         "Goa",
+         3,
+         5
+        ],
+        [
+         "Hyderabad",
+         3,
+         5
+        ],
+        [
+         "Bangalore",
+         4,
+         6
+        ],
+        [
+         "Delhi",
+         5,
+         8
+        ],
+        [
+         "Kolkata",
+         7,
+         10
+        ]
+       ]
+      }
+     ],
+     "source": "Source: Neha Logistics route list for dedicated trucks, {{updated}}. Shared load days add the one to two days a consolidated load usually needs; a planning guide, not a promise."
+    },
+    {
+     "fig": "truck-loaded-with-mixed-goods-tarpaulin"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

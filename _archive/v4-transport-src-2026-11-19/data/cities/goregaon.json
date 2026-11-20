@@ -1,0 +1,172 @@
+{
+ "slug": "goregaon",
+ "name": "Goregaon",
+ "zone": "mumbai",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Goregaon | Tempo & Truck on Hire",
+ "description": "Hire a tempo or truck in Goregaon East or West. Industrial estates, NESCO exhibition loads, Film City and household goods, with indicative prices.",
+ "h1": ["Transport Services", "in Goregaon"],
+ "lead": "Trucks and tempos for goods transport in Goregaon: the industrial estates on Sonawala Road and in Udyog Nagar, exhibition material for NESCO, and homes from Motilal Nagar to Gokuldham. You get a written quote before anything is booked.",
+ "facts": ["17.6 km from NH48 to Gujarat", "Goregaon East and West", "Mini tempo to 32 ft container"],
+ "quote_option": "Commercial / factory load",
+
+ "intro_h2": "Goods Transport in Goregaon, From Estates to Exhibitions",
+ "answer": "Neha Logistics provides transport services in Goregaon for businesses and households on both sides of the Western Express Highway. We send mini tempos, pickups, 14 ft and 19 ft trucks and closed containers up to 32 ft from our base in Kalyan East, 50 km away by road. Within Mumbai a mini tempo trip is ₹1,200 to ₹2,500, indicative, and the price is confirmed in writing first.",
+ "intro": [
+  "Goregaon still has working industrial estates, which is unusual this far inside Mumbai. Sonawala Road, Cama Industrial Estate on Walbhat Road and Virwani Industrial Estate lie east of the railway, near the highway. Udyog Nagar and the estates along S V Road are on the west side. Between them they hold printers, garment units, engineering workshops and a growing number of offices and studios.",
+  "The highway side has changed more. The NESCO exhibition centre brings trade-show cargo in and out through the year, and Film City sends sets and equipment across the city. The housing around Dindoshi, Gokuldham and the Oberoi towers keeps household shifting steady. West of the tracks, Motilal Nagar, Bangur Nagar and Jawahar Nagar are older residential layouts with narrower roads.",
+  "Our work is the transport itself. A vehicle and driver arrive at the agreed hour, the goods go on, and a lorry receipt travels with them. Packing is not part of what we do."
+ ],
+ "glance": [
+  ["Vehicles", "From a Tata Ace for the lanes to a 32 ft container for estate gates"],
+  ["Mini tempo, local trip", "₹1,200 to ₹2,500 within Mumbai, indicative"],
+  ["Heavy-vehicle ban", "8 to 11 am and 5 to 9 pm on Mumbai roads, in force since 1 February 2026"],
+  ["Roads", "Western Express Highway, S V Road, Link Road, Film City Road"],
+  ["PIN codes", "400062 and 400104 (West), 400063 and 400065 (East)"]
+ ],
+
+ "moves": {
+  "h2": "Freight That Starts or Ends in Goregaon",
+  "text": "Estate goods on weekdays, exhibition cargo around show dates and household moves at month end make up most of the demand here.",
+  "items": [
+   ["Industrial estate dispatches", "Units on Sonawala Road, Walbhat Road and in Udyog Nagar send finished goods to dealers and take in raw material. Regular small lots go as [part loads](/part-load-transport/). Bigger orders take a 14 ft or 19 ft truck."],
+   ["NESCO exhibition material", "Stalls, display racks, machines and product samples have to reach the Bombay Exhibition Centre inside the organiser's move-in slot and leave inside the move-out slot. Share the slot and the hall number when you book."],
+   ["Film and event equipment", "Sets, lights, generators and costume trunks travel between Film City, studios in the western suburbs and outdoor locations, often at night."],
+   ["Office moves", "Companies in the business parks beside the highway and in converted estate buildings shift furniture and equipment after hours. Goods lifts and basement heights decide the vehicle."],
+   ["Household goods", "Families move between flats in Gokuldham, Dindoshi, Bangur Nagar and Motilal Nagar, and out to [Thane](/transport-services-in-thane/) and Navi Mumbai. We carry packed goods and can add loading labour."],
+   ["Cars and two-wheelers", "[Cars](/car-transport-services/) go by carrier or closed container, and [bikes](/bike-transport-services/) are strapped upright in a truck, for owners relocating to another city."]
+  ]
+ },
+
+ "access": {
+  "h2": "How Trucks Reach Goregaon",
+  "lead": "Goregaon has a highway down its middle, a railway beside it and one main flyover joining the two halves.",
+  "paras": [
+   "From Kalyan our vehicles come through Thane, down the Eastern Express Highway and across the Jogeshwari-Vikhroli Link Road, then north on the Western Express Highway for about 5 km. Goods vehicles pay the entry toll at Mulund. A second approach runs along Ghodbunder Road and in through Dahisar. We use it when the link road is jammed and no Ghodbunder restriction is in force.",
+   "East and west are joined by the Mrinal Tai Gore flyover, which runs from the highway over the railway to S V Road. Its extension towards Ram Mandir opened in June 2026 and lets a vehicle skip three signals. Work on the Goregaon-Mulund Link Road is under way near Dindoshi and Film City Road. It was not open when we reviewed this page, and the construction narrows parts of Film City Road."
+  ],
+  "areas": [
+   ["Sonawala Road, Walbhat Road and the east-side estates", "Old estates with tight gates and shared compounds. A 14 ft truck fits most of them. Longer vehicles load on the road in the midday window."],
+   ["NESCO and the highway service road", "Exhibition vehicles enter by the organiser's gate plan and may have to queue on the service road. Arrive inside your slot with the exhibitor pass, or the truck may be turned back."],
+   ["Dindoshi, Gokuldham and Film City Road", "Wide roads and modern societies with service lifts. Link-road construction slows the Dindoshi end. Entry to Film City is controlled, so a vehicle needs a pass arranged by the production."],
+   ["Aarey Road", "The road through Aarey Colony to Powai is a narrow two-lane road through forest. We keep goods vehicles on the highway and the link road instead."],
+   ["Station West, S V Road and Udyog Nagar", "S V Road takes trucks, though the station end is choked with buses and autos. Udyog Nagar's lanes suit pickups and 14 ft trucks."],
+   ["Motilal Nagar, Bangur Nagar and Jawahar Nagar", "Planned colonies with internal roads wide enough for a pickup and, on the main avenues, a 14 ft truck. Older buildings without lifts mean a longer loading time."]
+  ]
+ },
+
+ "clock": {
+  "h2": "Loading Hours That Work in Goregaon",
+  "lead": "The peak-hour ban on heavy vehicles applies on the Western Express Highway and every road off it. Exhibition slots and estate gate hours have to fit around it.",
+  "rows": [
+   {"label": "Highway and S V Road traffic", "bands": [[8, 11.5, "slow", "Morning peak"], [17.5, 21.5, "slow", "Evening peak"]]},
+   {"label": "Estate gates and housing societies", "bands": [[7, 8.5, "ok", ""], [11, 17, "best", "Gates open, roads clear"]]},
+   {"label": "Exhibition, studio and office moves", "bands": [[0, 7, "ok", "Night loading"], [21, 24, "best", "After 9 pm"]]}
+  ],
+  "paras": [
+   "Mumbai's traffic police have barred heavy vehicles from 8 to 11 am and from 5 to 9 pm since 1 February 2026, with an exemption for essential goods. No weight threshold appears in the reports. To stay on the right side of the order we move 14 ft and larger trucks outside those hours and use mini tempos and pickups inside them.",
+   "Estate offices mostly keep daytime hours, so the practical truck window is 11 am to 5 pm. A vehicle that starts loading at 4 pm risks being held until 9. We ask for dispatches to be ready by early afternoon.",
+   "Exhibition and film work runs the other way. Move-in at NESCO, set shifting and office relocation are mostly done after 9 pm or before 7 am, when the highway is clear and long vehicles have room to turn."
+  ]
+ },
+
+ "fit": {
+  "h2": "Vehicle Sizes for Goregaon Addresses",
+  "paras": [
+   "East of the tracks, most roads were built for commercial traffic. West of the tracks, the colonies were planned for homes, and the vehicle should be chosen with that in mind.",
+   "For exhibition cargo, pick the vehicle by the largest crate and the organiser's rules. For a flat, count the big pieces: beds, cupboards, fridge, washing machine and sofa. We suggest a size once we have that list, and [tempo and truck hire](/tempo-service-in-mumbai/) explains the options."
+  ],
+  "cols": ["Sonawala and Walbhat Road estates", "NESCO and highway service road", "Gokuldham and Dindoshi societies", "Motilal Nagar and Bangur Nagar"],
+  "rows": [
+   ["y", "y", "y", "y"],
+   ["y", "y", "y", "y"],
+   ["t:outside ban hrs", "t:outside ban hrs", "t:outside ban hrs", "t:main avenues"],
+   ["t:load on road", "t:in your slot", "t:11 am to 5 pm", "n"],
+   ["t:midday, on road", "t:night move-in", "n", "n"]
+  ]
+ },
+
+ "distance": {
+  "h2": "Goregaon's Distances by Road",
+  "lead": "Taken from Goregaon station. Of the western suburbs we cover, Goregaon is the closest to the Gujarat highway and the furthest from the port.",
+  "paras": [
+   "NH48 at the Fountain Hotel junction is 17.6 km north, a short run when the highway is moving. That makes Goregaon a good place to start loads for Vapi, Surat and Ahmedabad. The airport cargo complex at Sahar is about 9 km south.",
+   "East across the city, Thane is 22 km and the TTC industrial area at Rabale is under 26 km. Bhiwandi's warehouses at Mankoli are 34 km. All three use the link road from Jogeshwari, about 5 km south of Goregaon station.",
+   "The southern destinations are a long haul from here. The Mumbai-Pune Expressway at Kalamboli is about 47 km, Navi Mumbai airport 45 km and the JNPA port almost 56 km. Allow for city traffic at both ends of the day on these runs."
+  ]
+ },
+
+ "trips": {"rows": ["cargo", "andheri", "bandra", "thane", "bhiwandi", "ttc", "pune", "nashik"]},
+
+ "pricing": {
+  "h2": "Transport Charges for Goregaon",
+  "lead": "Indicative per-trip charges from our price table for journeys out of Goregaon. Ask for a written quote for your load.",
+  "paras": [
+   "Goregaon to Andheri, Bandra or the cargo complex is a local trip. Goregaon to Thane or Bhiwandi falls in the higher band, and the Mulund toll is a separate line. For exhibition jobs, remember there are two trips: one to deliver and one to collect after the show.",
+   "The reported Mumbai entry toll from 1 October 2026 is ₹90 for a light commercial vehicle and ₹180 for a truck per trip, and vehicles leaving north pay it at Dahisar. Loading labour, GST and optional goods-in-transit insurance are shown separately as well."
+  ],
+  "drivers": [
+   ["Slot waiting", "At NESCO and at Film City a vehicle can wait a long time for its turn. Tell us the realistic unloading time so the quote covers it."],
+   ["Estate access", "A truck that loads at a dock loses less time than one loaded by hand from a first-floor gala. Mention the floor and whether there is a goods lift."],
+   ["Size against the ban", "Two pickups can work through the morning peak when one 19 ft truck cannot. Sometimes the smaller vehicles are the cheaper answer overall."],
+   ["Repeat dispatches", "Regular dispatches on fixed days are easier to plan and price than one-off urgent jobs. If you ship every week, tell us."]
+  ]
+ },
+
+ "services": {
+  "h2": "What You Can Book in Goregaon",
+  "text": "The same six services cover Goregaon East and West. Each note says where it fits locally.",
+  "items": [
+   ["tempo-service-in-mumbai", "Pickups and mini tempos for estate deliveries, sample runs to NESCO and small household moves."],
+   ["part-load-transport", "Weekly cartons from a Sonawala Road or Udyog Nagar unit to dealers in other cities, without paying for a whole truck."],
+   ["full-truck-load-transport", "One truck or container for one consignee: exhibition stalls, machinery or a full production batch."],
+   ["car-transport-services", "A carrier or closed container for your car when you relocate, with the papers you need explained in advance."],
+   ["bike-transport-services", "Bikes and scooters sent within the region or to another state, at a clear price per bike."],
+   ["warehouse-and-storage", "Storage between the end of one show and the start of the next, or for stock that has no space in the gala."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Outstation Loads From Goregaon",
+  "paras": [
+   "A truck leaving Goregaon for Gujarat or Delhi turns north on the Western Express Highway and reaches NH48 at the Fountain Hotel junction in 17.6 km. Vehicles going out this way pay the toll at Dahisar.",
+   "For Nashik, Indore and Nagpur the route is the link road to the Eastern Express Highway, then Thane and Padgha, 57 km from Goregaon. Pune, Goa and the south go by the Sion-Panvel highway to the expressway. Goregaon station is about 158 km from Pune and 170 km from Nashik by road. Destinations and transit times are on the [intercity transport](/intercity-transport/) page."
+  ],
+  "routes": ["surat", "gujarat", "delhi", "pune", "nashik", "indore", "nagpur"]
+ },
+
+ "checklist": {
+  "h2": "Before You Book a Vehicle in Goregaon",
+  "text": "Send these by WhatsApp and we can quote without a string of follow-up calls.",
+  "items": [
+   "East or West, and the estate, society or hall name, for example Cama Industrial Estate, Gokuldham or a NESCO hall.",
+   "For exhibitions: the move-in and move-out slots, the stall number and the organiser's vehicle rules.",
+   "For estates: gate hours, floor, goods lift and whether a dock or forklift is available.",
+   "The goods, with weight or carton count, and the size of the largest crate or piece.",
+   "The delivery address and who will receive the goods there.",
+   "Any need for loading labour, insurance or storage after delivery."
+  ]
+ },
+
+ "faq_h2": "Goregaon Transport: Frequent Questions",
+ "faqs": [
+  ["What are the tempo and truck charges in Goregaon?", "On our indicative table a mini tempo within Mumbai is ₹1,200 to ₹2,500, a pickup ₹1,800 to ₹3,000, a 14 ft truck ₹3,500 to ₹6,000 and a 19 to 20 ft truck ₹6,000 to ₹9,000. Trips to Thane, Kalyan or Bhiwandi are in the next band. Toll, labour and GST are extra and shown in the quote."],
+  ["Can you deliver exhibition material to NESCO?", "Yes. We deliver to the Bombay Exhibition Centre and collect after the show. Give us the organiser's move-in and move-out timings, the hall and stall number and the vehicle pass if one is issued. Material should be crated or packed by you or your stall fabricator."],
+  ["How quickly can a vehicle reach Goregaon?", "Our base is 50 km away in Kalyan East, so we ask for a day's notice. Same-day vehicles are possible when one is free in the western suburbs. Larger trucks also have to avoid the 8 to 11 am and 5 to 9 pm ban, which limits when they can arrive."],
+  ["Are trucks allowed on the Western Express Highway in the daytime?", "Between 11 am and 5 pm, yes. Heavy vehicles are barred from Mumbai's roads from 8 to 11 am and from 5 to 9 pm under the order in force since 1 February 2026. Vehicles carrying essential goods are exempt. Mini tempos and pickups are light commercial vehicles."],
+  ["Do you serve the industrial estates in Goregaon East and West?", "Yes. We load at Sonawala Road, Cama Industrial Estate, Virwani Industrial Estate and the highway-side parks in the east, and at Udyog Nagar and the S V Road estates in the west. Tell us the gate hours and whether there is a goods lift."],
+  ["Can you shift my house from Goregaon? Do you pack?", "We transport household goods in a pickup, a 14 ft truck or a larger vehicle, and we can add loading labour. We do not pack. Boxes, wrapped furniture and dismantled beds should be ready when the vehicle arrives."],
+  ["Is the Goregaon-Mulund Link Road open for goods vehicles?", "We found no report of it opening as of November 2026. The road is under construction, with flyover work near Dindoshi and twin tunnels being bored under Film City, and reports put completion in 2028. Until then, vehicles between Goregaon and the eastern suburbs use the Jogeshwari-Vikhroli Link Road."],
+  ["Can I send a part load from Goregaon to Gujarat or Pune?", "Yes. Cartons, a pallet or a single machine can go on a shared truck, charged by weight and volume. Gujarat loads leave by NH48, 17.6 km north of Goregaon. Allow a day or two more than a dedicated truck would take."]
+ ],
+
+ "nearby": ["jogeshwari", "andheri", "santacruz", "bandra", "bhandup", "thane"],
+ "nearby_text": "Other areas our vehicles cover on the same runs, with the road distance from Goregaon station.",
+
+ "sources": [
+  ["Free Press Journal, 2026: Goregaon-Mulund Link Road progress and flyover target", "https://www.freepressjournal.in/mumbai/mumbai-gmlr-flyover-to-open-by-may-2026-bmc-speeds-up-goregaon-mulund-project"],
+  ["Free Press Journal, 2026: Mrinal Tai Gore flyover extension opens", "https://www.freepressjournal.in/mumbai/mumbai-infra-update-long-delayed-mrinal-tai-gore-flyover-extension-opens-travel-time-between-goregaon-and-andheri-cut-to-5-10-minutes"]
+ ],
+
+ "images": {}
+}

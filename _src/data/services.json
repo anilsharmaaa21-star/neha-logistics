@@ -1,0 +1,14 @@
+{
+ "_note": "Order of the service pages. Each service is one file in _src/data/services/{slug}.json. The first six are the packers-and-movers services (kit.MAIN_SERVICES), the rest are goods transport.",
+ "order": [
+  "home-shifting-services",
+  "office-relocation-services",
+  "packing-and-unpacking-services",
+  "car-transport-services",
+  "bike-transport-services",
+  "warehouse-and-storage",
+  "tempo-service-in-mumbai",
+  "part-load-transport",
+  "full-truck-load-transport"
+ ]
+}

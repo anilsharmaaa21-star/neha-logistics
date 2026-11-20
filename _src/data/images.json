@@ -1,0 +1,384 @@
+{
+ "_note": "Every photo used on a root page, with its credit. Key = file stem; files are assets/img/{key}-800.webp and -1400.webp. 'alt' is the default alt text, 'caption' the default caption (a page can override both). credit.ai = true marks an AI illustration (shown as such, never as a photo). Add new photos with: python _src/tools/photos.py pexels-fetch ID name / fetch 'File:..' name, then paste the credit here.",
+ "hero-truck-highway": {
+  "alt": "A white semi-truck traveling on a scenic road in Jaffray, BC, with mountains in the background",
+  "caption": "",
+  "credit_label": "Truck on a highway",
+  "width": 1600,
+  "height": 1000,
+  "credit": {
+   "author": "Braeson Holland",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/a-truck-on-the-road-8994766/"
+  }
+ },
+ "goods-truck-indian-highway": {
+  "alt": "Heavy cargo trucks parked on a highway in Deeg, Uttar Pradesh, India, showcasing Indian logistics",
+  "caption": "",
+  "credit_label": "Trucks on an Indian highway",
+  "width": 1600,
+  "height": 1067,
+  "credit": {
+   "author": "Shantum Singh",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/heavy-cargo-trucks-on-indian-highway-29057946/"
+  }
+ },
+ "warehouse-cartons-on-racks": {
+  "alt": "Interior view of a warehouse with stacked cardboard boxes on high shelves, showcasing storage and logistics",
+  "caption": "",
+  "credit_label": "Cartons on racks",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Ryan Klaus",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/low-angle-shot-of-boxes-standing-on-the-shelves-in-a-warehouse-27111449/",
+   "changes": "cropped and resized"
+  }
+ },
+ "full-truck-load-transport": {
+  "alt": "Three semi trucks driving on a highway through a forested landscape in Arizona",
+  "caption": "",
+  "credit_label": "Trucks on a highway",
+  "width": 1400,
+  "height": 935,
+  "credit": {
+   "author": "Quintin Gellar",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/white-volvo-semi-truck-on-side-of-road-2199293/"
+  }
+ },
+ "part-load-transport-cartons": {
+  "alt": "A spacious industrial warehouse filled with stacked cardboard boxes for storage and shipping",
+  "caption": "",
+  "credit_label": "Cartons in a warehouse",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Freek Wolsink",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/industrial-warehouse-with-stacked-cardboard-boxes-34221998/"
+  }
+ },
+ "tempo-pickup-truck-hire": {
+  "alt": "A blue truck loads salt at picturesque coastal salt flats under a clear sky",
+  "caption": "",
+  "credit_label": "Pickup truck loading",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Kamakshi",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/blue-salt-truck-at-coastal-salt-flats-38319788/"
+  }
+ },
+ "car-transport-carrier": {
+  "alt": "A worker loads a white car onto a truck using a ladder in an outdoor setting",
+  "caption": "",
+  "credit_label": "Car carrier loading",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Luke Miller",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/car-being-loaded-onto-transportation-truck-outdoors-29566910/"
+  }
+ },
+ "bike-transport-motorcycle": {
+  "alt": "A vintage Royal Enfield motorcycle parked on a street in New Delhi, India, showcasing its classic design",
+  "caption": "",
+  "credit_label": "Parked motorcycle",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Dhally Romy",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/a-royal-enfield-motorcycle-parked-on-a-street-18432410/"
+  }
+ },
+ "warehouse-storage-aisle": {
+  "alt": "Wide aisle in a spacious warehouse filled with industrial metal shelving units",
+  "caption": "",
+  "credit_label": "Warehouse aisle",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Engin Akyurt",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/green-metal-shelves-with-construction-materials-4170172/"
+  }
+ },
+ "truck-driver-at-the-wheel": {
+  "alt": "Elderly man sitting in colorful truck cabin in Karachi, showing determination and age",
+  "caption": "",
+  "credit_label": "Truck driver",
+  "width": 1200,
+  "height": 1333,
+  "credit": {
+   "author": "Imtiaz Ahmed",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/portrait-of-a-truck-driver-in-karachi-s-streets-32972333/"
+  }
+ },
+ "trucks-highway-morning-mist": {
+  "alt": "Freight trucks on a foggy road during sunrise, showcasing transportation in misty conditions",
+  "caption": "",
+  "credit_label": "Trucks in morning mist",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Daniil Ustinov",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/freight-trucks-on-road-8360517/"
+  }
+ },
+ "expressway-hill-tunnel": {
+  "alt": "Aerial view of empty highway roads leading into tunnels under rainy weather, capturing urban transport infrastructure",
+  "caption": "",
+  "credit_label": "Expressway tunnels",
+  "width": 1200,
+  "height": 1500,
+  "credit": {
+   "author": "salim Qureshi",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/empty-highway-roads-and-tunnel-in-rainy-weather-41028689/"
+  }
+ },
+ "mumbai-bandra-worli-sea-link": {
+  "alt": "View of the iconic Bandra-Worli Sea Link in Mumbai, showcasing modern architecture against a city skyline",
+  "caption": "",
+  "credit_label": "Bandra-Worli Sea Link",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Anshul Kaushik",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/bandra-worli-sea-link-in-mumbai-at-daytime-33350001/"
+  }
+ },
+ "navi-mumbai-highway-hills": {
+  "alt": "A serene view of a highway with foggy hills in the background, captured in Navi Mumbai, India",
+  "caption": "",
+  "credit_label": "Highway in Navi Mumbai",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Shivam ‎",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/scenic-highway-view-with-foggy-hills-in-india-33898148/"
+  }
+ },
+ "mumbai-suburbs-aerial-view": {
+  "alt": "Aerial shot of Mumbai skyline showcasing tall buildings and green landscapes under a vibrant sky",
+  "caption": "",
+  "credit_label": "Mumbai suburbs from above",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Rajkumarrr  comics",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/panoramic-aerial-view-of-mumbai-cityscape-35172558/"
+  }
+ },
+ "packing-glassware-in-carton": {
+  "alt": "Person packing glassware into boxes with packing peanuts, preparing for relocation",
+  "caption": "",
+  "credit_label": "Packing glassware",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "RDNE Stock project",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/a-person-putting-the-glasses-in-a-box-7464230/"
+  }
+ },
+ "office-files-packed-in-carton": {
+  "alt": "Woman carrying cardboard box with office items like scissors and notebooks",
+  "caption": "",
+  "credit_label": "Office files in a carton",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Anna Shvets",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/woman-holding-cartoon-4226206/"
+  }
+ },
+ "mover-checking-item-list-cartons": {
+  "alt": "A mover with a clipboard checking packages and boxes for relocation indoors",
+  "caption": "",
+  "credit_label": "Checking the item list",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "RDNE Stock project",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/a-man-in-blue-shirt-writing-on-a-clipboard-near-parcels-7464375/"
+  }
+ },
+ "bubble-wrap-furniture-packing": {
+  "alt": "A couple uses bubble wrap to protect a chair while packing up their home for relocation",
+  "caption": "",
+  "credit_label": "Wrapping a chair",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Blue Bird",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/couple-wrapping-up-a-wooden-chair-7217810/"
+  }
+ },
+ "movers-carrying-boxes-home-shifting": {
+  "alt": "Two movers carrying boxes in a sunlit room, ready to assist with relocation",
+  "caption": "",
+  "credit_label": "Movers carrying cartons",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "RDNE Stock project",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/men-carrying-boxes-inside-the-house-7464232/"
+  }
+ },
+ "packers-loading-truck-kalyan": {
+  "alt": "Movers in blue shirts loading wrapped furniture and cartons into a truck lettered Neha Logistics outside a housing society",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ },
+ "mumbai-intercity-shifting-truck": {
+  "alt": "Illustration of a white box truck lettered Neha Logistics on a hill highway at sunset",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1600,
+  "height": 1067,
+  "credit": {
+   "ai": true
+  }
+ },
+ "home-shifting-services-kalyan": {
+  "alt": "Illustration of a mover in a blue shirt wrapping a sofa in stretch film in a living room",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ },
+ "neha-logistics-truck-mumbai": {
+  "alt": "Illustration of a white Tata truck lettered Neha Logistics Transport and Logistics",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 934,
+  "credit": {
+   "ai": true
+  }
+ },
+ "hero-truck-kalyan-movers": {
+  "alt": "Illustration of a white Tata truck lettered Neha Logistics Packers and Movers",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 948,
+  "credit": {
+   "ai": true
+  }
+ },
+ "unpacking-new-home-mumbai": {
+  "alt": "Illustration of a family unpacking cartons in a new flat",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ },
+ "warehouse-storage-kalyan": {
+  "alt": "Illustration of a worker in a blue shirt in a warehouse aisle with racked cartons",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ },
+ "office-relocation-kalyan": {
+  "alt": "Illustration of movers wheeling office cartons and a chair on trolleys in an office",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ },
+ "car-transport-services-kalyan": {
+  "alt": "Illustration of a silver car being driven up a ramp into a closed container truck",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ },
+ "careful-packing-glassware": {
+  "alt": "Illustration of hands wrapping plates in bubble wrap over a carton",
+  "caption": "",
+  "credit_label": "Illustration",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "ai": true
+  }
+ }
+}

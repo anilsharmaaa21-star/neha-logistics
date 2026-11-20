@@ -1,0 +1,32 @@
+{
+ "man-labelling-cartons-for-office-move": {
+  "alt": "A man kneeling on a concrete floor writing on a taped cardboard carton with a red marker, with more cartons stacked behind him",
+  "caption": "A carton marked with a desk number reaches the right desk without being opened on the way.",
+  "credit_label": "Labelling cartons",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "SHVETS production",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/man-writing-label-on-box-7203964/",
+   "changes": "cropped and resized"
+  }
+ },
+ "open-office-workstations-before-move": {
+  "alt": "An open-plan office with white sit-stand desks, black mesh chairs, monitors on arms and tall grey storage cabinets along one wall",
+  "caption": "Photograph the old floor before anything is unplugged, so each desk can be set up the same way.",
+  "credit_label": "Open-plan office",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Mike van Schoonderwalt",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/interior-design-of-a-business-office-5511099/",
+   "changes": "cropped and resized"
+  }
+ }
+}

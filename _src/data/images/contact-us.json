@@ -1,0 +1,32 @@
+{
+ "phone-photo-of-living-room-for-quote": {
+  "alt": "Hand holding a smartphone sideways, its camera screen framing a living room with a yellow armchair, a TV and a glass door",
+  "caption": "One photo per wall of each room, sent on WhatsApp, is usually enough for a written quote.",
+  "credit_label": "Phone photo of a room",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Jakub Zerdzicki",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/real-estate-virtual-tour-mobile-photo-camera-app-27788631/",
+   "changes": "cropped and resized"
+  }
+ },
+ "woman-on-phone-packing-cartons": {
+  "alt": "Woman in a blue shirt talking on a red mobile phone while opening a cardboard carton, with clothes on a rail behind her",
+  "caption": "The first call is mostly questions: floors, lifts, big pieces and the date you have in mind.",
+  "credit_label": "Woman on a phone call",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Kampus Production",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/a-woman-in-blue-button-up-shirt-talking-on-the-phone-7857576/",
+   "changes": "cropped and resized"
+  }
+ }
+}

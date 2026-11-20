@@ -1,0 +1,50 @@
+{
+ "_note": "Reference points for the road-distance dataset (lat, lon). Localities: name, lat, lon, the point used (usually the station area). Hubs: label, lat, lon, type (base/hub/gateway), price-band group (city = Mumbai and Navi Mumbai, thane = Thane-Kalyan belt). Far = outstation cities used in the trips table. Rebuild with: python _src/tools/distances.py",
+ "localities": {
+  "kalyan": ["Kalyan", 19.2358, 73.1308, "Kalyan Junction station area"],
+  "kalyan-west": ["Kalyan West", 19.2525, 73.1374, "Khadakpada area"],
+  "kalyan-east": ["Kalyan East", 19.2315, 73.1369, "Kolsewadi area"],
+  "dombivli": ["Dombivli", 19.2181, 73.0867, "Dombivli station area"],
+  "badlapur": ["Badlapur", 19.1667, 73.2400, "Badlapur station area"],
+  "thane": ["Thane", 19.1884, 72.9636, "Teen Hath Naka junction"],
+  "santacruz": ["Santacruz", 19.0817, 72.8414, "Santacruz station area"],
+  "bhandup": ["Bhandup", 19.1439, 72.9388, "Bhandup station area"],
+  "wadala": ["Wadala", 19.0162, 72.8590, "Wadala Road station area"],
+  "goregaon": ["Goregaon", 19.1651, 72.8496, "Goregaon station area"],
+  "bandra": ["Bandra", 19.0551, 72.8401, "Bandra station area"],
+  "andheri": ["Andheri", 19.1197, 72.8464, "Andheri station area"],
+  "jogeshwari": ["Jogeshwari", 19.1360, 72.8489, "Jogeshwari station area"],
+  "byculla": ["Byculla", 18.9764, 72.8327, "Byculla station area"],
+  "csmt": ["CSMT", 18.9402, 72.8356, "CSMT station area"],
+  "chembur": ["Chembur", 19.0541, 72.8946, "Chembur Naka junction"],
+  "airoli": ["Airoli", 19.1583, 72.9985, "Airoli station area"],
+  "kopar-khairane": ["Kopar Khairane", 19.1031, 73.0123, "Kopar Khairane station area"],
+  "ghansoli": ["Ghansoli", 19.1163, 73.0081, "Ghansoli station area"],
+  "panvel": ["Panvel", 18.9894, 73.1175, "Panvel town centre"],
+  "kharghar": ["Kharghar", 19.0265, 73.0590, "Kharghar station area"],
+  "kamothe": ["Kamothe", 19.0174, 73.0955, "Kamothe Sector 6 area"],
+  "belapur": ["CBD Belapur", 19.0190, 73.0391, "CBD Belapur station area"],
+  "nerul": ["Nerul", 19.0341, 73.0197, "Nerul station area"],
+  "ulwe": ["Ulwe", 18.9780, 73.0300, "Ulwe node near Bamandongri"]
+ },
+ "hubs": {
+  "office": ["Neha Logistics office, Kalyan East", 19.2075, 73.1400, "base", "thane"],
+  "bhiwandi": ["Bhiwandi warehouse belt (Mankoli Naka)", 19.2404, 73.0422, "hub", "thane"],
+  "apmc": ["APMC market, Vashi-Turbhe", 19.0735, 73.0106, "hub", "city"],
+  "jnpa": ["JNPA port, Nhava Sheva", 18.9162, 72.9922, "hub", "city"],
+  "cargo": ["Mumbai airport cargo complex, Sahar", 19.0994, 72.8673, "hub", "city"],
+  "nmia": ["Navi Mumbai International Airport", 18.9914, 73.0657, "hub", "city"],
+  "wadala_tt": ["Wadala truck terminal", 19.0348, 72.8767, "hub", "city"],
+  "kalamboli": ["Kalamboli steel market", 19.0288, 73.1090, "hub", "city"],
+  "taloja": ["Taloja MIDC", 19.0615, 73.1161, "hub", "city"],
+  "ttc": ["TTC industrial area (Rabale MIDC)", 19.1366, 73.0028, "hub", "city"],
+  "expressway": ["Mumbai-Pune Expressway start, Kalamboli", 19.0184, 73.1068, "gateway", "city"],
+  "nh66": ["Mumbai-Goa highway, Palaspe Phata", 18.9705, 73.1324, "gateway", "city"],
+  "nh48n": ["NH48 to Gujarat, Fountain Hotel junction", 19.2849, 72.9044, "gateway", "thane"],
+  "nashik": ["Mumbai-Nashik highway, Padgha", 19.3643, 73.1757, "gateway", "thane"]
+ },
+ "far": {
+  "pune": ["Pune", 18.5308, 73.8475],
+  "nashik": ["Nashik", 19.9975, 73.7898]
+ }
+}

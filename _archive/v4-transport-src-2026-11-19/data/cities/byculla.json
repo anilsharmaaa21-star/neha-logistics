@@ -1,0 +1,200 @@
+{
+ "slug": "byculla",
+ "name": "Byculla",
+ "zone": "south-mumbai",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Byculla | Tempo & Night Trucks",
+ "description": "Goods transport in Byculla by mini tempo and pickup in the day and by truck from midnight to 7 am, as South Mumbai rules require. Written quote first.",
+ "h1": ["Transport Services", "in Byculla"],
+ "lead": "Tempos by day and trucks by night for goods transport in Byculla. South Mumbai lets heavy vehicles in only from midnight to 7 am, so we match the vehicle to the hour and confirm the price in writing.",
+ "facts": ["Heavy trucks: midnight to 7 am", "5 km from CSMT", "Booking 7 days a week"],
+ "quote_option": "Shop / office goods",
+
+ "intro_h2": "Goods Transport in Byculla, by Day and by Night",
+ "answer": "Neha Logistics runs transport services in Byculla with mini tempos and pickups through the day, and with 14 ft trucks, 19 ft trucks and containers between midnight and 7 am, the only hours when heavy vehicles may enter South Mumbai. Each vehicle comes with a driver from our Kalyan East base, about 57 km away. A local mini tempo trip starts at around ₹1,200, quoted in writing.",
+ "intro": [
+  "Byculla lies between the docks and the old mill districts, and it still trades like both. Its wholesale vegetable market does most of its business overnight. Mustafa Bazaar deals in timber. East of the station the road drops towards Mazgaon, Reay Road and Darukhana, where iron, steel and scrap have long been handled on port land. West of the station are Nagpada, Madanpura and Agripada, tight neighbourhoods of workshops, small traders and old chawls.",
+  "The mill compounds that once filled this part of Mumbai now hold residential towers and offices, so the same streets carry timber lorries at 3 am and furniture deliveries at noon. The railway cuts the area in two. Getting from Byculla East to Byculla West means the old Byculla bridge or a long way round, and that crossing sets more delivery times here than distance does.",
+  "We handle the transport: a vehicle with a driver, loading of goods you have packed, a lorry receipt and delivery. Packing is not part of our service. Ask for loading labour when you book and it goes into the quote."
+ ],
+ "glance": [
+  ["Vehicles by day", "Mini tempo and pickup"],
+  ["Trucks and containers", "Midnight to 7 am only, under the South Mumbai order"],
+  ["Local mini tempo trip", "₹1,200 to ₹2,500, indicative"],
+  ["Nearest truck base", "Wadala truck terminal, about 10 km by road"],
+  ["Markets close by", "Byculla vegetable market, Mustafa Bazaar timber market, Darukhana"]
+ ],
+
+ "moves": {
+  "h2": "What Moves Through Byculla",
+  "text": "The loads here are older and heavier than in most of the city: timber, steel, produce and workshop goods, alongside shop stock and household moves.",
+  "items": [
+   ["Vegetable market supplies", "The Byculla wholesale produce market trades through the night. Vegetables count as essential goods under the police order, and hotels and caterers collect their stock in mini tempos before the morning rush."],
+   ["Timber from Mustafa Bazaar", "Plywood sheets, door frames and sawn timber leave the timber market for carpenters and building sites across Mumbai. Long lengths need a pickup with the right body, so tell us the longest piece."],
+   ["Steel and scrap from Darukhana", "Plates, pipes and scrap move from the Reay Road and Darukhana yards on port land. Heavy consignments go onto trucks at night, and smaller lots go by pickup in the day."],
+   ["Workshop and trade goods", "Nagpada, Madanpura and Mazgaon are full of small workshops and wholesalers. Their cartons travel as [part loads](/part-load-transport/) to other cities, or by tempo to shops in the suburbs."],
+   ["Office and tower deliveries", "Towers on former mill land take furniture, appliances and office equipment. Each has a goods lift and fixed hours for deliveries, and the tempo's slot has to match them."],
+   ["Household moves", "Families leaving chawls and old buildings, or moving into new towers, book a tempo for their packed goods. Stairs are common here, so loading labour is worth adding."]
+  ]
+ },
+
+ "access": {
+  "h2": "Getting a Vehicle In and Out of Byculla",
+  "lead": "Three things shape every Byculla job: the midnight to 7 am truck window, the railway bridge between East and West, and lanes laid out long before goods vehicles existed.",
+  "paras": [
+   "From the north, vehicles reach Byculla down Dr Babasaheb Ambedkar Road through Parel and Lalbaug, or along the port road from [Wadala](/transport-services-in-wadala/) and Sewri to Reay Road. From the south, Sir J J Road and Mohammed Ali Road bring traffic up from [CSMT](/transport-services-in-csmt/). The J J flyover passes overhead between the two. Most of our drops are on the streets beneath it, so tempos stay on the surface roads.",
+   "The 1922 Byculla bridge over the railway is being replaced by a cable-stayed bridge, which was still being finished when we reviewed this page. The cable-stayed bridge at Reay Road, further east, is already open. Before any East to West delivery we check which crossings are open that week."
+  ],
+  "areas": [
+   ["Byculla East, station side", "Dr Ambedkar Road, the zoo at Rani Baug and the roads towards Ghodapdeo. Wider than the west side, with bus traffic through the day. A tempo can stop briefly, and longer loading is best done before 9 am."],
+   ["Byculla West, Nagpada and Madanpura", "Dense lanes with handcarts, parked two-wheelers and shop fronts that open straight onto the road. A mini tempo is the largest vehicle that gets through many of them."],
+   ["Vegetable market and Mustafa Bazaar", "The produce market is busiest while the rest of Byculla sleeps, and its approach roads fill with market vehicles after midnight. The timber lanes are narrow for anything longer than a pickup."],
+   ["Mazgaon, Dockyard Road and Reay Road", "Godowns, yards and port land with wide gates. This is where trucks and containers load during the night window, and where a gate pass may be needed."],
+   ["Mill-land towers", "Gated compounds off Dr Ambedkar Road and towards Saat Rasta, with security desks and service entrances. Book the goods lift and get the society's delivery hours before you call us."]
+  ]
+ },
+
+ "clock": {
+  "h2": "The Hours That Work in Byculla",
+  "lead": "Byculla is inside South Mumbai, where heavy vehicles are barred from 7 am to midnight. The chart shows how the day divides between tempos and trucks.",
+  "rows": [
+   {"label": "Road traffic in Byculla", "bands": [[9, 13, "slow", "Morning and market traffic"], [17, 21.5, "slow", "Evening rush"]]},
+   {"label": "Mini tempo and pickup", "bands": [[6, 9, "best", "Early loading"], [13, 17, "ok", "Afternoon"], [21.5, 24, "ok", ""]]},
+   {"label": "14 ft truck and larger", "bands": [[0, 6, "best", "Load and leave by 6 am"], [6, 7, "ok", ""]]}
+  ],
+  "paras": [
+   "Since 1 February 2026 the Mumbai Traffic Police have allowed heavy vehicles into South Mumbai only between midnight and 7 am. From 7 am to midnight they are barred. The exemption is for vehicles carrying essential goods such as vegetables, milk, bread, drinking water and fuel. The reports of the order set no weight limit, so we treat every truck of 14 ft and above as a night vehicle here.",
+   "That turns a truck job in Byculla into a planned event. The vehicle arrives after midnight, loads, and is on its way out before 6 am so that it clears the area with time in hand. Someone has to be at the godown or the building to hand over the goods at that hour, and we settle that with you when we quote.",
+   "Daytime work goes to mini tempos and pickups, which are light commercial vehicles. Even for them the lane sets the timing. Before 9 am the shops are shut and a tempo can stand at the door. By late morning the same lane has handcarts and customers in it."
+  ]
+ },
+
+ "fit": {
+  "h2": "Which Vehicle Fits Where in Byculla",
+  "paras": [
+   "Two things choose the vehicle in Byculla: what is allowed in at the hour you need, and what fits the lane.",
+   "A full load of timber or steel waits for the night window and travels on one truck. If the goods must move in the day, we split them across pickups, which costs more per kilo and saves the wait until midnight. Our [tempo and truck hire](/tempo-service-in-mumbai/) page gives the payload of each."
+  ],
+  "cols": ["West side lanes (Nagpada, Madanpura)", "Dr Ambedkar Road and the East side", "Mill-land towers", "Reay Road and Darukhana yards"],
+  "rows": [
+   ["y", "y", "y", "y"],
+   ["t:before 9 am", "y", "y", "y"],
+   ["n", "t:midnight to 7 am", "t:midnight to 7 am", "t:midnight to 7 am"],
+   ["n", "t:midnight to 7 am", "n", "t:midnight to 7 am"],
+   ["n", "n", "n", "t:midnight to 7 am"]
+  ]
+ },
+
+ "distance": {
+  "h2": "Road Distances From Byculla to Docks, Markets and Highways",
+  "lead": "Measured from Byculla station. The freight points of the island city are short hops, and every highway is a long run.",
+  "paras": [
+   "CSMT is 5 km to the south and Wadala is under 7 km to the north-east. The Wadala truck terminal, where transporters keep offices and godowns, is about 10 km away, and the airport cargo complex at Sahar is 19 km.",
+   "The Vashi APMC market is 26 km and the JNPA port about 35 km, the second by way of the Atal Setu from Sewri. Trucks are not allowed on the Eastern Freeway, so they follow the port road to Sewri.",
+   "The highways are far. The Mumbai-Pune Expressway at Kalamboli and the NH48 junction for Gujarat are each about 40 km out, and Padgha on the Nashik highway is 64 km. A truck that leaves Byculla at 5 am covers that ground on empty roads, which is the one advantage of the night rule."
+  ]
+ },
+
+ "trips": {"rows": ["csmt", "wadala", "bandra", "andheri", "cargo", "apmc", "thane", "pune"]},
+
+ "pricing": {
+  "h2": "Transport Charges From Byculla",
+  "lead": "Indicative charges per trip from Byculla. Trucks at these rates load in the night window, and the quote shows tolls, labour and GST on separate lines.",
+  "paras": [
+   "Any trip within Mumbai or to Navi Mumbai is in the first price band, and trips to Thane, Kalyan or Dombivli are in the second. A vehicle leaving the city pays the entry-point toll at Vashi, Mulund or the Airoli bridge. From 1 October 2026 that toll was reported as ₹90 per trip for a light commercial vehicle and ₹180 for a truck.",
+   "Night loading has no separate band in our table. It can mean paying labour for night work, and a longer wait if the goods are not ready when the truck arrives. Splitting a load across daytime pickups avoids the night and raises the vehicle count. Ask us to price both ways and choose."
+  ],
+  "drivers": [
+   ["Night window", "A truck has seven hours to enter, load and leave. Goods that are waiting at the gate when it arrives keep the job inside one night."],
+   ["Lane and carry", "Where a tempo cannot reach the door, goods are carried by hand or handcart to the nearest wide road. Tell us that distance."],
+   ["Floors without lifts", "Chawls and old buildings mean stairs. The number of floors changes the labour needed more than the size of the load does."],
+   ["Bridge crossings", "An East to West delivery can take twice as long if a railway bridge is shut for work. We check before we offer a slot."]
+  ]
+ },
+
+ "services": {
+  "h2": "Transport Services You Can Book in Byculla",
+  "text": "Every service we offer reaches Byculla. The South Mumbai order decides the hours each one runs.",
+  "items": [
+   ["tempo-service-in-mumbai", "Mini tempos and pickups for market stock, timber, workshop goods and small moves, working through the day."],
+   ["part-load-transport", "Cartons or a pallet from a Byculla workshop to another city on a shared truck, charged by weight and volume."],
+   ["full-truck-load-transport", "A dedicated truck or container for steel, timber or a whole godown load, brought in after midnight and gone before 7 am."],
+   ["car-transport-services", "Cars sent to other cities on a carrier or in a closed container. A carrier is a heavy vehicle, so it collects in the night window."],
+   ["bike-transport-services", "Two-wheelers loaded upright and strapped in a tempo or a truck, with a price for each bike."],
+   ["warehouse-and-storage", "Short or long-term storage for stock that will not fit in a small Byculla shop, or for a flat under repair."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Outstation Transport From Byculla",
+  "paras": [
+   "An outstation truck from Byculla starts before dawn. It leaves by Dr Ambedkar Road and Sion, then takes the Sion-Panvel highway for Pune, Goa and the south, or the Eastern Express Highway through Thane for Nashik, Indore and Nagpur. Gujarat loads cross to the Western Express Highway.",
+   "Pune is about 147 km from Byculla by road and Nashik about 177 km. Smaller consignments do not need the night window at all. A tempo collects them in the day and they travel onward as a part load. Routes and transit times are on the [intercity transport](/intercity-transport/) page."
+  ],
+  "routes": ["pune", "nashik", "surat", "gujarat", "goa", "hyderabad", "delhi"]
+ },
+
+ "checklist": {
+  "h2": "Before You Book a Vehicle in Byculla",
+  "text": "Six details help us pick the vehicle and the hour. A WhatsApp message that covers them is enough for a quote.",
+  "items": [
+   "The address with a landmark, such as the zoo gate, Byculla station East or West, or the lane off Sir J J Road.",
+   "The load: what it is, the rough weight, and the longest or heaviest single piece.",
+   "How close a tempo can get to the door, and how far goods must be carried if it cannot.",
+   "The floor and the lift. Say so if the building is a walk-up.",
+   "For truck loads, who will be present between midnight and 7 am to hand over or receive the goods.",
+   "Loading labour and goods-in-transit insurance, if you want them in the quote."
+  ]
+ },
+
+ "faq_h2": "Transport in Byculla: Common Questions",
+ "faqs": [
+  ["What does a tempo cost in Byculla?", "For a trip within Mumbai or to Navi Mumbai, a mini tempo is usually ₹1,200 to ₹2,500 and a pickup is ₹1,800 to ₹3,000. To Thane or Kalyan a mini tempo is ₹2,000 to ₹3,500. The figures are indicative and pay for the vehicle, its driver and fuel. The written quote then adds tolls, labour and GST as their own lines."],
+  ["Can a truck come to Byculla during the day?", "A heavy one cannot. Since 1 February 2026, heavy vehicles may enter South Mumbai only from midnight to 7 am, unless they carry essential goods such as vegetables, milk or fuel. In the day we use mini tempos and pickups, and we bring trucks in after midnight."],
+  ["How does night loading work?", "We agree a time between midnight and about 4 am. The truck arrives, your goods are loaded, the driver issues the lorry receipt and the vehicle leaves before 7 am. Someone from your side has to be there to hand over the goods and sign. If you want loading labour, it comes with the vehicle."],
+  ["Can you carry timber or plywood from Mustafa Bazaar?", "Yes. Give us the number of sheets or the bundle size and the longest length. Plywood sheets ride flat in a pickup. Long timber may need a longer body, or a truck in the night window."],
+  ["Is a same-day tempo possible in Byculla?", "That depends on a vehicle being free. Our base is in Kalyan East, about 57 km away, so same-day jobs here work when a tempo is already in Mumbai. Call 92032 09423 in the morning. A day of notice is more reliable."],
+  ["Do you move household goods from chawls and old buildings?", "We do, as a transport job. Your goods must be packed before the tempo arrives, because we do not pack. Tell us the floor and the width of the staircase and the lane. Loading labour can be added to the quote, and for stairs it usually should be. If the new flat is not ready, ask about [storage](/warehouse-and-storage/)."],
+  ["How do I send a few cartons from Byculla to another city?", "A tempo collects the cartons in the day and they travel as a [part load](/part-load-transport/) on a shared truck, priced by weight and volume. Allow a day or two more than a dedicated truck would need."],
+  ["Which crossing do you use between Byculla East and West?", "Whichever is open. The old Byculla bridge is being replaced, and the new cable-stayed bridge was not confirmed open when this page was reviewed. The Reay Road bridge is the alternative to the east. We check on the day and route the tempo around any closure."]
+ ],
+
+ "nearby": ["csmt", "wadala", "bandra", "chembur", "santacruz", "andheri"],
+ "nearby_text": "The areas closest to Byculla that we cover, with road distances from Byculla station. South of here the same night rule applies, and north of Wadala the citywide peak-hour ban takes over.",
+
+ "sources": [
+  ["Free Press Journal, May 2026: Byculla cable-stayed bridge nears completion", "https://www.freepressjournal.in/mumbai/mumbai-infrastructure-update-byculla-cable-stayed-bridge-nears-completion-as-all-40-stay-cables-installed"],
+  ["Free Press Journal: cable-stayed bridge inaugurated at Reay Road", "https://www.freepressjournal.in/mumbai/mumbais-first-land-based-cable-stayed-bridge-inaugurated-at-reay-road-maharail-unveils-twin-robs"],
+  ["Saveur: the Byculla wholesale produce market at night", "https://www.saveur.com/article/travels/mumbai-market"]
+ ],
+
+ "images": {
+  "hero": {
+   "file": "byculla-towers-aerial-view", "width": 1400, "height": 875,
+   "alt": "Residential towers rising above older low-rise buildings in Byculla under a grey monsoon sky",
+   "caption": "Towers on former mill land above the older streets of Byculla.",
+   "credit": {"author": "Tamilmama", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Byculla_Aerial_View.jpg", "changes": "cropped and resized"}
+  },
+  "intro": {
+   "file": "byculla-richardson-cruddas-works", "width": 1400, "height": 600,
+   "alt": "The long corrugated shed of the Richardson and Cruddas engineering works in Byculla, with a taxi passing on the road in front",
+   "caption": "The Richardson and Cruddas works on the main road. Byculla's industrial sheds stand beside its new towers.",
+   "credit_label": "Richardson and Cruddas works",
+   "credit": {"author": "Fredericknoronha", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Richardson_and_Cruddas_(1972)_Limited,_at_Byculla,_Bombay_(Mumbai).jpg", "changes": "cropped and resized"}
+  },
+  "access": {
+   "file": "byculla-station-name-board", "width": 1400, "height": 933,
+   "alt": "The yellow Byculla station name board in Marathi, Hindi and English beside the tracks, with a suburban train at the platform",
+   "caption": "Byculla station. The railway divides Byculla East from Byculla West, and goods vehicles cross by road bridge.",
+   "credit_label": "Byculla station board",
+   "credit": {"author": "Superfast1111", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Byculla_Railway_Station_1.jpg", "changes": "cropped and resized"}
+  },
+  "check": {
+   "file": "byculla-junction-street-traffic", "width": 1400, "height": 1750,
+   "alt": "A wet Byculla road seen from above with taxis, a small goods tempo with a blue tarpaulin, a cement mixer and motorcycles",
+   "caption": "A Byculla junction in the monsoon. Small goods tempos share the road with taxis and two-wheelers through the day.",
+   "credit_label": "Byculla road junction",
+   "credit": {"author": "Fredericknoronha", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Byculla,_roadside_scene_in_Mumbai,_Maharashtra.jpg", "changes": "cropped and resized"}
+  }
+ }
+}

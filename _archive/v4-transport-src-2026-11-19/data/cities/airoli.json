@@ -1,0 +1,167 @@
+{
+ "slug": "airoli",
+ "name": "Airoli",
+ "zone": "navi",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Airoli | Tempo & Truck Hire",
+ "description": "Tempo and truck hire in Airoli for flats, IT parks and TTC MIDC units. Local trips, loads over the Airoli bridge and outstation trucks, quoted in writing.",
+ "h1": ["Transport Services", "in Airoli"],
+ "lead": "Mini tempos, pickups and trucks for goods transport in Airoli, from the sectors beside the station to the MIDC plots across Thane-Belapur Road. Tell us the load and the gate, and you get a written quote before anything moves.",
+ "facts": ["10 km from Thane and Bhandup", "Bridge crossings timed by the hour", "Mini tempo to 32 ft container"],
+ "quote_option": "Shop / office goods",
+
+ "intro_h2": "Goods Transport in Airoli, on Both Sides of the Railway",
+ "answer": "Neha Logistics runs transport services in Airoli with mini tempos, pickups, 14 ft and 19 to 20 ft trucks and closed containers up to 32 ft, each with a driver. Vehicles come from our base in Kalyan East, about 29 km away by the Shil Road and Mahape. A local mini tempo trip is ₹1,200 to ₹2,500 as a guide, and the price is confirmed in a written quote.",
+ "intro": [
+  "Airoli is the node where Navi Mumbai meets Mumbai. The bridge over Thane Creek lands at Mulund on the Eastern Express Highway. Thane-Belapur Road runs past the station towards Kalwa and [Thane](/transport-services-in-thane/) in one direction and towards Rabale, [Ghansoli](/transport-services-in-ghansoli/) and Turbhe in the other.",
+  "The railway line splits the work in two. West of it are the CIDCO sectors, Diva Gaon and the newer towers, where the jobs are household goods, shop stock and office furniture. East of it are the Mindspace campuses, Airoli Knowledge Park and the northern end of the TTC industrial area. Loads from that side are pallets, server racks, machine parts and packed goods bound for a port or another state.",
+  "We handle the transport: a vehicle with a driver, loading onto the truck, a lorry receipt and delivery. Packing is not part of our work, so keep cartons taped and furniture wrapped before the tempo arrives. Loading labour can be added to the quote if you ask while booking."
+ ],
+ "glance": [
+  ["Vehicles", "Mini tempo and pickup for sector lanes, 14 ft and 19 to 20 ft trucks, containers to 32 ft"],
+  ["Local mini tempo trip", "₹1,200 to ₹2,500, indicative"],
+  ["Truck hours", "No fixed daily ban found in Navi Mumbai. Across the bridge, Mumbai bars heavy trucks 8 to 11 am and 5 to 9 pm"],
+  ["Airoli bridge toll", "Reported at ₹90 for a light goods vehicle and ₹180 for a truck per trip"],
+  ["PIN code", "400708"]
+ ],
+
+ "moves": {
+  "h2": "What Gets Moved in Airoli",
+  "text": "Airoli has homes on one side of the tracks and offices and factories on the other, and the loads differ in the same way.",
+  "items": [
+   ["Flats and household goods", "People move in and out of the sector flats and the creek-side towers every month. We carry packed household goods within Airoli, across to Mulund and Thane, or out of the state."],
+   ["IT park and office moves", "Tenants at Mindspace and Airoli Knowledge Park shift desks, chairs, UPS units and server racks, mostly at night or on a weekend. Park security asks for a gate pass and a dock slot, so send us both before we fix the vehicle."],
+   ["TTC MIDC consignments", "The industrial plots east of Thane-Belapur Road send drums, castings, electrical goods and cartons. These go as [full truck loads](/full-truck-load-transport/) to ports and other states, or as [part loads](/part-load-transport/) when the quantity is small."],
+   ["Shop and market stock", "Shops around the station, Airoli Naka and Diva Gaon restock from the Vashi APMC market, 11 km to the south, and from wholesalers in Thane and Mumbai. A mini tempo or a pickup covers most of it."],
+   ["Loads over the bridge", "Deliveries to Mulund, [Bhandup](/transport-services-in-bhandup/), Powai and the western suburbs leave by the Airoli bridge. We time these around the Mumbai truck hours and show the toll in the quote."],
+   ["Bikes and cars", "Staff on transfer send motorcycles and cars from Airoli to Pune, Bangalore, Delhi and other cities. Our [bike transport](/bike-transport-services/) and [car transport](/car-transport-services/) pages explain how they travel."]
+  ]
+ },
+
+ "access": {
+  "h2": "Roads In and Out of Airoli",
+  "lead": "Airoli has two exits that matter to a truck: Thane-Belapur Road and the bridge to Mulund. Which one a load takes, and at what hour, decides how long the trip runs.",
+  "paras": [
+   "Our vehicles reach Airoli from Kalyan East by the Kalyan-Shil Road, Shilphata and Mahape, then north along Thane-Belapur Road. That is about 29 km, and it pays no Mumbai entry toll. The Airoli-Katai Naka road, with its tunnel under Parsik Hill, was reported close to completion during 2026. Until it is open to goods vehicles we plan on the Mahape route.",
+   "Inside the node the sector roads are wide by Mumbai standards. The lanes inside the older sectors and the gaothan pockets are not, and parked cars narrow them further by evening. For a building in one of those lanes we send a mini tempo. A tower with a proper driveway can take a 14 ft truck."
+  ],
+  "areas": [
+   ["Sectors near the station", "The sectors around Airoli station hold older CIDCO buildings, many without a goods lift. Tell us the floor. A fourth floor reached only by stairs adds labour and time to the job."],
+   ["Diva Gaon and Airoli Naka", "The village lanes and the market near Airoli Circle are tight, and they fill up in the evening. We use mini tempos here and prefer to load in the morning."],
+   ["Creek-side towers", "The newer high-rise societies towards the creek and the bridge approach have security desks, service lifts and fixed hours for goods vehicles. Ask the society office for its timings and reserve the lift first."],
+   ["Mindspace and Airoli Knowledge Park", "Entry is by gate pass, with a dock time given by the facility team. Some basement docks have a height limit that a container cannot clear, so share the limit if you know it."],
+   ["TTC MIDC, Airoli and Digha end", "Factory gates open onto service roads off Thane-Belapur Road, and large trucks turn without trouble. Tell us if the unit has a forklift or a raised loading platform."],
+   ["Airoli bridge and toll plaza", "The bridge is the short way to Mulund and the Eastern Express Highway. Queues build at the toll plaza in both rush hours, and the Mumbai side has its own truck timings."]
+  ]
+ },
+
+ "clock": {
+  "h2": "When to Load in Airoli",
+  "lead": "Navi Mumbai has no fixed daily truck ban that we could find, but Airoli is one bridge away from a city that has one. The chart puts the two side by side.",
+  "rows": [
+   {"label": "Heavy trucks crossing the bridge into Mumbai", "bands": [[8, 11, "ban", "8 to 11 am"], [17, 21, "ban", "5 to 9 pm"]]},
+   {"label": "Traffic on Thane-Belapur Road and the bridge approach", "bands": [[8, 11.5, "slow", "Office rush"], [17.5, 21, "slow", "IT parks empty"]]},
+   {"label": "When we prefer to load in Airoli", "bands": [[6, 8, "ok", ""], [11.5, 17, "best", "Midday, any vehicle size"], [21, 24, "ok", "Late evening"]]}
+  ],
+  "paras": [
+   "The Navi Mumbai traffic police announce heavy-vehicle bans for particular days, such as festivals and VIP visits. On 8 October 2025, for the airport inauguration, the ban ran from 6 am to 10 pm across the commissionerate. On an ordinary day a truck can load in Airoli at any hour the society or the factory allows.",
+   "The limit applies once the load heads for Mumbai. Since 1 February 2026 the Mumbai Traffic Police bar heavy vehicles from the city between 8 and 11 am and between 5 and 9 pm. A truck for Mulund or Andheri therefore crosses the Airoli bridge before 8 am, in the middle of the day, or after 9 pm. Mini tempos and pickups are light commercial vehicles, and they are what we send for daytime drops across the creek.",
+   "Traffic follows office hours. Thane-Belapur Road and the bridge approach fill from about 8 am, and again from 5.30 pm when the IT parks let out. Loading between 11.30 am and 5 pm keeps the vehicle clear of both."
+  ]
+ },
+
+ "fit": {
+  "h2": "Picking the Right Vehicle for Airoli",
+  "paras": [
+   "Airoli's main roads take any vehicle we run. The limits come from sector lanes, society rules and the docks at the IT parks.",
+   "For a one-bedroom flat a pickup is usually enough. A larger home needs a 14 ft truck, or a 19 ft truck if the society lets one in. Our [tempo and truck hire](/tempo-service-in-mumbai/) page shows what each size carries."
+  ],
+  "cols": ["Older sector and gaothan lanes", "Tower societies with driveways", "Mindspace and IT park docks", "TTC MIDC plots across the road"],
+  "rows": [
+   ["y", "y", "t:dock slot", "y"],
+   ["y", "y", "t:dock slot", "y"],
+   ["t:main roads only", "y", "t:dock slot", "y"],
+   ["n", "t:society hours", "t:dock slot", "y"],
+   ["n", "n", "n", "y"]
+  ]
+ },
+
+ "distance": {
+  "h2": "Road Distances From Airoli",
+  "lead": "Measured by road from Airoli station.",
+  "paras": [
+   "The TTC industrial area at Rabale is under 4 km away and the Vashi APMC market is 11 km, both straight down Thane-Belapur Road. Bhiwandi's warehouses at Mankoli are 13 km to the north through Kalwa, so stock for those godowns does not have far to go.",
+   "Across the bridge, the airport cargo complex at Sahar is about 22 km and the Wadala truck terminal slightly more. Going south, Navi Mumbai International Airport is 23 km and the start of the Mumbai-Pune Expressway at Kalamboli is 25 km.",
+   "The JNPA port at Nhava Sheva is the longest regular run at 34 km. For outstation trips, NH48 towards Gujarat is 23 km away at the Fountain Hotel junction on Ghodbunder Road, and the Mumbai-Nashik highway at Padgha is 36 km."
+  ]
+ },
+
+ "trips": {"rows": ["thane", "bhandup", "apmc", "andheri", "bhiwandi", "kalyan", "panvel", "pune"]},
+
+ "pricing": {
+  "h2": "Transport Charges From Airoli",
+  "lead": "Indicative charges for trips that start in Airoli. The final figure depends on the vehicle, the route and how the loading point is reached.",
+  "paras": [
+   "Trips within Navi Mumbai and across the bridge into Mumbai sit in the same local band, though a Mumbai trip adds the bridge toll. Thane, Bhiwandi and [Kalyan](/transport-services-in-kalyan/) are priced in the cross-region band. Pune and Nashik have a band of their own, with expressway tolls shown separately.",
+   "The entry toll at the Airoli bridge was reported at ₹90 for a light commercial vehicle, ₹180 for a truck and ₹225 for a heavy vehicle per trip from 1 October 2026. The operator's contract was due to end in 2026, so the rate may change, and we quote the toll in force on the day."
+  ],
+  "drivers": [
+   ["The bridge toll", "A drop in Mulund or Bhandup costs one toll more than a drop in Ghansoli at a similar distance. It appears as its own line in the quote."],
+   ["Dock and gate waiting", "IT parks and large societies release vehicles on their own schedule. When the dock slot is fixed in advance the vehicle waits less, and the quote reflects that."],
+   ["Floor and lift", "Goods from an upper floor without a service lift need labour and time. Tell us the floor and we price it correctly at the start."],
+   ["Crossing hour", "A truck that misses the crossing before 8 am waits until 11 am to enter Mumbai. We set loading times so the vehicle is over the bridge first."]
+  ]
+ },
+
+ "services": {
+  "h2": "Services Available in Airoli",
+  "text": "All six of our services can be booked for a pickup or a delivery in Airoli.",
+  "items": [
+   ["tempo-service-in-mumbai", "A mini tempo or pickup with a driver for sector flats, shop stock and small office moves, booked by the trip."],
+   ["part-load-transport", "Cartons or a pallet from a TTC unit to another city on a shared truck, charged by weight and volume."],
+   ["full-truck-load-transport", "One truck or closed container for your consignment alone, from the factory gate in Airoli to the receiver."],
+   ["car-transport-services", "Cars collected in Airoli travel on a carrier or in a closed container to cities across India."],
+   ["bike-transport-services", "Motorcycles and scooters go upright and strapped, to Pune, Bangalore or any other city we run to."],
+   ["warehouse-and-storage", "Storage for office furniture or stock between a pickup in Airoli and a later delivery date, with charges agreed in writing."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Outstation Trucks From Airoli",
+  "paras": [
+   "The highway a truck takes from Airoli depends on the direction. For Pune, Hyderabad and Bangalore it runs down Thane-Belapur Road to Kalamboli, 25 km away, and joins the Mumbai-Pune Expressway. For Goa and the Konkan it carries on to Palaspe Phata, about 32 km from Airoli.",
+   "Northbound loads have two ways out. Trucks for Surat and the rest of Gujarat go through Thane and Ghodbunder Road to NH48, about 23 km. Trucks for Nashik, Indore and Nagpur go through Kalwa and Bhiwandi to Padgha, 36 km away, where the Samruddhi Mahamarg entry at Amane is close by. Pune is about 137 km from Airoli by road and Nashik about 149 km."
+  ],
+  "routes": ["pune", "nashik", "surat", "goa", "nagpur", "indore", "hyderabad"]
+ },
+
+ "checklist": {
+  "h2": "Details to Send Before an Airoli Booking",
+  "text": "A short WhatsApp message with these points gets you an accurate quote the first time.",
+  "items": [
+   "Sector and building name at both ends, with a landmark such as Airoli Circle or the side of the station you are on.",
+   "A list of the goods, or photos, with anything heavy or long pointed out.",
+   "Floor number, and if the society has a service lift.",
+   "For IT parks, the gate pass process, the dock timing and the height limit at the dock.",
+   "Society or factory timings for goods vehicles, including any Sunday rule.",
+   "If the delivery is across the bridge, the exact area, so we can plan the crossing hour."
+  ]
+ },
+
+ "faq_h2": "Airoli Transport Questions",
+ "faqs": [
+  ["How much does a tempo cost in Airoli?", "As a guide, a mini tempo for a trip within Airoli, or to another part of Navi Mumbai or Mumbai, is ₹1,200 to ₹2,500. A pickup is ₹1,800 to ₹3,000. To Thane or Kalyan the mini tempo band is ₹2,000 to ₹3,500. These figures cover the vehicle, the driver and fuel. Tolls, labour and GST are listed separately in the written quote."],
+  ["Is a same-day tempo possible in Airoli?", "Sometimes. Our vehicles start from Kalyan East, about 29 km from Airoli, so a same-day job depends on a vehicle being free or already working in Navi Mumbai. Call as early in the day as you can. Booking a day or two ahead is safer, and for 19 ft trucks and containers it is the norm."],
+  ["Is there a time restriction for trucks in Airoli?", "We found no fixed daily ban on heavy vehicles in Navi Mumbai. The traffic police announce bans for specific event days. For loads leaving Airoli the Mumbai rule is the one to plan around: heavy vehicles cannot enter Mumbai from 8 to 11 am or from 5 to 9 pm, so trucks for Mulund and beyond cross the bridge outside those hours."],
+  ["Do goods vehicles pay toll on the Airoli bridge?", "Yes. Cars have been toll-free at the Mumbai entry points since October 2024, but goods vehicles still pay. From 1 October 2026 the reported rate is ₹90 per trip for a light commercial vehicle and ₹180 for a truck. The toll is shown as a separate line in your quote."],
+  ["Can you move office equipment out of Mindspace Airoli?", "Yes. Send us the facility team's requirements first: the gate pass, the dock slot and any limit on vehicle height. Most park moves happen after office hours. We bring the vehicle and driver, and loading labour if you ask for it. Equipment should be packed and labelled by your own team."],
+  ["Do you shift household goods from Airoli?", "We transport household goods within Airoli, to Thane, Mumbai and the rest of Navi Mumbai, and to other states. We do not pack, so have boxes sealed and furniture wrapped before the vehicle arrives. Loading labour can be added on request."],
+  ["Can I send a part load from Airoli to another city?", "Yes. A few cartons, one machine or a single pallet can go on a shared truck as a [part load](/part-load-transport/). It is charged by weight and volume, and it takes a day or two longer than a dedicated truck because other consignments are loaded and dropped on the way."],
+  ["How do your vehicles reach Airoli from Kalyan?", "By the Kalyan-Shil Road to Shilphata, then through Mahape and north along Thane-Belapur Road. It is about 29 km and avoids the Mumbai entry toll. Our office address and both phone numbers are on the [contact page](/contact-us/)."]
+ ],
+
+ "nearby": ["ghansoli", "kopar-khairane", "thane", "bhandup", "nerul", "belapur"],
+ "nearby_text": "These are the areas closest to Airoli by road.",
+
+ "images": {}
+}

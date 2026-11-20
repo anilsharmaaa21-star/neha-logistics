@@ -1,0 +1,17 @@
+{
+  "hand-holding-phone-whatsapp-screen": {
+    "alt": "A hand holding a smartphone with the WhatsApp logo on a green screen, in front of a plain white wall",
+    "caption": "Our quote form hands your details to WhatsApp on your own phone. Nothing is sent until you press send in the chat.",
+    "credit_label": "Phone with WhatsApp",
+    "width": 1400,
+    "height": 933,
+    "credit": {
+      "author": "Anton",
+      "license": "Pexels licence",
+      "license_url": "https://www.pexels.com/license/",
+      "source": "Pexels",
+      "source_url": "https://www.pexels.com/photo/a-person-holding-a-cellphone-with-logo-on-the-screen-4132538/",
+      "changes": "cropped and resized"
+    }
+  }
+}

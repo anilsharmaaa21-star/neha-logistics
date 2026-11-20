@@ -1,0 +1,169 @@
+{
+ "slug": "tempo-service-in-mumbai",
+ "name": "Tempo & Truck on Hire",
+ "short": "Mini tempos, pickups and 14 to 19 ft trucks for local trips across Mumbai, Thane and Navi Mumbai.",
+ "img": "tempo-pickup-truck-hire",
+ "img_alt": "Pickup truck with a covered cargo body, the kind used for tempo service in Mumbai",
+ "img2": [
+  "mumbai-suburbs-aerial-view-800.webp",
+  "mumbai-suburbs-aerial-view-1400.webp",
+  "Aerial view of Mumbai region suburbs served by local tempo trips"
+ ],
+ "title": "Tempo Service in Mumbai: Rates and Sizes | Neha Logistics",
+ "description": "Tempo service in Mumbai, Thane and Navi Mumbai: mini tempo, pickup and 14 to 19 ft truck hire with driver, per-trip rates, payloads and timing rules.",
+ "h1": [
+  "Tempo Service",
+  "in Mumbai"
+ ],
+ "lead": "Our tempo service in Mumbai gives shops, traders and anyone with a few items a mini tempo, pickup or truck with a driver, booked by the trip. A mini tempo inside the city usually costs ₹1,200 to ₹2,500.",
+ "facts": [
+  "Mini tempo to 19 ft truck",
+  "Driver and fuel in the fare",
+  "Booking 7 days a week"
+ ],
+ "label": "Tempo & Truck on Hire",
+ "intro_h2": "Tempo on Rent for Shops, Traders and Small Loads",
+ "intro": [
+  "Most goods trips in the city are short and light: stock from a wholesale market to a shop, a showroom delivery or exhibition stands. A mini tempo or pickup does these for a fraction of a truck's fare and stops where a truck cannot.",
+  "Vehicles leave from our base in <a class=\"text-link\" href=\"/packers-and-movers-in-kalyan-east/\">Kalyan East</a>. Moving a whole flat needs a crew and packing, so book <a class=\"text-link\" href=\"/home-shifting-services/\">home shifting with packing</a> instead of a bare tempo."
+ ],
+ "points": [
+  "Vehicle, driver and fuel in one fare",
+  "Loading help when you ask for it",
+  "Written fare before the trip"
+ ],
+ "feat_h2": "What Tempo Hire Includes",
+ "feat_text": "The vehicle and a driver. Anything more is added only when you ask.",
+ "features": [
+  [
+   "Vehicle with driver",
+   "The fare covers the vehicle, the driver and fuel for the agreed trip."
+  ],
+  [
+   "Smallest vehicle that fits",
+   "Sized from your item list or photos, so you do not pay for empty space."
+  ],
+  [
+   "Loaders on request",
+   "Loading and unloading help is added to the quote if you ask at booking."
+  ],
+  [
+   "Lorry receipt",
+   "Each trip has a lorry receipt and an item list, useful for a shop's stock records."
+  ]
+ ],
+ "opt_h2": "Common Tempo Trips",
+ "opt_text": "Send the pickup, the drop and the goods. We reply with the vehicle and fare.",
+ "options": [
+  [
+   "Market to shop",
+   "Restocking from a wholesale market, often with several drops."
+  ],
+  [
+   "Store to home",
+   "A sofa or fridge from the shop to the buyer's building."
+  ],
+  [
+   "Exhibitions",
+   "Stands and display stock to a venue and back."
+  ]
+ ],
+ "good_for": [
+  "Shopkeepers",
+  "Traders",
+  "Online sellers",
+  "A few household items"
+ ],
+ "quote_option": "Goods transport (tempo / truck)",
+ "faq_h2": "Tempo Hire Questions",
+ "faqs": [
+  [
+   "Is a tempo fare per trip or per hour?",
+   "We quote per trip: a pickup, a drop and the goods. For several drops on one run, list them all when you ask. Tolls, loaders and GST are shown separately."
+  ],
+  [
+   "Can a mini tempo carry a fridge and a washing machine together?",
+   "Usually yes. A Tata Ace carries about 750 kg in a 7 ft body, well above what the two weigh. Add a sofa or a bed and a pickup is safer."
+  ],
+  [
+   "Does the driver help with loading?",
+   "The driver drives and ties the load. Carrying goods down stairs and placing them is done by loaders, which you add at booking."
+  ],
+  [
+   "What should I keep ready before the tempo arrives?",
+   "Stack the goods near the gate or shutter, keep the invoice or challan for business stock, and give us the receiver's name and number."
+  ],
+  [
+   "How much notice do you need for a tempo?",
+   "A day ahead gives you the widest choice. Same-day trips are often possible when a mini tempo is free, especially in the <a class=\"text-link\" href=\"/packers-and-movers-in-dombivli/\">Dombivli</a> and Kalyan belt."
+  ]
+ ],
+ "sections": [
+  {
+   "after": "options",
+   "style": "white",
+   "label": "Choose the Vehicle",
+   "h2": "Mini Tempo, Pickup or Truck: Payload and Body Length",
+   "lead": "Weight and the length of the longest piece decide the vehicle.",
+   "paras": [
+    "Our mini tempo service uses the Tata Ace: about 750 kg in a 7 ft body, narrow enough for the lanes behind markets in [Byculla](/packers-and-movers-in-byculla/) or around [CSMT](/packers-and-movers-in-csmt/).",
+    "A Bolero or Dost pickup takes about 1.2 to 1.5 tonnes on an 8 to 9 ft deck. Once goods fill more than one pickup, a 14 ft truck costs less than two trips. Weigh a few cartons on a shop scale and multiply: a carton of tiles can weigh five times a carton of clothes."
+   ],
+   "blocks": [
+    {
+     "table": "vehicles"
+    }
+   ],
+   "layout": "stack"
+  },
+  {
+   "after": "options",
+   "label": "Fares",
+   "h2": "Tempo Service in Mumbai: Hire Rates per Trip",
+   "lead": "Vehicle, driver and fuel, by vehicle size and distance.",
+   "paras": [
+    "A trip inside Mumbai or Navi Mumbai sits in the first band, Thane or Kalyan to the city in the second. Goods vehicles also pay the Mumbai entry toll, reported from 1 October 2026 at ₹90 a trip for a light commercial vehicle and ₹180 for a truck."
+   ],
+   "blocks": [
+    {
+     "chart": "vehicle_prices"
+    }
+   ]
+  },
+  {
+   "after": "prices",
+   "style": "white",
+   "label": "Timing Rules",
+   "h2": "Light and Heavy Vehicle Timings in the City",
+   "lead": "Rules of the Mumbai Traffic Police since 1 February 2026.",
+   "paras": [
+    "The Motor Vehicles Act, 1988 calls a goods vehicle of up to 7,500 kg gross weight a light motor vehicle, and one above 12,000 kg a heavy goods vehicle. Mini tempos and pickups are light, so they can deliver in the day.",
+    "Heavy vehicles may not run in Mumbai from 8 to 11 am or 5 to 9 pm, and may enter South Mumbai only from midnight to 7 am. The reports give no weight limit for a heavy vehicle, so we plan any 14 ft or larger truck as if the bar applies.",
+    "Bigger loads are covered under [full truck load hire](/full-truck-load-transport/), and a few cartons for another city can go as [part load transport](/part-load-transport/)."
+   ],
+   "blocks": [
+    {
+     "fig": "tata-ace-mini-truck-loaded-high"
+    },
+    {
+     "fig": "mahindra-bolero-pickup-open-deck"
+    }
+   ],
+   "layout": "stack"
+  }
+ ],
+ "sources": [
+  [
+   "Motor Vehicles Act, 1988, section 2 (Maharashtra Police copy)",
+   "https://www.mahapolice.gov.in/uploads/acts_rules/TheMotorVehicleAct,1988.pdf"
+  ],
+  [
+   "Free Press Journal, 30 Jan 2026: Mumbai heavy-vehicle hours",
+   "https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not"
+  ],
+  [
+   "Free Press Journal, 30 Sep 2026: Mumbai entry toll rates",
+   "https://www.freepressjournal.in/mumbai/mumbai-entry-toll-hike-from-october-1-may-push-up-vegetable-fruit-prices-trucks-to-pay-180"
+  ]
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "slug": "ghansoli",
+ "name": "Ghansoli",
+ "zone": "navi",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Ghansoli | Tempo & Truck Hire",
+ "description": "Tempos and trucks in Ghansoli for sector flats, gaon lanes and Rabale MIDC units. Local trips, part loads and outstation trucks with a written quote first.",
+ "h1": ["Transport Services", "in Ghansoli"],
+ "lead": "Goods transport in Ghansoli for homes in the sectors and the gaon, offices on Thane-Belapur Road and factories in Rabale MIDC next door. Choose a mini tempo, a pickup or a truck, and get the price in writing.",
+ "facts": ["3 km from Rabale MIDC", "6 km from the Vashi APMC market", "Vehicle with driver, by the trip"],
+ "quote_option": "Local household",
+
+ "intro_h2": "Tempo and Truck Hire in Ghansoli",
+ "answer": "Neha Logistics offers transport services in Ghansoli using mini tempos, pickups, 14 ft and 19 to 20 ft trucks and containers up to 32 ft. The vehicles are sent from our Kalyan East base, 23 km away through Shilphata and Mahape. A mini tempo for a local trip costs about ₹1,200 to ₹2,500, and you get a written quote before the booking is fixed.",
+ "intro": [
+  "Ghansoli lies between Rabale and [Kopar Khairane](/transport-services-in-kopar-khairane/) on the Thane-Belapur Road, with its own station on the Trans-Harbour line. It has two different halves. The old Ghansoli gaon is a tight village of lanes, small shops and three and four-storey buildings. Around it CIDCO laid out sectors, and the later ones towards Palm Beach Road are now lined with tall housing societies.",
+  "On the other side of Thane-Belapur Road the land is industrial. The Reliance Corporate Park takes up a long frontage, Rabale MIDC begins to the north and Mahape lies to the south-east. A transporter here can be asked for a mini tempo for one room in the gaon and a 32 ft container for a factory gate two kilometres away, both on the same morning.",
+  "Our job is the transport. A driver brings the vehicle, the goods are loaded and secured, a lorry receipt is made out and the load is delivered. Packing is left to you. If you want labour for loading or unloading, mention it when you call and it goes into the quote."
+ ],
+ "glance": [
+  ["Vehicles", "Mini tempo and pickup for the gaon and sectors, trucks and containers for MIDC loads"],
+  ["Local mini tempo trip", "₹1,200 to ₹2,500, indicative"],
+  ["Truck hours", "No fixed daily ban found in Navi Mumbai. Event-day bans are announced separately"],
+  ["Nearest industrial area", "Rabale MIDC, about 3 km"],
+  ["PIN code", "400701"]
+ ],
+
+ "moves": {
+  "h2": "Who Books Transport in Ghansoli",
+  "text": "Homes lie west of Thane-Belapur Road and industry east of it. Loads here fall into six kinds.",
+  "items": [
+   ["Moves within the sectors", "Tenants shift between Ghansoli's sectors, or across to Kopar Khairane and [Airoli](/transport-services-in-airoli/), when a lease ends. A pickup or a 14 ft truck carries a packed flat in one trip. You pack, we load and drive."],
+   ["Rooms and shops in the gaon", "Ghansoli gaon and the Talavali side have narrow lanes where only a mini tempo can stop. We park at the nearest wide point and the goods are carried out to the vehicle."],
+   ["Rabale MIDC dispatches", "Engineering, chemical and packaging units in Rabale send pallets, drums and machine parts. Book a [full truck](/full-truck-load-transport/) for a single consignment, or a [part load](/part-load-transport/) for a few cartons going to another city."],
+   ["Office and campus deliveries", "Vendors to the corporate campuses on Thane-Belapur Road deliver furniture, IT hardware and supplies. Campus gates want vehicle and driver details ahead of time, and we send those once the booking is confirmed."],
+   ["Stock from the APMC market", "The Vashi APMC market is 6 km from Ghansoli station. Grocers and caterers bring grain, spices and produce up by mini tempo, mostly early in the day."],
+   ["Two-wheelers and cars", "Bikes and cars leave Ghansoli for Pune, Hyderabad, Bangalore and other cities when their owners relocate. Our [bike transport](/bike-transport-services/) page describes how a two-wheeler is loaded."]
+  ]
+ },
+
+ "access": {
+  "h2": "Getting Around Ghansoli With a Goods Vehicle",
+  "lead": "Almost every load enters or leaves Ghansoli through a junction on Thane-Belapur Road, and the lanes behind those junctions decide the vehicle size.",
+  "paras": [
+   "From our base the route is the Kalyan-Shil Road to Shilphata, the Mahape road down to Thane-Belapur Road, and a short run north. It is 23 km with no Mumbai entry toll on it. Service roads on both sides of Thane-Belapur Road let a truck reach a factory gate or a sector entrance without stopping on the main carriageway. At Ghansoli station a flyover carries the through traffic, and local vehicles cross between the sectors and the industrial side on the road below it.",
+   "Palm Beach Road runs along the creek side of Ghansoli and links it to Kopar Khairane and Vashi. Work on extending it north to Airoli began in 2025 and was still in progress in the reports we found, so for now traffic to Airoli uses Thane-Belapur Road."
+  ],
+  "areas": [
+   ["Ghansoli gaon", "Lanes here are often one vehicle wide, with overhead wires and shop boards. We send mini tempos only. Early morning is easiest, before the shops open."],
+   ["Talavali and Gothivali", "These village pockets near Rabale station have lanes of the same kind. We ask for a location pin and a photo of the nearest point a tempo can reach."],
+   ["Older sectors", "The first CIDCO sectors have low-rise buildings without goods lifts and little parking. A pickup fits, and a 14 ft truck can wait on the sector road while goods are carried to it."],
+   ["Tower societies near Palm Beach Road", "The high-rise societies have service lifts, loading bays and set hours for goods vehicles. Reserve the lift and get the gate entry approved a day ahead."],
+   ["Reliance Corporate Park frontage", "Deliveries to the campus pass through security with advance approval, at timings set by the receiving department. Share the approval with us before the vehicle leaves."],
+   ["Rabale MIDC", "Wide internal roads and gates built for trucks. Any vehicle size works. Most units receive and dispatch within day-shift hours."]
+  ]
+ },
+
+ "clock": {
+  "h2": "Loading Hours That Work in Ghansoli",
+  "lead": "There is no fixed daily truck ban here that we could find, so the clock in Ghansoli is set by office traffic, factory gates and society rules.",
+  "rows": [
+   {"label": "Traffic on Thane-Belapur Road at Ghansoli", "bands": [[8.5, 11, "slow", ""], [17.5, 21, "slow", "Evening office rush"]]},
+   {"label": "Tempo and pickup jobs in the gaon and sectors", "bands": [[6, 8.5, "ok", ""], [11, 17, "best", "Midday loading"], [21, 23, "ok", ""]]},
+   {"label": "Trucks at Rabale MIDC gates", "bands": [[0, 6, "ok", "Night dispatch"], [10, 17.5, "best", "Factory gate hours"], [21, 24, "ok", "Night dispatch"]]}
+  ],
+  "paras": [
+   "Navi Mumbai's traffic police restrict heavy vehicles on specific days and announce each one separately. The inauguration of the airport on 8 October 2025 brought a ban from 6 am to 10 pm, and festival days bring similar orders. We look for one on the morning of any truck booking.",
+   "On ordinary days the slow hours are the ones when the campuses and factories change shift. Thane-Belapur Road is heavy from about 8.30 to 11 am and from 5.30 to 9 pm. A tempo job in the gaon is best started early, and a society move is easiest between 11 am and 5 pm. Sundays are quieter on the main road, though some societies do not allow goods vehicles that day.",
+   "A truck that carries on into Mumbai or Thane meets other rules there. Mumbai bars heavy vehicles from 8 to 11 am and 5 to 9 pm, and Thane issues its own peak-hour orders from time to time. For those trips we work backwards from the crossing time to set the loading hour."
+  ]
+ },
+
+ "fit": {
+  "h2": "Vehicle Sizes for Ghansoli's Lanes and Gates",
+  "paras": [
+   "The same node has lanes that barely pass a mini tempo and factory roads that take a 32 ft container. The grid shows which vehicle we would send to each kind of address.",
+   "If a truck cannot enter, it waits at the nearest wide road and goods are carried or shuttled to it. That takes longer, so we say so in the quote. Load sizes are on our [tempo and truck hire](/tempo-service-in-mumbai/) page."
+  ],
+  "cols": ["Ghansoli gaon and Talavali lanes", "Older low-rise sectors", "Towers near Palm Beach Road", "Rabale MIDC and campus gates"],
+  "rows": [
+   ["y", "y", "y", "y"],
+   ["t:edge of gaon", "y", "y", "y"],
+   ["n", "t:main roads only", "y", "y"],
+   ["n", "n", "t:society hours", "y"],
+   ["n", "n", "n", "y"]
+  ]
+ },
+
+ "distance": {
+  "h2": "What Is Near Ghansoli by Road",
+  "lead": "Distances from Ghansoli station, calculated on the road network. The industrial area and the wholesale market are both within about 6 km.",
+  "paras": [
+   "Rabale MIDC is 3 km from the station and the Vashi APMC market is 6 km. Nothing else on the chart is closer than 18 km, so most local runs from Ghansoli are short ones. By road Kopar Khairane is 1.5 km from the station and Airoli about 6 km.",
+   "The next group sits between 18 and 23 km: Navi Mumbai International Airport, the Bhiwandi warehouses at Mankoli, the Kalamboli steel market, Taloja MIDC and the Wadala truck terminal. The Mumbai-Pune Expressway starts at Kalamboli, just under 20 km away.",
+   "The airport cargo complex at Sahar is about 26 km and the JNPA port at Nhava Sheva 29 km. The Mumbai-Nashik highway at Padgha is the farthest gateway at 42 km, reached through Thane and Bhiwandi. Our base in Kalyan East is 23 km away, the run a vehicle makes before it reaches you."
+  ]
+ },
+
+ "trips": {"rows": ["apmc", "airoli", "nerul", "thane", "andheri", "panvel", "kalyan", "pune"]},
+
+ "pricing": {
+  "h2": "Transport Charges From Ghansoli",
+  "lead": "A guide to what common trips from Ghansoli cost by vehicle. We confirm the exact amount after hearing the load and both addresses.",
+  "paras": [
+   "Runs inside Navi Mumbai, such as Ghansoli to the APMC market, [Nerul](/transport-services-in-nerul/) or Panvel, fall in the local band. A trip into Mumbai is in the same band but adds the entry toll at Airoli or Vashi. Thane and Kalyan are charged in the cross-region band.",
+   "Goods vehicles pay the Mumbai entry toll even though cars do not. From 1 October 2026 the reported charge is ₹90 a trip for a light commercial vehicle and ₹180 for a truck. Tolls, labour and GST are written as separate lines so the vehicle charge stays clear."
+  ],
+  "drivers": [
+   ["Carry distance", "In the gaon the tempo often stops a lane or two from the door. A long carry means more labour, and we price that in from the start."],
+   ["Vehicle choice", "One 14 ft truck usually costs less than two pickup trips. We suggest the size after seeing your list of goods."],
+   ["Gate approvals", "A vehicle held at a campus or factory gate for paperwork loses time. Send the approval and the contact person's number when you book."],
+   ["Tolls on the route", "Trips that stay in Navi Mumbai pay no entry toll. Trips to Mulund, Andheri or Chembur do, at Airoli or Vashi."]
+  ]
+ },
+
+ "services": {
+  "h2": "What You Can Book in Ghansoli",
+  "text": "Each of our services covers Ghansoli, Rabale and the Thane-Belapur Road belt.",
+  "items": [
+   ["tempo-service-in-mumbai", "Mini tempos for gaon lanes and pickups for sector flats and shop stock, hired with a driver for the trip."],
+   ["part-load-transport", "A few cartons or a drum from a Rabale unit to another state, sharing a truck and paying by weight and volume."],
+   ["full-truck-load-transport", "A 14 ft, 19 ft or 32 ft vehicle for one consignment, loaded at the factory and driven direct."],
+   ["car-transport-services", "A car carrier or closed container for cars leaving Ghansoli for another city, with the papers explained in advance."],
+   ["bike-transport-services", "Bikes and scooters strapped upright on the truck, within the region or to another state."],
+   ["warehouse-and-storage", "Short-term storage when a flat handover or a delivery date slips, with pickup and delivery by our team."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Long-Distance Loads From Ghansoli",
+  "paras": [
+   "Southbound trucks have the easier start. From Ghansoli they follow Thane-Belapur Road and the Sion-Panvel highway to Kalamboli, about 20 km, where the Mumbai-Pune Expressway begins. Loads for Goa continue to Palaspe Phata on the Mumbai-Goa highway, about 27 km from Ghansoli.",
+   "For Gujarat a truck goes north through Thane to NH48 at the Fountain Hotel junction, 28 km away. For Nashik and beyond it goes through Thane and Bhiwandi to Padgha, 42 km. Trucks for Nagpur and Amravati use the same Padgha road to reach the Samruddhi Mahamarg entry at Amane. By road Ghansoli is about 132 km from Pune and 155 km from Nashik."
+  ],
+  "routes": ["pune", "goa", "hyderabad", "bangalore", "nashik", "surat"]
+ },
+
+ "checklist": {
+  "h2": "Before You Book a Vehicle in Ghansoli",
+  "text": "Send these on WhatsApp and we can quote without a second round of questions.",
+  "items": [
+   "The sector number or the gaon lane, with a landmark such as Ghansoli station or Ghansoli Naka.",
+   "A photo of the lane and the nearest point where a tempo can stand.",
+   "The goods: a list or photos, and the heaviest single item.",
+   "Floor, lift, and the society's hours for goods vehicles.",
+   "For factories and campuses, the gate pass or vendor approval and the contact person at the gate.",
+   "The delivery address and any deadline at the other end."
+  ]
+ },
+
+ "faq_h2": "Ghansoli Transport FAQs",
+ "faqs": [
+  ["What is the tempo charge in Ghansoli?", "For a local trip a mini tempo is about ₹1,200 to ₹2,500 and a pickup ₹1,800 to ₹3,000. A 14 ft truck is ₹3,500 to ₹6,000. The charge covers vehicle, driver and fuel and is indicative. Labour, tolls and GST are added in the written quote, which you receive before you confirm."],
+  ["Can a tempo come into Ghansoli gaon?", "A mini tempo can enter most lanes of the gaon, and where it cannot, it stops at the nearest wider road. Pickups and trucks stay on the main roads. Send a photo of your lane and we will tell you where the vehicle will stand and how far the goods need to be carried."],
+  ["Do you pick up from Rabale MIDC?", "Yes. Rabale MIDC is about 3 km from Ghansoli station, and we collect from units there with any vehicle from a pickup to a 32 ft container. Give us the plot number, the gate timing and the weight, and say if the unit has a forklift."],
+  ["Is same-day booking possible in Ghansoli?", "It is possible when a vehicle is free. Our base is in Kalyan East, 23 km away, so allow for travel time even when a tempo is available. For a fixed time slot, a society move or a large truck, book one or two days ahead."],
+  ["Are trucks banned in Ghansoli at any time?", "We found no standing daily ban for Navi Mumbai. Bans come on event days and are announced by the traffic police. If your load is going on to Mumbai, heavy vehicles are barred there from 8 to 11 am and from 5 to 9 pm, so the truck is timed to cross outside those hours."],
+  ["Will you shift my flat in Ghansoli?", "We will transport it. That means a vehicle of the right size, a driver, and labour if you ask for it. We do not pack, so cartons, wrapped furniture and loose items should be ready. Book the society lift for the loading hour."],
+  ["Can you deliver from Ghansoli to Pune or another city?", "Yes. A dedicated truck from Ghansoli reaches the Mumbai-Pune Expressway in about 20 km. Smaller consignments can go as a part load. Other cities are listed on our [intercity transport](/intercity-transport/) page, with the distance and transit time from Mumbai."],
+  ["Do I get a receipt for my goods?", "Every consignment travels with a lorry receipt that lists the goods, the sender and the receiver. Keep your copy until delivery is confirmed. Payment can be made by cash, UPI or bank transfer, as set out in the quote."]
+ ],
+
+ "nearby": ["kopar-khairane", "airoli", "nerul", "belapur", "thane", "kharghar"],
+ "nearby_text": "The nearest areas we cover around Ghansoli. Follow a link for that area's roads, timings and distances.",
+
+ "images": {}
+}

@@ -299,8 +299,8 @@
       msgEl.classList.remove('is-error');
       msgEl.textContent = 'Opening WhatsApp… If it does not open, call us on 92032 09423.';
       var notes = f.msg && f.msg.value.trim();
-      openWhatsApp('Hi Neha Logistics, I need a transport quote.\nName: ' + name + '\nMobile: ' + phone +
-        '\nFrom: ' + from + '\nTo: ' + to + '\nGoods: ' + f.size.value +
+      openWhatsApp('Hi Neha Logistics, I need a moving quote.\nName: ' + name + '\nMobile: ' + phone +
+        '\nFrom: ' + from + '\nTo: ' + to + '\nMoving: ' + f.size.value +
         '\nDate: ' + formatDate(f.date ? f.date.value : '') + (notes ? '\nNotes: ' + notes : ''));
     });
     f.phone.addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 10); });
@@ -316,7 +316,7 @@
       var v = fPhone.value.replace(/\D/g, '');
       if (!/^[6-9]\d{9}$/.test(v)) { fPhone.focus(); fPhone.style.borderColor = '#E8323C'; return; }
       fPhone.style.borderColor = '';
-      openWhatsApp('Hi Neha Logistics, please call me back about a transport booking. My number: ' + v);
+      openWhatsApp('Hi Neha Logistics, please call me back about a move. My number: ' + v);
     });
   }
 

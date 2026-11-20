@@ -1,0 +1,379 @@
+{
+  "_note": "Single source for localities, intercity routes and the indicative price tables. City pages live at /packers-and-movers-in-{slug}/ and route pages will live at /packers-and-movers-mumbai-to-{slug}/. The builder links a name automatically as soon as a page with that path exists.",
+  "areas": [
+    {
+      "key": "mumbai",
+      "name": "Mumbai",
+      "h3": "Packers and Movers in Mumbai",
+      "text": "Home and office shifting across the Central, Harbour and Western suburbs and South Mumbai, planned around society rules and heavy-vehicle entry hours.",
+      "long": "From flats in Andheri, Bandra and Goregaon to offices in BKC and shops around Byculla and CSMT, Mumbai is where many of our moves start or end. Older areas have narrow lanes where only a mini tempo can stop, societies fix their own shifting hours, and many roads restrict heavy vehicles in the day. We plan the vehicle size and the loading time before the crew leaves.",
+      "localities": [
+        [
+          "Andheri",
+          "andheri"
+        ],
+        [
+          "Bandra",
+          "bandra"
+        ],
+        [
+          "Santacruz",
+          "santacruz"
+        ],
+        [
+          "Jogeshwari",
+          "jogeshwari"
+        ],
+        [
+          "Goregaon",
+          "goregaon"
+        ],
+        [
+          "Chembur",
+          "chembur"
+        ],
+        [
+          "Bhandup",
+          "bhandup"
+        ],
+        [
+          "Wadala",
+          "wadala"
+        ],
+        [
+          "Byculla",
+          "byculla"
+        ],
+        [
+          "CSMT",
+          "csmt"
+        ]
+      ]
+    },
+    {
+      "key": "navi",
+      "name": "Navi Mumbai",
+      "h3": "Packers and Movers in Navi Mumbai",
+      "text": "House and office moves across the planned nodes from Airoli to Panvel and Ulwe, with vehicles that reach the sector roads and tower basements.",
+      "long": "Navi Mumbai's nodes are easier to load in than most of Mumbai, with wider sector roads and newer towers that have goods lifts. Airoli, Ghansoli and Kopar Khairane line the Thane-Belapur Road, Nerul and CBD Belapur sit on the Sion-Panvel Highway, and Kharghar, Kamothe, Panvel and Ulwe are growing fast with new housing. Panvel also connects straight onto the Mumbai-Pune Expressway and the Mumbai-Goa highway, which helps intercity moves.",
+      "localities": [
+        [
+          "Airoli",
+          "airoli"
+        ],
+        [
+          "Ghansoli",
+          "ghansoli"
+        ],
+        [
+          "Kopar Khairane",
+          "kopar-khairane"
+        ],
+        [
+          "Nerul",
+          "nerul"
+        ],
+        [
+          "CBD Belapur",
+          "belapur"
+        ],
+        [
+          "Kharghar",
+          "kharghar"
+        ],
+        [
+          "Kamothe",
+          "kamothe"
+        ],
+        [
+          "Panvel",
+          "panvel"
+        ],
+        [
+          "Ulwe",
+          "ulwe"
+        ]
+      ]
+    },
+    {
+      "key": "thane",
+      "name": "Thane, Kalyan & Nearby",
+      "h3": "Thane, Kalyan &amp; Nearby",
+      "text": "Our base on Malangad Road, Kalyan East, serves Kalyan West and East, Dombivli, Badlapur and Thane, often at short notice.",
+      "long": "This is our home ground. Our office is on Malangad Road in Dwarli Gaon, Kalyan East, a short drive from Kalyan station, Dombivli and the Kalyan-Shil Road. Crews and vehicles for Kalyan, Dombivli, Badlapur and Thane leave from here, which keeps travel time low and helps us take moves at short notice when a team is free.",
+      "localities": [
+        [
+          "Thane",
+          "thane"
+        ],
+        [
+          "Kalyan",
+          "kalyan"
+        ],
+        [
+          "Kalyan West",
+          "kalyan-west"
+        ],
+        [
+          "Kalyan East",
+          "kalyan-east"
+        ],
+        [
+          "Dombivli",
+          "dombivli"
+        ],
+        [
+          "Badlapur",
+          "badlapur"
+        ]
+      ]
+    }
+  ],
+  "routes": [
+    [
+      "Pune",
+      "pune",
+      "≈150 km",
+      "1 day",
+      "Mumbai-Pune Expressway"
+    ],
+    [
+      "Nashik",
+      "nashik",
+      "≈170 km",
+      "1 day",
+      "Mumbai-Nashik highway"
+    ],
+    [
+      "Alibaug",
+      "alibaug",
+      "≈95 km",
+      "same day",
+      "Mumbai-Goa highway via Pen"
+    ],
+    [
+      "Pen",
+      "pen",
+      "≈75 km",
+      "same day",
+      "Mumbai-Goa highway"
+    ],
+    [
+      "Mahad",
+      "mahad",
+      "≈170 km",
+      "1 day",
+      "Mumbai-Goa highway"
+    ],
+    [
+      "Surat",
+      "surat",
+      "≈285 km",
+      "1–2 days",
+      "NH48"
+    ],
+    [
+      "Gujarat",
+      "gujarat",
+      "Ahmedabad ≈525 km",
+      "2 days",
+      "NH48 via Surat and Vadodara"
+    ],
+    [
+      "Goa",
+      "goa",
+      "≈590 km",
+      "2–3 days",
+      "Mumbai-Goa highway"
+    ],
+    [
+      "Indore",
+      "indore",
+      "≈590 km",
+      "2–3 days",
+      "Mumbai-Agra highway via Nashik and Dhule"
+    ],
+    [
+      "Amravati",
+      "amravati",
+      "≈670 km",
+      "2–3 days",
+      "Samruddhi Mahamarg"
+    ],
+    [
+      "Hyderabad",
+      "hyderabad",
+      "≈710 km",
+      "2–3 days",
+      "Via Pune and Solapur"
+    ],
+    [
+      "Bhopal",
+      "bhopal",
+      "≈780 km",
+      "3 days",
+      "Via Indore"
+    ],
+    [
+      "Nagpur",
+      "nagpur",
+      "≈830 km",
+      "3 days",
+      "Samruddhi Mahamarg"
+    ],
+    [
+      "Bangalore",
+      "bangalore",
+      "≈985 km",
+      "3–4 days",
+      "NH48 via Pune and Kolhapur"
+    ],
+    [
+      "Jabalpur",
+      "jabalpur",
+      "≈1,080 km",
+      "3–4 days",
+      "Via Nagpur"
+    ],
+    [
+      "Rewa",
+      "rewa",
+      "≈1,230 km",
+      "4–5 days",
+      "Via Nagpur and Jabalpur"
+    ],
+    [
+      "Chennai",
+      "chennai",
+      "≈1,335 km",
+      "4–5 days",
+      "Via Pune and Bangalore"
+    ],
+    [
+      "Kanpur",
+      "kanpur",
+      "≈1,330 km",
+      "4–5 days",
+      "Via Indore and Jhansi"
+    ],
+    [
+      "Prayagraj",
+      "prayagraj",
+      "≈1,390 km",
+      "4–5 days",
+      "Via Jabalpur and Rewa"
+    ],
+    [
+      "Lucknow",
+      "lucknow",
+      "≈1,400 km",
+      "4–6 days",
+      "Via Indore and Kanpur"
+    ],
+    [
+      "Delhi",
+      "delhi",
+      "≈1,420 km",
+      "4–6 days",
+      "NH48 via Vadodara and Jaipur"
+    ],
+    [
+      "Gurgaon",
+      "gurgaon",
+      "≈1,400 km",
+      "4–6 days",
+      "NH48 via Vadodara and Jaipur"
+    ],
+    [
+      "Kolkata",
+      "kolkata",
+      "≈1,950 km",
+      "6–8 days",
+      "Via Nagpur and Raipur"
+    ]
+  ],
+  "prices": {
+    "caption": "Indicative vehicle hire charges per trip (2026)",
+    "cols": [
+      "Vehicle",
+      "Within Mumbai / Navi Mumbai",
+      "Thane, Kalyan ↔ Mumbai, Navi Mumbai",
+      "Mumbai to Pune / Nashik"
+    ],
+    "rows": [
+      [
+        "Mini tempo (Tata Ace)",
+        "₹1,200 – ₹2,500",
+        "₹2,000 – ₹3,500",
+        "₹5,000 – ₹7,500"
+      ],
+      [
+        "Pickup (Bolero / Dost)",
+        "₹1,800 – ₹3,000",
+        "₹2,800 – ₹4,500",
+        "₹6,500 – ₹9,000"
+      ],
+      [
+        "14 ft truck",
+        "₹3,500 – ₹6,000",
+        "₹5,000 – ₹8,000",
+        "₹10,000 – ₹14,000"
+      ],
+      [
+        "19–20 ft truck",
+        "₹6,000 – ₹9,000",
+        "₹8,000 – ₹12,000",
+        "₹14,000 – ₹19,000"
+      ],
+      [
+        "32 ft container",
+        "₹10,000 – ₹15,000",
+        "₹12,000 – ₹18,000",
+        "₹20,000 – ₹28,000"
+      ],
+      [
+        "Bike (per bike)",
+        "₹1,500 – ₹2,500",
+        "₹2,000 – ₹3,500",
+        "₹3,000 – ₹5,000"
+      ]
+    ],
+    "note": "Prices are indicative and cover the vehicle, driver and fuel. Tolls, loading and unloading labour, GST and goods-in-transit insurance (if chosen) are extra. Part loads are priced by weight and volume."
+  },
+  "shift_prices": {
+    "caption": "Indicative home shifting charges (2026)",
+    "cols": [
+      "Home size",
+      "Local move, same area",
+      "Across the Mumbai region",
+      "To Pune / Nashik"
+    ],
+    "rows": [
+      [
+        "1 RK",
+        "₹4,000 – ₹7,000",
+        "₹6,000 – ₹10,000",
+        "₹10,000 – ₹16,000"
+      ],
+      [
+        "1 BHK",
+        "₹6,000 – ₹10,000",
+        "₹8,000 – ₹14,000",
+        "₹14,000 – ₹22,000"
+      ],
+      [
+        "2 BHK",
+        "₹9,000 – ₹15,000",
+        "₹12,000 – ₹20,000",
+        "₹18,000 – ₹30,000"
+      ],
+      [
+        "3 BHK",
+        "₹14,000 – ₹22,000",
+        "₹18,000 – ₹28,000",
+        "₹25,000 – ₹40,000"
+      ]
+    ],
+    "note": "Prices are indicative and include packing material, labour and transport. GST, society charges, tolls and goods-in-transit insurance (if chosen) are extra. For other cities, ask for a custom quote."
+  }
+}

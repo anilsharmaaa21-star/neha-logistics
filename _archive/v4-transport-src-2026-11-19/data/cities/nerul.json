@@ -1,0 +1,200 @@
+{
+ "slug": "nerul",
+ "name": "Nerul",
+ "zone": "navi",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Nerul | Tempo & Truck Booking",
+ "description": "Tempo and truck booking in Nerul, Navi Mumbai, for flats, shops, colleges and MIDC units. Local trips, part loads and outstation trucks, quoted in writing.",
+ "h1": ["Transport Services", "in Nerul"],
+ "lead": "Mini tempos, pickups and trucks for goods transport in Nerul, from the highway-side sectors and the Shiravane MIDC plots to Seawoods and the Palm Beach towers. You get the price in writing before the vehicle leaves our base.",
+ "facts": ["6 km from the Vashi APMC market", "Mini tempo to 32 ft container", "Booking 7 days a week"],
+ "quote_option": "Local household",
+
+ "intro_h2": "Goods Transport in Nerul, East and West of the Tracks",
+ "answer": "For transport services in Nerul, Neha Logistics sends mini tempos, pickups, 14 ft and 19 ft trucks and closed containers up to 32 ft. Vehicles come from our base in Kalyan East, 32 km away by the Kalyan-Shil Road, and reach Nerul without paying a Mumbai entry toll. A local mini tempo trip inside Navi Mumbai starts at around ₹1,200, confirmed in a written quote.",
+ "intro": [
+  "The Harbour line cuts Nerul in two, and the halves load differently. Nerul East lies between the tracks and the Sion-Panvel Highway. It holds the D Y Patil campus and stadium, older CIDCO buildings and, across the highway, the Shiravane side of the industrial belt. Nerul West runs from the station down to Palm Beach Road, and Seawoods continues south with newer towers and a mall above its station.",
+  "Most bookings here are household and institutional. Rented flats near the colleges change hands every year, and students send trunks and two-wheelers home when a course ends. Shopkeepers restock from the Vashi APMC market, 6 km up the highway, and the MIDC plots add cartons, drums and fabricated parts bound for Pune, Bhiwandi and the port.",
+  "Ours is a transport job: a vehicle, a driver, a lorry receipt and the delivery. Packing stays with you. Cartons taped and furniture wrapped before the tempo arrives keep the loading short, and that counts in a society that gives goods vehicles a fixed window."
+ ],
+ "glance": [
+  ["Vehicles", "Tata Ace, Bolero pickup, 14 ft and 19 ft trucks, containers to 32 ft"],
+  ["Local mini tempo trip", "₹1,200 to ₹2,500, indicative"],
+  ["Truck rules", "No fixed daily ban found for Navi Mumbai. Event-day orders apply, and Mumbai's peak-hour ban starts after the Vashi bridge"],
+  ["Roads we use", "Sion-Panvel Highway and Thane-Belapur Road. We keep trucks off Palm Beach Road"],
+  ["Close by", "Vashi APMC 6 km, Navi Mumbai airport 9 km, expressway 11 km"]
+ ],
+
+ "moves": {
+  "h2": "What People Send From Nerul",
+  "text": "Nerul is a residential and college node with an industrial strip on its eastern edge. The loads follow from that.",
+  "items": [
+   ["Flat and hostel moves", "Students and young families rent across Nerul East and move often. One room with a bed, a fridge and cartons fits a mini tempo. A two-bedroom home needs a 14 ft truck. You pack, we load and carry."],
+   ["Shop stock from the APMC", "Grocers, fruit sellers and restaurants in the sector markets buy at the Vashi APMC yards in Turbhe. The run back to Nerul is about 6 km, short enough for a pickup to make a second trip before the shops open."],
+   ["MIDC consignments", "The Shiravane and Nerul MIDC plots send packed goods, drums and fabricated parts. Big lots go as [full truck loads](/full-truck-load-transport/) to Pune or Gujarat. Small lots share a vehicle as [part loads](/part-load-transport/)."],
+   ["Office and clinic fit-outs", "Desks, partitions, files and equipment for offices, coaching classes and clinics near the station and in Seawoods. Tell us if anything must travel upright or cannot be stacked."],
+   ["Port and airport runs", "JNPA at Nhava Sheva is 20 km from Nerul station and the Navi Mumbai airport is 9 km. We carry export cartons and import deliveries between Nerul and the freight stations on the port road."],
+   ["Bikes and cars", "Two-wheelers going home with students, and cars following a job transfer. [Bike transport](/bike-transport-services/) is priced per bike. [Car transport](/car-transport-services/) goes by carrier or closed container."]
+  ]
+ },
+
+ "access": {
+  "h2": "Getting a Vehicle In and Out of Nerul",
+  "lead": "Nerul has good roads and strict buildings. The driving is easy outside the rush. The time goes at society gates, goods lifts and the highway junctions.",
+  "paras": [
+   "Our vehicles come from Kalyan East down the Kalyan-Shil Road, through Shilphata and Mahape, and join the Sion-Panvel Highway at Turbhe. Nerul East is entered from the highway service road around the LP junction, close to D Y Patil Stadium. Nerul West and Seawoods are reached by the roads that cross the railway. No Mumbai entry toll falls on this route.",
+   "Two things need watching. CIDCO is building the Kharghar-Turbhe link road, with tunnel and viaduct work beside the highway near Juinagar. Year-long diversions began there in November 2025, and the Shiravane underpass to the MIDC was closed for the work. The second is Palm Beach Road. The Vashi arm flyover that joins it to the highway takes light vehicles only, and a loaded truck got wedged in its barricades in November 2026. We send trucks by the highway."
+  ],
+  "areas": [
+   ["Nerul East sectors", "Older CIDCO blocks and college housing, many without a goods lift. The inner roads take a 14 ft truck, but parked cars narrow them by evening. Morning loading is easier."],
+   ["Station area and the West markets", "Shops, banks and classes on both sides of the station. A mini tempo or pickup can stop on the market roads for a short while. A long halt needs the building's own parking."],
+   ["Seawoods", "Towers with security desks, move-in forms and fixed hours for the goods lift. Get the slot from the society office first, then book the vehicle to match it. The mall side of the station is crowded at weekends."],
+   ["Palm Beach Road towers", "Entry is from the service road and the sector roads behind the towers."],
+   ["Shiravane and Nerul MIDC", "Industrial plots across the highway with proper gates and room for 19 ft trucks and containers. Ask the unit which approach is open while the link road work continues."],
+   ["Sarsole, Darave and Karave", "Village lanes inside the node, narrow and crowded with parked two-wheelers. A mini tempo is the right vehicle, and sometimes it has to wait at the mouth of the lane."]
+  ]
+ },
+
+ "clock": {
+  "h2": "The Best Hours to Load in Nerul",
+  "lead": "We could not find a fixed daily truck ban for Navi Mumbai. In Nerul the clock is set by traffic, by society rules and by event days at the stadium.",
+  "rows": [
+   {"label": "Traffic on the highway and at the Nerul junctions", "bands": [[8.5, 11, "slow", ""], [17.5, 21, "slow", "Evening rush"]]},
+   {"label": "Hours many societies allow shifting", "bands": [[9, 13, "ok", "Morning slot"], [14, 18, "ok", "Afternoon slot"]]},
+   {"label": "When we prefer to load in Nerul", "bands": [[6, 8.5, "ok", ""], [11, 16.5, "best", "Midday window"], [21, 24, "ok", "Late evening"]]}
+  ],
+  "paras": [
+   "The Navi Mumbai traffic police announce truck bans for particular days. On 8 October 2025, when the airport was inaugurated, heavy vehicles were kept off Navi Mumbai roads from 6 am to 10 pm. Festival days and VIP visits bring similar orders, and D Y Patil Stadium has its own diversions on match and concert days.",
+   "The rule changes at the creek. A truck leaving Nerul for [Chembur](/transport-services-in-chembur/), Wadala or the western suburbs crosses the Vashi bridge into Mumbai, where heavy vehicles are barred from 8 to 11 am and from 5 to 9 pm. A load for Thane can meet a temporary Thane order at the far end. We time the departure so the truck reaches the boundary inside an open window.",
+   "For homes the tighter limit is usually the building. Many societies in Nerul and Seawoods allow shifting only in the daytime, and some close the goods lift on Sundays. Give us the society's hours and we work backwards from them."
+  ]
+ },
+
+ "fit": {
+  "h2": "Choosing the Vehicle Size for a Nerul Address",
+  "paras": [
+   "Nerul's sector roads take most vehicles. The limits come from village lanes, basement ramps and the height bars at some tower gates.",
+   "For a flat we count rooms and large pieces. For MIDC freight we go by weight and pallet count. Payloads for each vehicle are on our [tempo and truck hire](/tempo-service-in-mumbai/) page."
+  ],
+  "cols": ["Sector buildings, East and West", "Seawoods and Palm Beach towers", "Sarsole, Darave and Karave lanes", "Shiravane and Nerul MIDC plots"],
+  "rows": [
+   ["y", "t:society hours", "y", "y"],
+   ["y", "t:society hours", "t:lane mouth only", "y"],
+   ["y", "t:society hours", "n", "y"],
+   ["t:main roads only", "n", "n", "y"],
+   ["n", "n", "n", "t:check approach"]
+  ]
+ },
+
+ "distance": {
+  "h2": "How Far Nerul Is From Markets, Ports and Highways",
+  "lead": "Road distances from Nerul station to the places freight usually goes. Almost everything a Navi Mumbai business uses lies within 20 km.",
+  "paras": [
+   "The Vashi APMC market is the nearest big freight point, about 6 km away, and the new airport is 9 km. The Mumbai-Pune Expressway begins at Kalamboli, 11 km down the highway, so a truck loaded in Nerul reaches it without touching Mumbai traffic.",
+   "Industrial areas ring the node. Kalamboli's steel market and the TTC estates at Rabale are 12 km each, in opposite directions, and Taloja MIDC is 14 km. JNPA at Nhava Sheva is about 20 km by Amra Marg and the port road.",
+   "The Wadala truck terminal is 22 km and the airport cargo complex at Sahar is 27 km, both across the Vashi bridge and its toll. Our own base in Kalyan East is 32 km away, which is why a day's notice helps us place a vehicle in Nerul at the hour you want."
+  ]
+ },
+
+ "trips": {"rows": ["belapur", "kharghar", "apmc", "airoli", "panvel", "chembur", "thane", "pune"]},
+
+ "pricing": {
+  "h2": "Transport Charges From Nerul",
+  "lead": "Indicative charges for trips often booked from Nerul. The exact figure comes in a written quote once we know the load and both addresses.",
+  "paras": [
+   "Trips inside Navi Mumbai and across to Mumbai sit in the same local band of our price table. A Mumbai trip adds the toll at the Vashi bridge. From 1 October 2026 the reported rate there is ₹90 per trip for a light commercial vehicle and ₹180 for a truck.",
+   "Thane, Kalyan and Dombivli fall in the next band because of the distance. For Pune the truck joins the expressway at Kalamboli and pays the expressway toll on top of the freight. Each toll is written as its own line in the quote."
+  ],
+  "drivers": [
+   ["Floor and lift", "A fourth-floor flat without a goods lift can take longer to load than the drive itself. Tell us the floor and whether the lift can be reserved."],
+   ["Society window", "If the building allows shifting only between set hours, a vehicle that misses the window has to wait or come back. A confirmed slot keeps the bill down."],
+   ["Tolls on the route", "The Vashi bridge for Mumbai, the Airoli bridge for Mulund and Bhandup, and the expressway for Pune each carry a toll, listed separately."],
+   ["Diversions", "Link road construction near Juinagar and stadium event days can add distance. We read the day's traffic notice before agreeing an hour."]
+  ]
+ },
+
+ "services": {
+  "h2": "Transport Services You Can Book in Nerul",
+  "text": "All six of our services reach Nerul. The vehicle is sent from the Kalyan East base for the slot you book.",
+  "items": [
+   ["tempo-service-in-mumbai", "Mini tempos and pickups by the trip for flat moves, shop stock and deliveries between Nerul, Seawoods, Belapur and Vashi."],
+   ["part-load-transport", "A few cartons or one pallet from a Nerul office or MIDC unit to another city, charged by weight and volume."],
+   ["full-truck-load-transport", "One 14 ft, 19 ft or 32 ft vehicle for a single consignment from a Shiravane plot to Pune, Gujarat or further."],
+   ["car-transport-services", "Cars picked up in Nerul travel by carrier or closed container to the city you are moving to."],
+   ["bike-transport-services", "Scooters and motorcycles stand upright and strapped in the truck. Bookings rise at the end of each college year."],
+   ["warehouse-and-storage", "[Storage](/warehouse-and-storage/) for household goods or stock when the new flat or office is not ready on the day you vacate."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Outstation Transport From Nerul",
+  "paras": [
+   "For Pune, Hyderabad, Bangalore and Goa a truck from Nerul goes south-east on the Sion-Panvel Highway. The expressway starts at Kalamboli, 11 km away, and the Mumbai-Goa highway turns off at Palaspe Phata, about 18 km away. By road Nerul station is 123 km from Pune.",
+   "Loads for Nashik, Indore and Nagpur go north by the Thane-Belapur Road to the Mumbai-Nashik highway. Padgha, close to the Samruddhi Mahamarg entry at Amane, is about 51 km from Nerul. Trucks for Gujarat join NH48 at the Fountain Hotel junction, 37 km away."
+  ],
+  "routes": ["pune", "goa", "hyderabad", "bangalore", "nashik", "nagpur", "surat"]
+ },
+
+ "checklist": {
+  "h2": "Details That Get You an Accurate Quote in Nerul",
+  "text": "Send these six points on WhatsApp and the first quote will be the right one.",
+  "items": [
+   "Both addresses with the sector number and a landmark, such as behind D Y Patil Stadium or near Seawoods station.",
+   "East or West, because the railway decides which approach road the driver takes.",
+   "The floor, the lift, and the hours your society allows goods vehicles and shifting.",
+   "A list of large items and a rough carton count. For MIDC freight, the weight and the number of pallets.",
+   "Can the vehicle enter the compound, or must it load from the road? Mention any height bar at the gate.",
+   "Loading labour and goods-in-transit insurance, if you want either, so that both go into the quote."
+  ]
+ },
+
+ "faq_h2": "Transport in Nerul: Questions People Ask",
+ "faqs": [
+  ["How much does a tempo cost in Nerul?", "A mini tempo for a trip within Nerul or to Belapur, Vashi or Kharghar is usually ₹1,200 to ₹2,500, and a pickup is ₹1,800 to ₹3,000. A 14 ft truck is ₹3,500 to ₹6,000. Those figures are indicative and cover vehicle, driver and fuel. The written quote shows tolls, labour and GST as separate lines."],
+  ["Can I get a tempo in Nerul today?", "Sometimes. Our vehicles start from Kalyan East, 32 km from Nerul, so same-day work depends on a vehicle being free or already in Navi Mumbai. For a planned move, book a day or two ahead and we hold the slot your society allows."],
+  ["Are trucks banned in Nerul at certain hours?", "We found no fixed daily ban for Navi Mumbai. The traffic police issue orders for specific days, such as the airport inauguration in October 2025, and they divert traffic around D Y Patil Stadium on event days. Trucks going on into Mumbai face the city's ban from 8 to 11 am and 5 to 9 pm after the Vashi bridge."],
+  ["Can a truck use Palm Beach Road?", "We do not route trucks along it. The Vashi arm flyover at its northern end is for light vehicles only and has barricades to stop heavy ones. For towers that face Palm Beach Road we come in from the sector roads behind them, with a mini tempo or a 14 ft truck."],
+  ["Do you shift household goods within Nerul?", "Yes, as a transport job. We bring the vehicle and driver and carry your packed goods from one flat to the other. We do not pack, so keep cartons sealed and furniture wrapped. Ask for loading labour at the time of booking and it goes into the quote."],
+  ["My society allows shifting only at fixed hours. Can you match that?", "Yes. Tell us the window and whether the goods lift must be reserved, and we book the vehicle to arrive at the start of it. If the window is short, we may suggest a bigger vehicle so the move finishes in one trip."],
+  ["Can I send a bike or a few boxes from Nerul to my home town?", "Yes. A bike travels upright and strapped, and boxes go as a part load on a shared truck. Part loads take a day or two longer than a dedicated truck. We tell you the expected delivery window before you book."],
+  ["Do you deliver from Nerul to JNPA or the Navi Mumbai airport?", "Yes. JNPA at Nhava Sheva is about 20 km from Nerul and the airport about 9 km. Tell us the gate, the cut-off time and the papers the driver must carry."]
+ ],
+
+ "nearby": ["belapur", "kharghar", "ulwe", "kopar-khairane", "ghansoli", "kamothe", "panvel"],
+ "nearby_text": "These nodes are a short drive from Nerul. The [CBD Belapur](/transport-services-in-belapur/) and [Kharghar](/transport-services-in-kharghar/) pages carry their own loading hours and vehicle notes.",
+
+ "sources": [
+  ["Lokmat Times: 12-month traffic plan for CIDCO tunnel work on the Sion-Panvel Highway", "https://www.lokmattimes.com/navi-mumbai/navi-mumbai-traffic-update-authorities-issue-12-month-traffic-plan-for-cidcos-tunnel-work-on-sion-panvel-highway-a525"],
+  ["Free Press Journal, Nov 2026: truck stuck in barricades at the Vashi arm flyover", "https://www.freepressjournal.in/mumbai/loaded-truck-gets-stuck-in-barricades-at-vashi-arm-flyover-driver-injured-traffic-disrupted"]
+ ],
+
+ "images": {
+  "hero": {
+   "file": "nerul-seawoods-railway-skyline", "width": 1400, "height": 875,
+   "alt": "Harbour line railway tracks running towards Seawoods at dusk with apartment blocks on both sides",
+   "caption": "The Harbour line near Seawoods.",
+   "credit": {"author": "Arun Muralidhar", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Vanishing_point_,_seawoods,_mumbai_-_panoramio.jpg", "changes": "cropped and resized"}
+  },
+  "intro": {
+   "file": "nerul-sion-panvel-highway-juinagar", "width": 1400, "height": 600,
+   "alt": "Cars, motorcycles and a covered truck on the Sion-Panvel Highway passing under the arched foot overbridge at Juinagar",
+   "caption": "The Sion-Panvel Highway at the Juinagar foot overbridge, just north of Nerul. Every truck we send to Nerul East arrives along this road.",
+   "credit_label": "Sion-Panvel Highway at Juinagar",
+   "credit": {"author": "Abhijitsathe", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Juinagar_FOB_Sion_Panvel_Highway.jpg", "changes": "cropped and resized"}
+  },
+  "access": {
+   "file": "nerul-seawoods-sector-road", "width": 1400, "height": 933,
+   "alt": "A sector road in Seawoods lined with older four-storey buildings, ground-floor shops and a parked scooter",
+   "caption": "A sector road in Seawoods. Roads like this take a 14 ft truck, and the shops at ground level leave little room to stop for long.",
+   "credit_label": "Seawoods sector road",
+   "credit": {"author": "santoshkumar vijayan", "license": "CC BY 3.0", "license_url": "https://creativecommons.org/licenses/by/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Sector_44A,_Seawoods,_Navi_Mumbai,_Maharashtra_400706,_India_-_panoramio.jpg", "changes": "cropped and resized"}
+  },
+  "check": {
+   "file": "nerul-palm-beach-road-towers", "width": 1152, "height": 1440,
+   "alt": "High-rise apartment towers beside Palm Beach Road in Nerul, seen from the carriageway",
+   "caption": "Towers on Palm Beach Road in Nerul. We reach these from the sector roads behind them.",
+   "credit_label": "Palm Beach Road towers",
+   "credit": {"author": "Raman Patel", "license": "CC BY 3.0", "license_url": "https://creativecommons.org/licenses/by/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Palm_Beach_Rd,_Nerul,_Navi_Mumbai_-_panoramio.jpg", "changes": "cropped and resized"}
+  }
+ }
+}

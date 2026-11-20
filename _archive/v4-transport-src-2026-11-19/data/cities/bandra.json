@@ -1,0 +1,201 @@
+{
+ "slug": "bandra",
+ "name": "Bandra",
+ "zone": "mumbai",
+ "updated": "2026-11-19",
+ "title": "Transport Services in Bandra | Tempo & Truck Hire",
+ "description": "Tempo and truck hire in Bandra West, Bandra East and BKC. Shop stock, office goods and part loads planned around Mumbai truck hours, with a written quote.",
+ "h1": ["Transport Services", "in Bandra"],
+ "lead": "Mini tempos, pickups and trucks for goods transport in Bandra, from the shops of Linking Road and Hill Road to the office towers of BKC. Loading is timed around Mumbai's heavy-vehicle hours, and you get a written quote first.",
+ "facts": ["Bandra West, Bandra East and BKC", "Airport cargo complex 10 km away", "Booking 7 days a week"],
+ "quote_option": "Shop / office goods",
+
+ "intro_h2": "Goods Transport in Bandra, West and East",
+ "answer": "Neha Logistics provides transport services in Bandra with mini tempos, pickups, 14 ft and 19 ft trucks and closed containers up to 32 ft. Vehicles come with a driver from our base in Kalyan East, 52 km away by road, so a day of notice works best. A mini tempo trip inside Mumbai starts at around ₹1,200, confirmed in a written quote.",
+ "intro": [
+  "Bandra is two places with one station between them. West of the tracks are Linking Road, Hill Road, Pali Hill and the old village lanes around Chapel Road and Ranwar, laid out long before anyone thought about tempos. East of the tracks are Kalanagar, Kherwadi, the Government Colony and the Bandra Kurla Complex, with wide roads, security gates and loading docks.",
+  "The loads differ as much as the streets. In the West it is garments and footwear for the Linking Road shops, kitchen supplies for the restaurants near Pali Naka and Carter Road, and household goods for flats in buildings with small lifts. In the East it is office furniture, files and IT equipment for BKC, and parcels to and from the long-distance trains at Bandra Terminus. Many jobs start in Bandra and end close by, in [Santacruz](/transport-services-in-santacruz/), [Andheri](/transport-services-in-andheri/) or across Mahim towards [Wadala](/transport-services-in-wadala/).",
+  "We handle the transport part: the right vehicle, a driver who knows Mumbai's entry timings, a lorry receipt and delivery. Goods should be packed and ready when the vehicle arrives, because we do not pack. Loading labour is available if you ask for it at the time of booking."
+ ],
+ "glance": [
+  ["Vehicles", "Mini tempo, pickup, 14 ft, 19 to 20 ft, container up to 32 ft"],
+  ["Mini tempo within Mumbai", "₹1,200 to ₹2,500, indicative"],
+  ["Truck hours", "Heavy vehicles barred 8 to 11 am and 5 to 9 pm across Mumbai"],
+  ["Main roads", "Western Express Highway, S V Road, Mahim Causeway, Sea Link"],
+  ["PIN codes", "400050 (West), 400051 (East and BKC)"]
+ ],
+
+ "moves": {
+  "h2": "What Moves In and Out of Bandra",
+  "text": "Retail in the West, offices in the East and homes on both sides. Each needs a different vehicle and a different hour.",
+  "items": [
+   ["Stock for Linking Road and Hill Road", "Garment, footwear and accessory shops restock from wholesalers in South Mumbai and from godowns in Bhiwandi. A mini tempo or pickup unloads early, before the shutters go up and the pavements fill."],
+   ["Office goods for BKC", "Workstations, chairs, server racks and cartons of files move between towers or out to new offices in Andheri and Navi Mumbai. Buildings ask for a gate pass and a goods-lift slot, so these jobs are booked days ahead."],
+   ["Restaurant and cafe supplies", "Kitchens around Pali Naka, Carter Road and Waterfield Road take deliveries of equipment, furniture and dry goods. The lanes are tight and parking is short, which suits a mini tempo at an off-peak hour."],
+   ["Household goods", "Families moving between flats in Bandra, or out to the suburbs, book a tempo or a 14 ft truck for goods they have already packed. Older buildings often have no service lift, so tell us the floor."],
+   ["Parcels and part loads", "A few cartons for Pune, Surat or Delhi can go as a [part load](/part-load-transport/). A small vehicle collects from Bandra and the goods travel on with other consignments going the same way."],
+   ["Cars and bikes", "Owners relocating from Bandra send cars by carrier and motorcycles by truck to other cities. See [car transport](/car-transport-services/) and [bike transport](/bike-transport-services/) for the documents to keep ready."]
+  ]
+ },
+
+ "access": {
+  "h2": "Getting a Vehicle Into Bandra",
+  "lead": "The railway line, the Mithi river and the sea box Bandra in. There are only a few ways across each, and every one of them has a peak hour.",
+  "paras": [
+   "From our side of the region a vehicle reaches Bandra down the Eastern Express Highway and across the city through Sion and Dharavi, or along the Santacruz-Chembur Link Road to the Western Express Highway. The highway brings it to the Kalanagar junction in Bandra East. To reach the West, traffic crosses the tracks on the flyover that comes down on S V Road near Bandra Talao, or carries on to Bandra Reclamation, where the Sea Link begins.",
+   "Some of the flyover links around BKC are closed to trucks. A police notification bars heavy vehicles and three-wheelers from the BKC connector flyover towards Chunabhatti, and heavy vehicles were barred from the Kalanagar flyover when it opened. The Coastal Road beyond the Worli end of the Sea Link does not admit goods vehicles either. The Sea Link itself is tolled and its rate card includes trucks, so it is useful mainly for a delivery in Worli."
+  ],
+  "areas": [
+   ["Linking Road, Hill Road and S V Road", "Shopping streets with hawkers on the pavement and no room to double park after 11 am. We unload shop stock early in the morning with a mini tempo or pickup."],
+   ["Pali Hill, Carter Road and Bandstand", "Steep, narrow residential lanes with cars parked on both sides. A mini tempo reaches most gates. Anything longer than a pickup waits on the wider road and the goods are carried in."],
+   ["Chapel Road, Ranwar and Bazar Road", "The old village lanes behind Hill Road are barely wider than a tempo. We stop at the nearest corner and use labour for the last stretch, so mention the lane when you book."],
+   ["Bandra Kurla Complex", "Wide roads and strict gates. Most towers want the vehicle number in advance, a gate pass and a goods-lift booking, and many allow deliveries only after office hours or on weekends."],
+   ["Kalanagar, Kherwadi and the Government Colony", "Bandra East has straighter roads and easier parking than the West. The Kherwadi junction beside the highway is slow in both peaks."],
+   ["Bandra Terminus and the station area", "The terminus is on the east side of the tracks. Around Bandra station itself, autos, buses and taxis fill the road through the day, and a tempo needs a stopping point agreed in advance."]
+  ]
+ },
+
+ "clock": {
+  "h2": "When to Load and Unload in Bandra",
+  "lead": "Since February 2026 heavy vehicles have been barred from Mumbai's roads in the morning and evening peaks. The chart puts that rule next to Bandra's own traffic and the hours we choose for each vehicle size.",
+  "rows": [
+   {"label": "Road traffic in Bandra", "bands": [[8.5, 12, "slow", "Morning peak"], [17, 22, "slow", "Evening and shopping rush"]]},
+   {"label": "Mini tempo and pickup", "bands": [[5.5, 8.5, "best", "Before shops open"], [12, 16.5, "ok", "Midday"], [22, 24, "ok", ""]]},
+   {"label": "14 ft truck and larger", "bands": [[0, 7, "ok", "Night and early morning"], [11, 16.5, "best", "Between the two bans"], [21, 24, "ok", "After 9 pm"]]}
+  ],
+  "paras": [
+   "The Mumbai Traffic Police order that took effect on 1 February 2026 keeps heavy vehicles off city roads from 8 to 11 am and from 5 to 9 pm. Vehicles carrying essential goods such as milk, vegetables and drinking water are exempt. The reports on the order give no weight limit, so we plan 19 ft trucks and containers strictly outside those hours and keep 14 ft trucks out of them wherever we can.",
+   "Mini tempos and pickups are light commercial vehicles and work through the day. On Linking Road and Hill Road the useful window closes when the shops open in the late morning. BKC runs the other way round. Its buildings prefer deliveries once the offices have emptied, and a truck can come in after 9 pm when the evening ban ends.",
+   "Deliveries that continue south into the island city meet a stricter rule: heavy vehicles may enter South Mumbai only between midnight and 7 am. The reports do not say where South Mumbai begins for this purpose, so we check before sending a truck past Mahim. A truck from Bandra to [Byculla](/transport-services-in-byculla/) or [CSMT](/transport-services-in-csmt/) is a night job."
+  ]
+ },
+
+ "fit": {
+  "h2": "Which Vehicle Fits Where in Bandra",
+  "paras": [
+   "Bandra West grew out of village lanes and bungalow plots, and Bandra East out of government housing and planned office blocks. The same load can need a mini tempo on one side of the station and a 19 ft truck on the other.",
+   "When a long vehicle cannot reach the gate, the choice is two smaller trips or labour to carry the goods from the main road. We price both and tell you which costs less. Each vehicle is described on our [tempo and truck hire](/tempo-service-in-mumbai/) page."
+  ],
+  "cols": ["Linking Road and Hill Road shops", "Pali Hill and village lanes", "BKC office towers", "Kherwadi and Bandra East colonies"],
+  "rows": [
+   ["y", "y", "y", "y"],
+   ["y", "y", "y", "y"],
+   ["t:before 10 am", "t:wider lanes only", "t:with gate pass", "y"],
+   ["t:night only", "n", "t:after 9 pm", "t:main roads only"],
+   ["n", "n", "t:night, with pass", "n"]
+  ]
+ },
+
+ "distance": {
+  "h2": "How Far Bandra Is From Cargo Points and Highways",
+  "lead": "These are road distances from Bandra station, calculated on OpenStreetMap data. They show why Bandra is convenient for air cargo and a long way from the warehouses and the port.",
+  "paras": [
+   "The nearest freight points are close. The Wadala truck terminal is 7 km away and the airport cargo complex at Sahar is under 10 km, so air shipments and courier loads from Bandra offices are short trips.",
+   "Everything else lies across the city or across the creek. The APMC market at Vashi is about 22 km, the TTC industrial area 28 km, the Bhiwandi warehouse belt 36 km and the JNPA port 41 km. On a clear road each of these is under an hour. At 6 pm none of them is, which is why we fix the loading time before we fix the route.",
+   "For outstation loads the highway north is the natural exit. NH48 towards Gujarat is 32 km up the Western Express Highway at the Fountain Hotel junction. The Mumbai-Pune Expressway begins 36 km away at Kalamboli, and the Nashik highway at Padgha is 59 km."
+  ]
+ },
+
+ "trips": {"rows": ["andheri", "csmt", "cargo", "apmc", "thane", "bhiwandi", "pune", "nashik"]},
+
+ "pricing": {
+  "h2": "Transport Charges From Bandra",
+  "lead": "Indicative charges for trips that start or end in Bandra. The final figure depends on the vehicle, the hour and how close it can get to your door.",
+  "paras": [
+   "Trips within Mumbai and to Navi Mumbai fall in one band, and trips to Thane, Bhiwandi or Kalyan in the next. Our vehicles start from Kalyan East, so a truck coming in for your job crosses a Mumbai entry point at Mulund or Airoli. The reported toll there since 1 October 2026 is ₹90 for a light commercial vehicle and ₹180 for a truck per trip.",
+   "The quote lists the vehicle charge, tolls, any labour and GST as separate lines. If the delivery uses the Sea Link, its toll is shown too. Ask for the smallest vehicle that does the job in one trip, because in Bandra a smaller vehicle also means less waiting at the kerb."
+  ],
+  "drivers": [
+   ["Access", "A gate the vehicle can reach costs less than a lane where goods are carried 50 metres by hand. Send a photo of the entrance."],
+   ["Building rules", "BKC towers and many West-side societies fix their delivery hours. A night or Sunday slot can add waiting time for the driver."],
+   ["Tolls", "The Mumbai entry toll applies to vehicles coming from our base. The Sea Link has its own toll if your route uses it."],
+   ["Peak hours", "A vehicle held on S V Road or at Kalanagar at 6 pm does one job that day. Off-peak slots are easier for us to price."]
+  ]
+ },
+
+ "services": {
+  "h2": "Services You Can Book in Bandra",
+  "text": "The same six services are available on both sides of the station. What changes is the vehicle and the hour.",
+  "items": [
+   ["tempo-service-in-mumbai", "A mini tempo or pickup by the trip for shop deliveries on Linking Road, cafe supplies and small household jobs."],
+   ["part-load-transport", "Cartons from a Bandra shop or office share a truck to Pune, Surat, Delhi and other cities, charged by weight and volume."],
+   ["full-truck-load-transport", "A whole 14 ft or 19 ft truck for office goods leaving BKC or a bulk delivery, loaded outside the banned hours."],
+   ["car-transport-services", "Cars collected in Bandra and sent by carrier or closed container when the owner moves to another city."],
+   ["bike-transport-services", "Motorcycles and scooters stood upright and strapped in the truck, for a move across Mumbai or to another state."],
+   ["warehouse-and-storage", "Storage for furniture or stock between leaving one Bandra address and getting the keys to the next."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Outstation Transport From Bandra",
+  "paras": [
+   "Bandra sits at the southern end of the Western Express Highway, so loads for Surat, Ahmedabad and Delhi drive straight north and join NH48 at the Fountain Hotel junction, about 32 km away. Loads for Pune, Goa and Bangalore cross to the Sion-Panvel Highway and reach the expressway at Kalamboli after roughly 36 km.",
+   "Long-haul trucks are heavy vehicles, so they load in Bandra in the middle of the day or after 9 pm. Small consignments are collected in a tempo and travel as a part load. Transit times and the full list of cities are on our [intercity transport](/intercity-transport/) page."
+  ],
+  "routes": ["surat", "gujarat", "delhi", "pune", "goa", "nashik", "bangalore"]
+ },
+
+ "checklist": {
+  "h2": "What to Tell Us Before a Bandra Booking",
+  "text": "In Bandra the hard part is access. These details let us plan the vehicle and the hour.",
+  "items": [
+   "Both addresses with a landmark, such as near Lucky junction, opposite Elco Market, or the tower name and block in BKC.",
+   "What is being moved, with a count of cartons or a list of furniture, and anything fragile or over 8 feet long.",
+   "The floor and the lift. Say if the building has only a passenger lift or none.",
+   "Society or tower rules: delivery hours, gate pass, vehicle number needed in advance, weekend-only moves.",
+   "Where a tempo can stand while loading, and for how long the watchman or traffic warden will allow it.",
+   "If you want loading labour or transit insurance, so that both are in the quote."
+  ]
+ },
+
+ "faq_h2": "Transport in Bandra: Questions We Get",
+ "faqs": [
+  ["How much does a tempo cost in Bandra?", "For a trip within Mumbai, a mini tempo is usually ₹1,200 to ₹2,500 and a pickup ₹1,800 to ₹3,000. A 14 ft truck is ₹3,500 to ₹6,000. The figures are indicative and cover vehicle, driver and fuel. Tolls, labour and GST are listed separately in your quote."],
+  ["Can I get a tempo in Bandra today?", "Sometimes. Our vehicles are based in Kalyan East, about 52 km from Bandra, so a same-day job depends on a vehicle already being free in Mumbai. Call before 10 am and we will tell you plainly if it can be done. Booking a day ahead is safer."],
+  ["Can a truck deliver to Linking Road during the day?", "A mini tempo or pickup can, and early morning is best. Heavy vehicles are barred from Mumbai roads from 8 to 11 am and 5 to 9 pm, and a long truck has nowhere to stand on Linking Road in any case. Bulk stock for shops there comes at night or in two smaller trips."],
+  ["Do you handle office shifting in BKC?", "We transport office goods: furniture, cartons, files and equipment that your team or vendor has dismantled and packed. Tell us the tower's delivery hours and its gate pass process. Most BKC moves run in the evening or on a weekend, when the goods lift is free."],
+  ["Do you pack household goods in Bandra?", "No. We are a transport company and carry goods that are already packed. If you are moving house, keep boxes sealed and furniture wrapped before the vehicle arrives. We can add labour for loading and unloading if you ask when booking."],
+  ["Is the Bandra-Worli Sea Link used for goods deliveries?", "It can be, for deliveries to Worli. The Sea Link is tolled and its rate card has a truck class. The Coastal Road beyond Worli does not allow goods vehicles, and heavy vehicles may enter South Mumbai only between midnight and 7 am, so we choose the route by the delivery address."],
+  ["Can I send a few cartons from Bandra to another city?", "Yes, as a part load. Your cartons share a truck with other consignments, and you pay by weight and volume. Expect a day or two more than a dedicated truck would take. Each consignment gets a lorry receipt with the item list."],
+  ["Do you deliver from Bandra to the airport cargo complex?", "Yes. The cargo complex at Sahar is under 10 km from Bandra station. Tell us the cut-off time given by the airline or agent and we work back from it, allowing for traffic on the Western Express Highway."]
+ ],
+
+ "nearby": ["santacruz", "wadala", "chembur", "andheri", "byculla", "csmt"],
+ "nearby_text": "Bandra jobs often start or finish in these areas. Each has its own page with local access notes and distances.",
+
+ "sources": [
+  ["Free Press Journal: heavy vehicles and three-wheelers barred from the BKC connector flyover", "https://www.freepressjournal.in/mumbai/mumbai-three-wheelers-heavy-vehicles-banned-on-bkc-chembur-connector-flyover-bridge"],
+  ["Free Press Journal: no entry for heavy vehicles on the Kalanagar flyover", "https://www.freepressjournal.in/mumbai/mumbai-no-entry-for-heavy-vehicles-on-newly-opened-kalanagar-flyover"],
+  ["Zee News: goods vehicles not allowed on the Mumbai Coastal Road", "https://zeenews.india.com/mobility/mumbai-coastal-road-to-open-daily-heavy-vehicles-banned-2796190.html"]
+ ],
+
+ "images": {
+  "hero": {
+   "file": "bandra-worli-sea-link-sunset", "width": 1400, "height": 875,
+   "alt": "The Bandra-Worli Sea Link at sunset, with its cable-stayed towers and the Mumbai skyline behind the bridge",
+   "caption": "The Bandra-Worli Sea Link, seen from the Bandra shore.",
+   "credit": {"author": "Rutiknatekar", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg", "changes": "cropped and resized"}
+  },
+  "intro": {
+   "file": "bandra-linking-road-traffic", "width": 1400, "height": 600,
+   "alt": "Auto rickshaws, a scooter and cars at a junction on Linking Road in Bandra West, with shops in old low-rise buildings",
+   "caption": "Linking Road in Bandra West. Shop deliveries here are done early, before the autos and shoppers arrive.",
+   "credit_label": "Linking Road",
+   "credit": {"author": "Erick Irani from Doha", "license": "CC BY 2.0", "license_url": "https://creativecommons.org/licenses/by/2.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Linking_road_Bandra(Mumbai).jpg", "changes": "cropped and resized"}
+  },
+  "access": {
+   "file": "bandra-sv-road-talao", "width": 1400, "height": 933,
+   "alt": "S V Road beside Bandra Talao seen from above, with a row of palm trees, taxis, cars and a water tanker in traffic",
+   "caption": "S V Road beside Bandra Talao, one of the two main roads through Bandra West.",
+   "credit_label": "S V Road at Bandra Talao",
+   "credit": {"author": "Karthikndr", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Bandra_talao_road1,_SV_road.jpg", "changes": "cropped and resized"}
+  },
+  "check": {
+   "file": "bandra-station-road-skywalk", "width": 1152, "height": 1440,
+   "alt": "Cars, taxis, auto rickshaws, a bus and small goods tempos queue under a pedestrian skywalk in Bandra",
+   "caption": "Traffic under the Bandra skywalk. A tempo needs a planned stopping point on a road like this.",
+   "credit_label": "Bandra skywalk",
+   "credit": {"author": "Karthikndr", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Bandra_Slywalk,_2012.JPG", "changes": "cropped and resized"}
+  }
+ }
+}

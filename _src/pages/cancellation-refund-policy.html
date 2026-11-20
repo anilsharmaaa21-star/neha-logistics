@@ -2,17 +2,20 @@
 {
   "path": "/cancellation-refund-policy/",
   "title": "Cancellation & Refund Policy | Neha Logistics",
-  "description": "Rescheduling, cancellation and refund rules for truck, tempo and goods transport bookings with Neha Logistics, Kalyan.",
+  "description": "When you can move your date for free, how much of the advance comes back if you cancel, and how fast refunds are paid for moves booked with Neha Logistics.",
   "body_class": "page-legal",
   "breadcrumb": [["Home", "/"], ["Cancellation & Refund Policy", "/cancellation-refund-policy/"]],
   "priority": "0.3",
   "changefreq": "yearly",
   "sitemap_group": "Policies",
   "sitemap_order": 3,
-  "sitemap_label": "Cancellation & Refund Policy"
+  "sitemap_label": "Cancellation & Refund Policy",
+  "sources": [
+    ["National Consumer Helpline (Department of Consumer Affairs)", "https://consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019"]
+  ]
 }
 -->
-<!-- NOTE for owner: the time windows and deduction amounts below are sensible defaults. Change them to match how you actually work before launch. -->
+<!-- NOTE for owner: the time windows, the 25% deduction and the 7-working-day refund period below are carried over from the earlier version of this page. Confirm them, or change them to match how you work, before launch. -->
 
 <section class="page-hero page-hero--plain" aria-labelledby="page-title">
   <svg class="ribbon" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true">
@@ -22,7 +25,7 @@
     <div class="page-hero-copy">
       {{breadcrumb}}
       <h1 id="page-title" class="split"><span class="hl">Cancellation &amp;</span> <span class="hl">Refund Policy</span></h1>
-      <p class="lead">Plans change. Here is how rescheduling, cancellations and refunds work for moves booked with Neha Logistics.</p>
+      <p class="lead">How to change your moving date, what happens to your advance if you cancel, and how and when a refund reaches you.</p>
       <span class="updated">Last updated: {{updated}}</span>
     </div>
   </div>
@@ -33,49 +36,86 @@
     <aside class="toc rv" aria-label="On this page">
       <p>On this page</p>
       <ol>
-        <li><a href="#reschedule">Rescheduling your booking</a></li>
-        <li><a href="#by-you">Cancellation by you</a></li>
-        <li><a href="#by-us">Cancellation by us</a></li>
+        <li><a href="#summary">The short version</a></li>
+        <li><a href="#count">How the windows are counted</a></li>
+        <li><a href="#reschedule">Changing your date</a></li>
+        <li><a href="#by-you">Cancelling a booking</a></li>
+        <li><a href="#started">Once work has started</a></li>
+        <li><a href="#by-us">If we cancel</a></li>
         <li><a href="#refunds">How refunds are paid</a></li>
-        <li><a href="#storage">Storage and partial services</a></li>
-        <li><a href="#how">How to cancel</a></li>
+        <li><a href="#storage">Storage and finished work</a></li>
+        <li><a href="#cases">Common situations</a></li>
+        <li><a href="#how">How to cancel or reschedule</a></li>
       </ol>
     </aside>
     <div class="prose">
-      <h2 id="reschedule">1. Rescheduling your booking</h2>
-      <p>You can change your pickup date free of charge if you tell us at least 48 hours before the scheduled pickup time. The new date depends on vehicle availability. If the new date falls on a busier day, such as a weekend or month-end, the price may be revised and we will confirm it before you agree.</p>
+      <h2 id="summary">1. The short version</h2>
+      <p>Tell us at least 48 hours before the pickup time and you can move your date at no charge, or cancel and get the whole advance back. Cancel between 24 and 48 hours before, and 25% of the advance is kept. Inside 24 hours, or once the vehicle has reached you, the advance is not refunded. Approved refunds are paid within 7 working days.</p>
+      <p>These rules apply to every kind of booking with Neha Logistics, from a full <a href="/home-shifting-services/">house shift</a> to a single <a href="/tempo-service-in-mumbai/">tempo on hire</a>, unless your written quotation sets different cancellation terms. If it does, the quotation applies, so look for a cancellation line on your quotation before you read further.</p>
+      <p>The windows exist because a confirmed booking holds a crew, a driver and a vehicle for your date, and the closer the day, the harder it is to give that slot to someone else.</p>
 
-      <h2 id="by-you">2. Cancellation by you</h2>
-      <table>
-        <thead><tr><th scope="col">When you cancel</th><th scope="col">What happens to your advance</th></tr></thead>
-        <tbody>
-          <tr><td>More than 48 hours before pickup</td><td>Full refund of the advance.</td></tr>
-          <tr><td>24 to 48 hours before pickup</td><td>Refund of the advance minus 25%, to cover vehicle planning.</td></tr>
-          <tr><td>Less than 24 hours before pickup, or after the vehicle arrives</td><td>The advance is not refundable, as the vehicle and driver have already been committed.</td></tr>
-        </tbody>
-      </table>
-      <p>If loading has already started when you cancel, labour and waiting time so far are charged at actuals.</p>
+      <h2 id="count">2. How the windows are counted</h2>
+      <p>Every window is counted back from the pickup time written on your booking, not from the start of the day. Take a move booked for Saturday at 9 am:</p>
+      <ul>
+        <li>until Thursday 9 am, more than 48 hours remain, so a date change is free and a cancellation brings back the full advance;</li>
+        <li>from Thursday 9 am to Friday 9 am you are inside 24 to 48 hours, and 25% of the advance is kept if you cancel;</li>
+        <li>after Friday 9 am, less than 24 hours remain, and the advance is not refundable.</li>
+      </ul>
+      <p>Short-notice moves work the same way. If you book on Wednesday evening for a Thursday morning pickup, the booking starts inside the last 24 hours, so the advance for that move is not refundable from the moment it is paid. A booking made 30 hours ahead starts in the 25% window. It is worth reading the table in section 4 before paying for a move at short notice.</p>
+      <p>What counts is when your message or call reaches us. A WhatsApp message carries its own time stamp, which makes it the easiest proof for both sides.</p>
+      {{fig:calendar-dates-marked-red-pins}}
 
-      <h2 id="by-us">3. Cancellation by us</h2>
-      <p>In the rare case that we have to cancel your booking, for example because of a vehicle breakdown, a road closure or another event beyond our control, we will offer you the next available date at no extra cost or a full refund of your advance. You choose.</p>
+      <h2 id="reschedule">3. Changing your date</h2>
+      <p>You can change your moving or pickup date free of charge if you tell us at least 48 hours before the scheduled pickup time. The new date depends on a crew and a vehicle being free. If it falls on a busier day, such as a weekend or the end of the month, the price may be revised; we confirm the new figure first, and nothing changes until you agree to it.</p>
+      <p>A move often slips because a lease date, a loan or a society permission slips. Tell us as soon as you know, even before you have a new date in mind. An earlier message keeps you inside the free window.</p>
 
-      <h2 id="refunds">4. How refunds are paid</h2>
+      <h2 id="by-you">4. Cancelling a booking</h2>
+      <p>The advance is the only payment at stake when you cancel before work begins. The table shows how much of it comes back, with a worked example for an advance of ₹2,000. The example figure is only for arithmetic; your advance is the amount on your quotation.</p>
+      <!--block {"type": "table", "caption": "What happens to your advance when you cancel", "cols": ["When you cancel", "Your advance", "Example: ₹2,000 advance"], "rows": [["Over 48 hours", "Refunded in full, when you cancel more than 48 hours before pickup", "₹2,000 refunded"], ["24 to 48 hours", "Refunded minus 25%, which covers crew and vehicle planning", "₹500 kept, ₹1,500 refunded"], ["Under 24 hours", "Not refunded, including once the vehicle has arrived, because the crew, vehicle and driver are already committed", "Nothing refunded"]], "wrap": [1, 2]}-->
+      <p>The 25% comes out of the advance you already paid. Nothing more is charged for a cancellation in that window.</p>
+
+      <h2 id="started">5. Once work has started</h2>
+      <p>If packing or loading has begun when you cancel, the packing material already used, the labour and the waiting time up to that point are charged at actuals. Cartons that were opened and taped and bubble wrap that was cut cannot go to another job, and the crew's hours at your home are already spent.</p>
+
+      <h2 id="by-us">6. If we cancel</h2>
+      <p>Sometimes we have to cancel, for example after a vehicle breakdown, a road closure or another event beyond our control. You then choose between the next available date at no extra cost and a full refund of your advance.</p>
+
+      <h2 id="refunds">7. How refunds are paid</h2>
       <ul>
         <li>Approved refunds are paid within 7 working days.</li>
-        <li>Refunds go back to the original payment method, or by UPI or bank transfer to the account you share with us.</li>
-        <li>We will confirm by phone or WhatsApp once the refund has been sent.</li>
+        <li>The money goes back by the method you paid with, or by UPI or bank transfer to an account you name.</li>
+        <li>We confirm by phone or WhatsApp once the refund has been sent.</li>
       </ul>
+      <p>If you paid the advance in cash, a refund by UPI or bank transfer is quickest, so send the UPI ID or account details with your request. Bank details you send are used for that refund and kept only as our <a href="/privacy-policy/">privacy policy on payment records</a> explains.</p>
+      <p>We can refund only money that reached our own account or UPI ID, so check the payee before you pay an advance. If a refund has not shown in your account after 7 working days, message us with the booking name; we will send the UPI or bank reference number for the transfer so that your bank can trace it.</p>
 
-      <h2 id="storage">5. Storage and partial services</h2>
-      <p>Storage charges are payable for the period booked. If you take your goods out of storage early, any refund for unused full months is at our discretion and will be confirmed in writing. Services already completed, such as a completed local trip, are not refundable.</p>
+      <h2 id="storage">8. Storage and finished work</h2>
+      <p>Storage charges are payable for the period you booked. If you take your goods out early, any refund for unused full months is at our discretion and is confirmed in writing. Read how storage is booked and released on our <a href="/warehouse-and-storage/">household storage page</a>. Services already completed, such as packing that has been done or a local move that has been delivered, are not refundable.</p>
 
-      <h2 id="how">6. How to cancel or reschedule</h2>
-      <p>Please contact us as early as possible on one of our official channels and share your booking name and pickup date:</p>
+      <h2 id="cases">9. Common situations</h2>
+      <h3>The society refuses permission on the day</h3>
+      <p>The windows above still apply, counted from when you tell us. Ask your society about shifting hours, lift booking and move-out forms a few days before the move, so a refusal does not reach you at the gate.</p>
+      <h3>You only add items or change the address</h3>
+      <p>That is a change, not a cancellation. The booking stands, and the price may be revised for the extra volume or distance once we have told you the new figure.</p>
+      <h3>Your new home is not ready yet</h3>
+      <p>Before cancelling, ask about keeping your goods with us for a few days or weeks. Storage is charged for the period you book, and the booking itself stays alive, so no part of the advance is lost.</p>
+      <h3>Rain or a road closure on the moving day</h3>
+      <p>Two cases are different here. If we call off the move because a road is closed or flooded, section 6 applies and you choose a new date or a full refund. If you decide to postpone because of the weather while the move could still go ahead, the windows in section 2 apply from the moment you tell us.</p>
+      <h3>Bringing the date forward</h3>
+      <p>An earlier date is a change like any other. It costs nothing if you ask at least 48 hours before the original pickup time and a crew and vehicle are free on the new day; the price is revised only if the new day is a busier one and you agree to it.</p>
+      <h3>A car, a bike or a goods vehicle</h3>
+      <p>The same windows apply to <a href="/car-transport-services/">car transport bookings</a>, bike transport, part loads and truck hire, unless the quotation for that booking says otherwise.</p>
+
+      <h2 id="how">10. How to cancel or reschedule</h2>
+      <p>Contact us as early as you can on an official channel, with the name on the booking, the moving date and the pickup time:</p>
       <ul>
-        <li>Call or WhatsApp: <a href="tel:+919203209423">+91 92032 09423</a> or <a href="tel:+918828785358">+91 88287 85358</a></li>
-        <li>Email: <a href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a></li>
+        <li>Call or WhatsApp <a href="tel:+919203209423">+91 92032 09423</a> or <a href="tel:+918828785358">+91 88287 85358</a>.</li>
+        <li>Email <a href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a>.</li>
       </ul>
-      <p class="callout">This policy forms part of our <a href="/terms-and-conditions/">Terms &amp; Conditions</a>. If your written quotation includes different cancellation terms, the quotation applies.</p>
+      <p>Please send the request from the number the booking was made with, or tell us that number, so we can match it to the right move at once. Ask for the change or the refund amount to be confirmed on WhatsApp, so both of us have it in writing. If we cannot agree, the National Consumer Helpline on 1915, run by the Department of Consumer Affairs, can guide you on what to do next.</p>
+      <p class="callout">This policy is part of our <a href="/terms-and-conditions/">booking terms and conditions</a>. Office and directions are on the <a href="/contact-us/">Neha Logistics contact page</a>.</p>
     </div>
   </div>
 </section>
+
+{{credits}}

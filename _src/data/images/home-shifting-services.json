@@ -1,0 +1,32 @@
+{
+ "mira-road-tower-blocks-housing": {
+  "alt": "Row of white and beige high-rise residential towers against a clear blue sky in Mira Road, Mumbai region",
+  "caption": "High-rise societies like these in Mira Road usually book the goods lift by the hour for moves.",
+  "credit_label": "Tower blocks, Mira Road",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Sanfy",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tower_blocks_in_Mira_Road.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "movers-carrying-sofa-down-staircase": {
+  "alt": "Two movers carrying a dark green sofa between them down a narrow indoor staircase with a handrail",
+  "caption": "In a building without a lift, every piece goes down the stairs by hand, so the crew is sized for it.",
+  "credit_label": "Movers on a staircase",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "RDNE Stock project",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/close-up-shot-of-men-carrying-a-couch-on-stairs-7464373/",
+   "changes": "cropped and resized"
+  }
+ }
+}

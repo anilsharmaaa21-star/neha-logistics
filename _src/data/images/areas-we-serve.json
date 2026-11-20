@@ -1,0 +1,32 @@
+{
+ "vashi-bridge-truck-and-bus-traffic": {
+  "alt": "Goods truck with a tarpaulin-covered load and a red state transport bus on the wide Vashi bridge road heading towards Navi Mumbai",
+  "caption": "The Vashi bridge is one of the five Mumbai entry points where a goods vehicle pays a toll on each trip.",
+  "credit_label": "Traffic on the Vashi bridge",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Pradeep717",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vashi_Bridge_Towards_Vashi_2.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "girgaon-old-building-shops-below": {
+  "alt": "Older five-storey residential building in Girgaon, South Mumbai, with balconies, window grilles and shops at street level behind a tree",
+  "caption": "Older blocks like this one in Girgaon often have narrow stairs and no goods lift, which sets the crew size for a move.",
+  "credit_label": "Anand Niwas, Girgaon",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "DesiBoy101",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anand_Niwas,_Girgaon,_Mumbai.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

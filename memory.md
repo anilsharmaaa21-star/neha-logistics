@@ -2,13 +2,19 @@
 
 Single source of truth for this project: business facts, SEO plan, page plan, design system, how to build, and status. **Read this first in every new session and update the status table when work is done.**
 
-_Last updated: 19 November 2026_
+_Last updated: 20 November 2026_
+
+> **20 Nov 2026 – root pages rewritten (done).** All 19 pass `check_root.py all` with 0 errors and 0 warnings at 1,480 to 1,587 words; `check_site.py` 0 problems. Owner must confirm the planning figures and process claims the writers flagged (carton counts per home size, packing hours, office weekend plan, cost per kg derived from the unconfirmed price bands, car handover sheet, bike fuel, storage charging), the policy terms carried over unchanged (15-day quote validity, 48-hour claims, cancellation windows, refunds in 7 working days), a named privacy contact (DPDP Rules) and GST registration. User asked for every root page (services, hubs, company, policies) to carry 1,400 to 1,600 words of original, search-intent content with tables, charts and credited photos, strong on-page SEO and internal links. Brief: `_src/pages/_ROOT_SPEC.md`. Checker: `python _src/tools/check_root.py {slug|all} [--sections]` (renders in memory, checks words, title/meta, keyword placement, headings, tables/charts/photos, alt text, links and anchors, banned wording, duplicate sentences against every page). New kit features: credited photo registry `_src/data/images.json` + one file per page in `_src/data/images/`; tokens `{{fig:key}}`, `{{chart:name}}`, `{{table:name}}`, `<!--block {JSON}-->` (bars, range, clock with `hours` window, table), `{{credits}}` (auto photo credits + page `sources`), ImageObject schema for every registered photo (AI images marked `trainedAlgorithmicMedia` and credited "AI-made illustration"). Service pages are now one file each in `_src/data/services/{slug}.json` (`services.json` holds the order) and take optional `sections` and `sources`. The home page was left as it is (about 2,970 words).
+
+> **19 Nov 2026 (evening) – REPOSITIONED BACK TO PACKERS AND MOVERS (v5 positioning).** User instruction: "make all the whole website including home page focusing packers and movers primary focused content text." Packers and movers (home shifting, office relocation, packing and unpacking, car and bike transport, storage) is now the primary focus on every page. Goods transport (tempo and truck hire, part load, full truck load) is a secondary line. This supersedes the 18 Nov "not packers and movers" note below. The transport-only source is kept in `_archive/v4-transport-src-2026-11-19/`. What changed: 3 new service pages (`/home-shifting-services/`, `/office-relocation-services/`, `/packing-and-unpacking-services/`), city pages moved to `/packers-and-movers-in-{slug}/`, home targets "packers and movers in Mumbai" (secondary "packers and movers in Navi Mumbai"), schema type is MovingCompany, home-size price table (`places.json` → `shift_prices`, the bands from the 17 Nov version of the site, still unconfirmed by the owner), quote form options, steps, all page copy. The sample testimonials were removed from the home page because real reviews do not exist. The visual design (v4 photo theme) did not change.
+
+> **19 Nov 2026 – city pages built.** All 25 location pages (`/transport-services-in-{slug}/`) are generated from one JSON file per locality in `_src/data/cities/`. Each has 2,400 to 2,800 words of content, three original charts, credited Wikimedia Commons photos and its own FAQs. See sections 3b, 3e and 5. Route pages are still to do.
 
 > **19 Nov 2026 – new theme (v4).** The client sent a new reference (full-bleed truck photo hero, white display headline left, white "quote" button + text link, three big stats along the bottom, transparent nav with an outlined button). The whole site was re-themed to match and the home page sections were re-laid out. See section 4. Section images are now **stock photos** (Pexels, via the keys in `.env`), not ChatGPT renders.
 
-> **18 Nov 2026 – repositioned.** The client is **not** a packers & movers company; they do the **logistics/transport part only** (vehicle + driver + delivery, no packing). The whole site was rewritten to "goods transport & logistics". Never show in-home packing, sofa wrapping, families unpacking, bubble-wrapping, or trucks lettered "Packers & Movers". Old images are in `_archive/img-packers-movers/`.
+> **18 Nov 2026 – repositioned (SUPERSEDED on 19 Nov evening, see the top note).** At that time the client was described as **not** a packers & movers company; they do the **logistics/transport part only** (vehicle + driver + delivery, no packing). The whole site was rewritten to "goods transport & logistics". Never show in-home packing, sofa wrapping, families unpacking, bubble-wrapping, or trucks lettered "Packers & Movers". Old images are in `_archive/img-packers-movers/`.
 
-> **19 Nov 2026 – client WhatsApp changes.** (1) Quote-form dropdown "What are you sending?": the client asked to add **Local household** and **Domestic household** – done on the home and Contact forms (they replace the single "Household goods" option). (2) Under the "Your Goods Delivered" band the client wrote **"domestic packing"** – a "Domestic Packing" pill was added to the band (links to the quote form). This conflicts with the 18 Nov "no packing" rule and with the FAQ "Are you packers and movers? No…". The client said "kal bataunga" (will explain tomorrow), so **the packing scope is unconfirmed**: do not write packing service copy or change the FAQ until the client explains what "domestic packing" covers.
+> **19 Nov 2026 – client WhatsApp changes (the packing question raised here was settled by the 19 Nov evening instruction: we pack).** (1) Quote-form dropdown "What are you sending?": the client asked to add **Local household** and **Domestic household** – done on the home and Contact forms (they replace the single "Household goods" option). (2) Under the "Your Goods Delivered" band the client wrote **"domestic packing"** – a "Domestic Packing" pill was added to the band (links to the quote form). This conflicts with the 18 Nov "no packing" rule and with the FAQ "Are you packers and movers? No…". The client said "kal bataunga" (will explain tomorrow), so **the packing scope is unconfirmed**: do not write packing service copy or change the FAQ until the client explains what "domestic packing" covers.
 
 ---
 
@@ -21,7 +27,7 @@ _Last updated: 19 November 2026_
 | Address | Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306 (Kalyan East) |
 | Phones | +91 92032 09423 (main, also WhatsApp), +91 88287 85358 |
 | Email | nehalogisticpackersandmovers@gmail.com |
-| Services (site, since 18 Nov) | Full truck load (FTL), part load (PTL), tempo & truck on hire, car transport, bike transport, warehouse & storage, intercity goods transport from Mumbai. **No packing / unpacking.** |
+| Services (site, since 19 Nov evening) | **Primary:** home shifting, office and shop relocation, packing and unpacking, car transport, bike transport, warehouse and storage, intercity moves. **Secondary:** tempo and truck on hire, part load, full truck load. |
 
 **Still to confirm with the owner:** whether "Packers and Movers" is part of the registered name (site now says just "Neha Logistics"), vehicle types they run or arrange (site says mini tempo, pickup, 14/19 ft trucks, up to 32 ft containers), the vehicle-based price table on the home page (invented indicative ranges), whether they offer loading/unloading labour (site says "tell us while booking"), LR issued on every consignment (site says yes), WhatsApp number, "Kalyan East" locality, building spelling (sheet says "Dharshan", site uses "Darshan"), opening hours ("7 days"), payment modes (cash/UPI/bank transfer), real customer reviews, real price ranges, transit times, founding year/founder story, cancellation windows and refund %, claim window, social media links, Google Business Profile link (for an exact map pin).
 
@@ -29,7 +35,8 @@ _Last updated: 19 November 2026_
 
 ## 2. SEO strategy
 
-- **Home primary (Mumbai, rich long-tail):** **goods transport and logistics services in Mumbai** → title, H1, about/services/pricing/FAQ/guide headings. Covers the autocomplete heads "goods transport services in mumbai", "logistics services in mumbai", "transport services in mumbai".
+- **Home primary (since 19 Nov evening):** **packers and movers in Mumbai**; secondary **packers and movers in Navi Mumbai**; supporting: movers and packers, home shifting, house shifting, office relocation, packers and movers charges in Mumbai, packers and movers in Kalyan / Thane. City pages: "packers and movers in {locality}" + "movers and packers in {locality}" + "home shifting in {locality}". The transport keyword notes below describe the 18 Nov plan and now apply only to the three goods-transport service pages.
+- _(18 Nov plan)_ **Home primary (Mumbai, rich long-tail):** **goods transport and logistics services in Mumbai** → title, H1, about/services/pricing/FAQ/guide headings. Covers the autocomplete heads "goods transport services in mumbai", "logistics services in mumbai", "transport services in mumbai".
 - **Home secondary (Navi Mumbai):** **transport services in Navi Mumbai** → in the title ("… Mumbai & Navi Mumbai"), meta description, areas H2 + H3 card, an FAQ and a guide H3. Do **not** build a separate Navi Mumbai hub page targeting the same phrase (would cannibalise the home page); Navi Mumbai locality pages should link up to home.
 - **Supporting long-tails on home:** goods transport charges in Mumbai, full truck load / part load transport, tempo service in Mumbai, car & bike transport, goods transport from Mumbai to [city], transport services in Kalyan/Thane.
 - Avoid "logistics company in mumbai" / "transport company in mumbai" as primaries: their autocomplete is dominated by job-seeker intent (vacancy, jobs, freshers).
@@ -55,8 +62,24 @@ _Last updated: 19 November 2026_
 | HTML Sitemap | `/sitemap/` |
 | 404 | `/404.html` (noindex) |
 
-### 3b. City pages (from the sheet's Mumbai + Navi Mumbai lists) – 23 + 2
-Pattern: `/transport-services-in-{locality}/` (changed 18 Nov from `/packers-and-movers-in-…/`)
+### 3a-2. Service pages, hubs and FAQ ✅ built 19 Nov 2026
+| Page | URL | Source |
+|---|---|---|
+| Services hub | `/services/` | `_src/pages/services.html` |
+| Full Truck Load Transport | `/full-truck-load-transport/` | `_src/data/services.json` (generated) |
+| Part Load Transport | `/part-load-transport/` | generated |
+| Tempo & Truck on Hire | `/tempo-service-in-mumbai/` | generated |
+| Car Transport Services | `/car-transport-services/` | generated |
+| Bike Transport Services | `/bike-transport-services/` | generated |
+| Warehouse & Storage | `/warehouse-and-storage/` | generated |
+| Areas We Serve hub | `/areas-we-serve/` | `_src/pages/areas-we-serve.html` |
+| Intercity Transport hub | `/intercity-transport/` | `_src/pages/intercity-transport.html` |
+| FAQ (22 questions) | `/faq/` | `_src/pages/faq.html` |
+
+Not built on purpose: **reviews page** (needs real customer reviews; the home testimonials are still samples) and **blog** (needs real articles over time).
+
+### 3b. City pages (from the sheet's Mumbai + Navi Mumbai lists) – 25 ✅ built 19 Nov 2026
+Pattern: `/packers-and-movers-in-{locality}/` (back to the original pattern on 19 Nov evening; the slug column below shows the 18 Nov names, read `transport-services-in-` as `packers-and-movers-in-`). Source: `_src/data/cities/{slug}.json`, one per page. Kalyan is the town-level page; Kalyan West and Kalyan East are lane-level pages so the three do not compete.
 
 | # | Locality (sheet) | URL slug | Group |
 |---|---|---|---|
@@ -89,7 +112,7 @@ Pattern: `/transport-services-in-{locality}/` (changed 18 Nov from `/packers-and
 Hub page: `/areas-we-serve/` (links to every city page).
 
 ### 3c. Route pages (only the sheet's "Mumbai to" list) – 23
-Pattern: `/mumbai-to-{city}-transport/` (changed 18 Nov from `/packers-and-movers-mumbai-to-…/`)
+Pattern: `/packers-and-movers-mumbai-to-{city}/` (set in `kit.route_path` on 19 Nov evening; the slug column below shows the 18 Nov names). Not built yet.
 
 | # | City | URL slug | ≈ km | Transit |
 |---|---|---|---|---|
@@ -123,8 +146,11 @@ Hub page: `/intercity-transport/` (links to every route page).
 Service pages (`/full-truck-load-transport/`, `/part-load-transport/`, `/tempo-service-in-mumbai/`, `/car-transport-services/`, `/bike-transport-services/`, `/warehouse-and-storage/`), a dedicated FAQ page, reviews page, blog. No packing pages.
 
 ### 3e. Content rules for city & route pages (to avoid thin / doorway pages)
-Each page must have genuinely unique content, ~900–1,300 words:
-- **City:** local sub-areas, markets, MIDC/industrial areas and landmarks, access/traffic notes (narrow lanes, heavy-vehicle timings, which vehicle sizes fit), distance and route from our Kalyan East office, local vehicle price table, 4–6 unique FAQs, links to 4–6 nearby city pages and 3–4 popular routes.
+- **City (built, user brief of 19 Nov):** 2,400 to 2,800 words of content per page, written for the searcher ("can I get a vehicle here, which size, what does it cost, when can it load"), in the humanizer voice (no dashes, no sales words, no not-X-but-Y). The full rules are in `_src/data/cities/_SPEC.md`. Every page has: quick-facts box, what moves in the locality, access notes by sub-area, three original charts, a common-trips price table, cost drivers, services, outstation notes, a booking checklist, 7 to 8 FAQs, nearby areas with road km, photo credits and a source list.
+- **The three charts** (built in `city.py` as plain HTML/CSS, no JS library): (1) road distance from the locality to freight hubs and highway gateways, from our own dataset `distances.json` (OSRM on OpenStreetMap, rebuilt with `python _src/tools/distances.py`); (2) a 24-hour loading clock, police row from `region.json` plus the page's own traffic and loading rows; (3) a vehicle-fit grid, which vehicle works in which pocket of the locality.
+- **Photos:** real locality photos from Wikimedia Commons (CC BY / CC BY-SA / CC0), fetched with `_src/tools/photos.py`, with alt text written from the actual photo, a visible credit under each photo, a credits list at the foot of the page and ImageObject licence data in the schema. Never edit author or licence text.
+- **Rules data:** heavy-vehicle hours and tolls live in `_src/data/region.json` with the news reports they come from (checked 19 Nov 2026). They change often. Re-check before quoting them elsewhere, and update that one file to refresh every page.
+- **Prices on city pages** are the same indicative bands as the home table (`places.json`). No new figures were invented. Trips inside the Thane-Kalyan belt use the "within city" band, which the owner has not confirmed.
 - **Route:** highway route (e.g. Mumbai–Pune Expressway, Samruddhi Mahamarg, NH48), distance & transit time, full-truck vs part-load, price table by vehicle type, car/bike transport on that route, what to expect at destination, 4–6 unique FAQs, links to related routes and city pages.
 - Same design system, same header/footer; breadcrumbs: Home › Areas We Serve › [City] or Home › Intercity Transport › Mumbai to [City].
 
@@ -158,6 +184,14 @@ Each page must have genuinely unique content, ~900–1,300 words:
 ```
 _src/
   build.py            ← run: python _src/build.py
+  kit.py              ← PAGE KIT: every shared block + the service page template (read its docstring first)
+  data/services/*.json ← one file = one full service page (order in data/services.json); optional sections + sources
+  data/images.json, data/images/*.json ← credited photo registry (root pages)
+  data/places.json    ← localities (3 groups), the 23 routes (km, transit, usual road) and the price table
+  data/cities/*.json  ← one file = one city page (+ _SPEC.md, the writing and field rules)
+  data/points.json, distances.json, region.json  ← reference points, road-distance dataset, traffic rules and tolls
+  city.py             ← city page template and its three charts
+  tools/              ← check_city.py (lint), photos.py (licensed photos + credits), distances.py (rebuild distances)
   partials/           ← sprite.html, header.html, footer.html (shared on every page)
   pages/*.html        ← one file per page: <!--meta {JSON}-->, optional <!--head-->…<!--/head-->, then <main> content
 assets/css/style.css  ← all styles (one file)
@@ -165,7 +199,12 @@ assets/js/main.js     ← all interactions/motion (one file)
 assets/img/           ← all images (WebP, responsive sizes)
 ```
 - The builder writes `/<path>/index.html` for every page, plus `sitemap.xml` (indexable pages only) and the `/sitemap/` page list.
-- Tokens inside page content: `{{breadcrumb}}`, `{{sitemap_list}}`, `{{updated}}`.
+- Tokens inside page content: `{{breadcrumb}}`, `{{sitemap_list}}`, `{{updated}}`, plus the kit blocks: `{{service_cards}}`, `{{steps}}`, `{{quote_section}}`, `{{quote_options}}`, `{{cta_band}}`, `{{area_groups}}`, `{{chips_mumbai}}` / `{{chips_navi}}` / `{{chips_thane}}`, `{{route_table}}`, `{{home_routes}}`, `{{price_table}}`. Header/footer also use `{{nav_services}}` and `{{footer_services}}`.
+- **How to make a new page look right automatically:** start with a `.page-hero` that sets its photo with `style="--hero-img:url(assets/img/NAME.webp)"`, then stack sections from the kit classes in `style.css` ("PAGE KIT" block): `.sec` (paper), `.sec--dark` / `.sec--white` (inset rounded panels), `.sec--tight` (no top padding after another paper section), `.sec-head`, `.duo` + `.duo-side` (sticky heading left, list right), `.feat-grid`/`.feat-card`, `.why-list`, `.story-grid`, `.step-grid`, `.svc-grid` (`--3` for three equal cards), `.loc-list`, `.price-wrap`, `.faq-list`, `.chips`, `.hero-facts`. End a page that finishes on the dark quote panel with `<div class="page-end"></div>`.
+- **City pages:** template and charts are in `_src/city.py`; content is one JSON per locality in `_src/data/cities/` (read `_SPEC.md` there first). Check a page with `python _src/tools/check_city.py {slug}` (word count, AI-wording lint, duplicate sentences across pages, links, images) before building. Shared data: `points.json` (reference coordinates), `distances.json` (generated), `region.json` (traffic rules, tolls, sources). CSS for these pages is the "CITY PAGES" block at the end of `style.css`; note the class names `cband` and `cprose` (plain `.band` and `.prose` are already used by the home band and the legal pages).
+- **Route pages (next job):** do the same: a data file per route and a template module like `city.py`, returned from `kit.generated_pages()`. The hub route table, the home route list, and the route list and trips table on every city page link themselves as soon as a page exists at `/packers-and-movers-mumbai-to-{slug}/`.
+- Any page that contains its own `id="quote"` form keeps the header/footer/mobile-bar quote buttons on that page; other pages send them to `/contact-us/#quote`.
+- Quote-form options live in one place: `QUOTE_OPTIONS` in `kit.py`.
 - Asset paths are made root-relative automatically (`assets/…` → `/assets/…`).
 - CSS/JS links get a content-hash version (`style.css?v=…`, `main.js?v=…`) so browsers never use a stale stylesheet. **Re-run the build after every CSS or JS edit**, not only after page edits (added 18 Nov after a stale-CSS mix-up).
 - **Never edit the generated `index.html` files directly**; edit `_src/` and rebuild.
@@ -186,7 +225,12 @@ assets/img/           ← all images (WebP, responsive sizes)
 | Repositioning | Site rewritten from packers & movers to goods transport & logistics; home targets "goods transport and logistics services in Mumbai" + "transport services in Navi Mumbai"; 9 new ChatGPT images (re-lettered trucks, loading dock, forklift yard, pallet, 3 icons), new OG image and footer line art | ✅ Done 18 Nov |
 | Home hero | Redesigned 18 Nov: header logo left + number/menu right; hero = left-aligned copy + WhatsApp lead form card (`#heroForm`, shared `data-quote-form` handler); forklift, truck, location label and scroll arrow removed; background photo `hero-bg-mumbai-expressway-trucks-{1536,960}.webp` at 26% opacity, luminosity blend | ✅ Done 18 Nov |
 | Theme v4 | 19 Nov: whole-site re-theme to the new photo-hero reference; home page hero matched to the reference and every home section re-laid out with stock photos; header/footer rebuilt; `.env` added to `.gitignore` | ✅ Done 19 Nov (not yet committed) |
-| Theme v4 | Inner pages: redesign section layouts to match the new home (currently only re-skinned); replace the ChatGPT truck/staff cut-outs in the About and Contact heroes | ⬜ To do |
+| Theme v4 | Inner pages redesigned to the home theme: photo page heroes, About and Contact rebuilt on the shared blocks, cut-out images removed | ✅ Done 19 Nov |
+| Page kit | `_src/kit.py` + `_src/data/*.json`: shared blocks, tokens, auto-linking, data-driven pages | ✅ Done 19 Nov |
+| Services | Services hub + 6 service pages (generated from `services.json`, Service schema, unique FAQs) | ✅ Done 19 Nov |
+| Hubs | `/areas-we-serve/` and `/intercity-transport/` hubs (names link automatically once city/route pages exist) | ✅ Done 19 Nov |
+| FAQ | `/faq/` with 22 questions in 7 groups | ✅ Done 19 Nov |
+| Navigation | Header (Services dropdown, Routes, Areas), full-screen menu, footer and home links point to the new pages | ✅ Done 19 Nov |
 | Company | About Us | ✅ Done |
 | Company | Contact Us (cards, WhatsApp quote form, map, booking FAQ) | ✅ Done |
 | Policies | Privacy Policy | ✅ Done – owner/legal review needed |
@@ -194,13 +238,13 @@ assets/img/           ← all images (WebP, responsive sizes)
 | Policies | Cancellation & Refund Policy | ✅ Done – confirm numbers |
 | Policies | Disclaimer | ✅ Done |
 | Company | HTML Sitemap, 404 page | ✅ Done |
-| City pages | Data file + city template in builder | ⬜ To do |
-| City pages | 24 city pages (Kalyan West/East + 22 localities) | ⬜ To do |
-| City pages | `/areas-we-serve/` hub | ⬜ To do |
+| City pages | City template (`city.py`), charts, distance dataset, rules data, lint and photo tools | ✅ Done 19 Nov |
+| City pages | 25 city pages (Kalyan, Kalyan West/East + 22 localities), 2,400 to 2,800 words each, packers-and-movers version at `/packers-and-movers-in-{slug}/` | ✅ Done 19 Nov – owner should review local claims and the price bands |
+| Repositioning v5 | Whole site back to packers and movers first: home, services (3 new pages), FAQ, About, Contact, hubs, policies, schema, quote form | ✅ Done 19 Nov evening |
+| Root pages | 19 root pages to 1,400–1,600 words with tables, charts, credited photos (`_ROOT_SPEC.md`, `check_root.py`) | ✅ Done 20 Nov – owner to confirm flagged figures and policy terms |
 | Route pages | Data file + route template in builder | ⬜ To do |
 | Route pages | 23 "Mumbai to …" pages | ⬜ To do |
-| Route pages | `/intercity-transport/` hub | ⬜ To do |
-| Linking | Point home/footer area chips & route cards to the real pages | ⬜ To do (after pages exist) |
-| Optional | 6 service pages, FAQ page, reviews page, blog | ⬜ Later |
+| Linking | Area chips, hub route table and home route cards link automatically when city/route pages are added | ✅ Automatic |
+| Optional | Reviews page (needs real reviews), blog (needs articles) | ⬜ Later |
 | Owner input | Items listed in section 1 "Still to confirm" | ⏳ Waiting on owner |
 | Launch | Upload to hosting, HTTPS, Google Search Console + sitemap, Bing Webmaster, Google Business Profile link, PageSpeed check | ⬜ To do |

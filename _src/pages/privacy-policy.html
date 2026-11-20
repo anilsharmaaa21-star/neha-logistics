@@ -1,18 +1,24 @@
 <!--meta
 {
   "path": "/privacy-policy/",
-  "title": "Privacy Policy | Neha Logistics",
-  "description": "How Neha Logistics, Kalyan collects, uses and protects your personal information when you request a transport quote or contact us.",
+  "title": "Privacy Policy | Neha Logistics, Kalyan",
+  "description": "What the Neha Logistics quote form and WhatsApp chat collect, why we use it, who sees it, how long we keep it and how to use your rights under the DPDP Act.",
   "body_class": "page-legal",
   "breadcrumb": [["Home", "/"], ["Privacy Policy", "/privacy-policy/"]],
   "priority": "0.3",
   "changefreq": "yearly",
   "sitemap_group": "Policies",
   "sitemap_order": 1,
-  "sitemap_label": "Privacy Policy"
+  "sitemap_label": "Privacy Policy",
+  "sources": [
+    ["Digital Personal Data Protection Act, 2023 (MeitY)", "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"],
+    ["Digital Personal Data Protection Rules, 2025 (MeitY)", "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"],
+    ["PIB backgrounder, 17 Nov 2025: DPDP Rules, 2025 notified", "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"],
+    ["CBIC: CGST Act, 2017, section 36 (retention of accounts)", "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html"]
+  ]
 }
 -->
-<!-- NOTE for owner: have this policy reviewed by a legal adviser before launch. -->
+<!-- NOTE for owner: have this policy reviewed by a legal adviser before launch, and name the person who answers privacy questions (section 10). -->
 
 <section class="page-hero page-hero--plain" aria-labelledby="page-title">
   <svg class="ribbon" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true">
@@ -22,7 +28,7 @@
     <div class="page-hero-copy">
       {{breadcrumb}}
       <h1 id="page-title" class="split">Privacy Policy</h1>
-      <p class="lead">How Neha Logistics collects, uses and protects the information you share with us.</p>
+      <p class="lead">What we learn about you when you ask for a moving quote, what we do with it and how you can have it corrected or deleted.</p>
       <span class="updated">Last updated: {{updated}}</span>
     </div>
   </div>
@@ -33,99 +39,79 @@
     <aside class="toc rv" aria-label="On this page">
       <p>On this page</p>
       <ol>
-        <li><a href="#who">Who we are</a></li>
-        <li><a href="#collect">Information we collect</a></li>
-        <li><a href="#use">How we use it</a></li>
-        <li><a href="#consent">Consent</a></li>
-        <li><a href="#share">Who we share it with</a></li>
+        <li><a href="#summary">The short version</a></li>
+        <li><a href="#form">How the quote form works</a></li>
+        <li><a href="#collect">What we collect and why</a></li>
+        <li><a href="#site">What the website records</a></li>
+        <li><a href="#basis">Why we may use it</a></li>
+        <li><a href="#share">Who sees it</a></li>
         <li><a href="#keep">How long we keep it</a></li>
-        <li><a href="#security">Security</a></li>
+        <li><a href="#security">How we protect it</a></li>
         <li><a href="#rights">Your rights</a></li>
-        <li><a href="#cookies">Cookies &amp; third parties</a></li>
-        <li><a href="#children">Children</a></li>
-        <li><a href="#changes">Changes</a></li>
-        <li><a href="#grievance">Contact &amp; grievances</a></li>
+        <li><a href="#grievance">Questions and complaints</a></li>
+        <li><a href="#other">Children and changes</a></li>
       </ol>
     </aside>
     <div class="prose">
-      <h2 id="who">1. Who we are</h2>
-      <p>This website, nehalogistics.com, is run by Neha Logistics ("Neha Logistics", "we", "us"), a goods transport and logistics company with its office at Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306, India. This policy explains how we handle personal information under the Digital Personal Data Protection Act, 2023 and other applicable Indian law.</p>
+      <h2 id="summary">1. The short version</h2>
+      <p>Neha Logistics, a packers and movers firm at Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan East 421306, collects only what it needs to quote and carry out your move: your name, mobile number, both addresses, the date and a list or photos of your goods. We do not sell it, we run no advertising trackers, and you can ask us to correct or delete it.</p>
+      <p>Below is how that works in practice, with reference to the Digital Personal Data Protection Act, 2023 ("DPDP Act"). It is our policy in plain words, not legal advice.</p>
 
-      <h2 id="collect">2. Information we collect</h2>
-      <h3>Information you give us</h3>
-      <p>When you ask for a quote, call us, message us on WhatsApp, email us or book a vehicle, we may collect:</p>
+      <h2 id="form">2. How the quote form works</h2>
+      <p>The quote forms on this site, on the home page, the service pages and our <a href="/contact-us/">contact page for quotes and directions</a>, do not send anything to a server of ours. When you press the button, a script in your own browser checks that you filled in a name, a 10-digit mobile number and both locations, then opens WhatsApp with a message already typed. That message holds your name, mobile number, pickup and delivery places, what you are moving, the date you picked (or "Flexible") and any note you added.</p>
+      <p>Nothing reaches us until you press send inside WhatsApp. You can read the message first, change it or close the chat without sending. The small "call me back" box in the page footer works the same way, with only your mobile number in the message. If you would rather not use WhatsApp at all, call 92032 09423 or 88287 85358 instead.</p>
+      {{fig:hand-holding-phone-whatsapp-screen}}
+
+      <h2 id="collect">3. What we collect and why</h2>
+      <p>The table lists each kind of information, how it reaches us and what it is used for.</p>
+      <!--block {"type": "table", "caption": "Personal information we use for a move", "cols": ["Information", "How it reaches us", "What we use it for"], "rows": [["Name, mobile", "Quote form message, a call, WhatsApp or email", "To reply with a price, confirm the booking and call on the moving day"], ["Addresses, date", "The same message, or while we plan the move (with floor and lift)", "To choose the vehicle and crew, plan the route and fill in the lorry receipt"], ["Item list, photos", "WhatsApp, email or a video call of your home that you start", "To estimate volume, packing material and the size of truck"], ["Vehicle papers", "RC, insurance copy and ID for a car or bike, sent when we ask", "To prepare the transport papers for the vehicle"], ["Payment details", "A payment reference, UPI ID or bank details from your payment or refund request", "To record what you paid and to send a refund"], ["Damage reports", "Photos and messages about damage or a complaint, sent after delivery", "To review a claim and reply to you"]], "wrap": [1, 2]}-->
+      <p>For a car or bike, the documents go with the vehicle because the transporter has to show them on the road; our <a href="/car-transport-services/">car transport page</a> lists what is needed. We do not ask for card numbers.</p>
+
+      <h2 id="site">4. What the website itself records</h2>
+      <p>This site has no analytics tool, no advertising pixel and no cookies set by us, and the script does not store your form entries in your browser. Three outside services do load in some places, and each follows its own privacy policy:</p>
       <ul>
-        <li>your name, mobile number and email address;</li>
-        <li>pickup and delivery addresses, access details and your pickup date;</li>
-        <li>a description or photos of the goods to be transported, and details of any car or bike to be transported;</li>
-        <li>documents needed for transport, such as vehicle RC and insurance copies, and ID proof where required by law;</li>
-        <li>payment details needed to record your payment (we do not store card numbers).</li>
+        <li><strong>Google Fonts</strong> supplies one of the typefaces, so your browser asks Google's servers for the font file on each page.</li>
+        <li><strong>Google Maps</strong> shows our office on the contact page in an embedded map.</li>
+        <li><strong>WhatsApp</strong> opens when you use a quote form or a chat button, and your message is then handled under WhatsApp's own terms.</li>
       </ul>
-      <h3>Information collected automatically</h3>
-      <p>Like most websites, our hosting provider may record basic technical data such as your IP address, browser type and the pages you visit, to keep the site secure and working. We do not use this data to identify you personally.</p>
+      <p>The company that hosts the site may also keep standard server logs (IP address, browser type, the page asked for and the time) to keep it running and secure. We do not use those logs to identify anyone. If we ever add analytics or advertising tools, this section will be updated before they go live.</p>
 
-      <h2 id="use">3. How we use your information</h2>
+      <h2 id="basis">5. Why we may use it</h2>
+      <p>Section 7(a) of the DPDP Act allows a business to use personal data that a person has given voluntarily for a specified purpose, as long as she has not said she does not want it used. Asking us for a quote is exactly that: you send your details so we can price and carry out a move. We use them for that purpose and for what follows from it, such as the invoice and the item list for your <a href="/home-shifting-services/">home shifting</a> or office move.</p>
+      <p>We do not use your number to send unrelated offers. If you ever want only booking messages from us, say so and we will stop the rest.</p>
+
+      <h2 id="share">6. Who sees it</h2>
+      <p>Inside Neha Logistics, the person who quotes your move and the crew and driver assigned to it see your name, number, addresses and item list. Outside it, we share only what each party needs:</p>
       <ul>
-        <li>to prepare quotes and confirm bookings;</li>
-        <li>to plan, carry out and track your consignment, including transport, storage and delivery;</li>
-        <li>to contact you about your enquiry or booking by phone, WhatsApp, SMS or email;</li>
-        <li>to prepare invoices, lorry receipts and other transport documents;</li>
-        <li>to handle claims, complaints and feedback;</li>
-        <li>to meet legal, tax and accounting requirements.</li>
-      </ul>
-      <p>We do not sell your personal information, and we do not use it for unrelated marketing without your permission.</p>
-
-      <h2 id="consent">4. Consent</h2>
-      <p>By sharing your details with us through this website, WhatsApp, a call or email, you consent to us using them for the purposes above. You can withdraw your consent at any time by contacting us. Withdrawing consent may mean we cannot complete a quote or a booking that depends on that information.</p>
-
-      <h2 id="share">5. Who we share it with</h2>
-      <p>We share only what is needed, and only with:</p>
-      <ul>
-        <li>our own staff and drivers handling your consignment;</li>
-        <li>trusted transport, car-carrier or storage partners when your consignment needs them;</li>
-        <li>an insurance provider, only if you choose transit insurance;</li>
-        <li>government or law-enforcement authorities when the law requires it, for example for e-way bills or checks during transit.</li>
+        <li>a car carrier, a storage facility or a truck partner, when your booking uses one, for example for <a href="/warehouse-and-storage/">storing household goods between two homes</a>;</li>
+        <li>an insurer, only when you choose goods-in-transit insurance and only the details the policy needs;</li>
+        <li>police, tax or transport officers, when the law requires it, for example during a check on the highway.</li>
       </ul>
 
-      <h2 id="keep">6. How long we keep it</h2>
-      <p>We keep enquiry details only as long as needed to respond and follow up. Booking, invoice and transport records are kept for as long as required by tax and accounting law, after which they are deleted or anonymised.</p>
+      <h2 id="keep">7. How long we keep it</h2>
+      <p>An enquiry that does not turn into a booking is kept only as long as we need to reply and follow up on it. If you book, the booking file (quote, item list, lorry receipt, invoice and payment record) is kept with our accounts. For a business registered under GST, section 36 of the CGST Act, 2017 requires accounts and records to be kept until 72 months after the due date of the annual return for that year. Photos of your home and copies of vehicle papers are deleted once the move is complete and any claim has been settled, unless a law requires us to keep them.</p>
 
-      <h2 id="security">7. Security</h2>
-      <p>We take reasonable steps to protect your information from loss, misuse and unauthorised access, including limiting access to the people who need it for your booking. No method of sending data over the internet is completely secure, so please avoid sharing sensitive documents unless we ask for them.</p>
+      <h2 id="security">8. How we protect it</h2>
+      <p>We take reasonable steps against loss, misuse and access by people who should not see your details, and we limit access to the people working on your booking. No method of sending data over the internet is fully secure, so please send identity documents only when we ask, and feel free to cover any number we do not need. If a breach of your data ever happens, the DPDP Rules, 2025 require us to tell you without delay what happened, what it may mean for you and what we are doing about it.</p>
 
-      <h2 id="rights">8. Your rights</h2>
-      <p>You can ask us to:</p>
+      <h2 id="rights">9. Your rights</h2>
+      <p>Under sections 11 to 14 of the DPDP Act you can ask us for:</p>
       <ul>
-        <li>tell you what personal information we hold about you;</li>
-        <li>correct or update information that is wrong or incomplete;</li>
-        <li>delete your information when it is no longer needed, unless the law requires us to keep it;</li>
-        <li>stop contacting you about anything other than an active booking.</li>
+        <li>a summary of the personal data we hold about you and who we have shared it with;</li>
+        <li>correction, completion or updating of anything that is wrong or out of date, such as a changed delivery address;</li>
+        <li>erasure of your data, unless we still need it for your move or a law requires us to keep it;</li>
+        <li>a way to raise a grievance and get an answer, and the right to nominate someone to act for you if you cannot.</li>
       </ul>
-      <p>To make a request, contact us using the details below. We will respond within a reasonable time.</p>
+      <p>You can also withdraw your consent at any time (section 6(4)). That does not undo what was done before, and if your move is still to come it may mean we cannot complete it. The DPDP Rules, 2025 were notified in November 2025 and give businesses 18 months to meet most of these duties, so several apply in full from May 2027. You do not have to wait for that date to ask. Rule 14 sets 90 days as the longest a business may take to answer a grievance, and we will reply within a reasonable time inside that limit.</p>
 
-      <h2 id="cookies">9. Cookies and third-party services</h2>
-      <p>This website does not use advertising or tracking cookies. Some features rely on third-party services that may set their own cookies or collect technical data under their own privacy policies:</p>
-      <ul>
-        <li><strong>Google Fonts</strong>, used to display the fonts on this site;</li>
-        <li><strong>Google Maps</strong>, used for the map on our contact page;</li>
-        <li><strong>WhatsApp</strong>, which opens when you use our quote form or chat buttons.</li>
-      </ul>
-      <p>If we add analytics or advertising tools in future, we will update this policy first.</p>
+      <h2 id="grievance">10. Questions and complaints</h2>
+      <p>Send privacy questions, requests and complaints to <a href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a>, or call <a href="tel:+919203209423">+91 92032 09423</a> and ask for the person who handles privacy requests. Tell us the name and mobile number you used, so we can find your enquiry. The Act asks you to raise a complaint with us first; if our answer does not settle it, you can go to the Data Protection Board of India, which the Rules set up as a digital office that receives complaints online.</p>
+      <p>How we handle bookings, refunds and damage claims is set out separately in our <a href="/terms-and-conditions/">terms for moves and goods transport</a>, the <a href="/cancellation-refund-policy/">cancellation and refund rules</a> and our <a href="/disclaimer/">website disclaimer</a>.</p>
 
-      <h2 id="children">10. Children</h2>
-      <p>Our services are meant for adults arranging goods transport. We do not knowingly collect personal information from children under 18.</p>
-
-      <h2 id="changes">11. Changes to this policy</h2>
-      <p>We may update this policy from time to time. The "last updated" date at the top shows when it last changed.</p>
-
-      <h2 id="grievance">12. Contact and grievances</h2>
-      <p>For privacy questions, requests or complaints, contact our grievance team:</p>
-      <ul>
-        <li>Email: <a href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a></li>
-        <li>Phone: <a href="tel:+919203209423">+91 92032 09423</a> or <a href="tel:+918828785358">+91 88287 85358</a></li>
-        <li>Address: Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306</li>
-      </ul>
-      <p class="callout">See also our <a href="/terms-and-conditions/">Terms &amp; Conditions</a>, <a href="/cancellation-refund-policy/">Cancellation &amp; Refund Policy</a> and <a href="/disclaimer/">Disclaimer</a>.</p>
+      <h2 id="other">11. Children and changes</h2>
+      <p>Our services are meant for adults arranging a move, and we do not knowingly collect information about children. When this policy changes, the date at the top changes with it.</p>
     </div>
   </div>
 </section>
+
+{{credits}}

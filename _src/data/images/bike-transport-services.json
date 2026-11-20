@@ -1,0 +1,47 @@
+{
+ "motorcycle-loaded-into-pickup-truck": {
+  "alt": "Man in a blue T-shirt lifting a red Honda dirt bike into the open back of a silver pickup truck",
+  "caption": "A light bike can go into a pickup by hand; a heavier one needs a ramp and two people.",
+  "credit_label": "Bike into a pickup",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Erik Mclean",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/man-packing-motorcycle-on-pick-up-truck-9182747/",
+   "changes": "cropped and resized"
+  }
+ },
+ "motorcycles-loaded-onto-van": {
+  "alt": "Man tying several motorcycles to the open back of a yellow van on a dusty street, the bikes leaning against each other",
+  "caption": "Bikes roped to each other like this rub and scratch on every bump, which is what strapping each bike separately avoids.",
+  "credit_label": "Bikes roped to a van",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "SweeMing YOUNG",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/street-scene-with-motorcycles-loaded-on-van-37728298/",
+   "changes": "cropped and resized"
+  }
+ },
+ "railway-parcel-van-at-platform": {
+  "alt": "Blue Indian Railways coach marked High Capacity Parcel Van standing at a covered station platform",
+  "caption": "A bike sent by train travels as a parcel or as luggage, and you collect it at the destination station.",
+  "credit_label": "Railway parcel van",
+  "width": 1280,
+  "height": 853,
+  "credit": {
+   "author": "Adityamadhav83",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vasco_bound_Amaravthi_Express_Parcel_van.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

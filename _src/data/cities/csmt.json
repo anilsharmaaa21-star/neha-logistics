@@ -1,0 +1,199 @@
+{
+ "slug": "csmt",
+ "name": "CSMT",
+ "zone": "south-mumbai",
+ "updated": "2026-11-19",
+ "title": "Packers and Movers in CSMT | Fort Office & Home Moves",
+ "description": "Packers and movers in CSMT, Fort, Ballard Estate and Colaba. Office and home shifting with tempos by day and trucks from midnight to 7 am. Written quote.",
+ "h1": ["Packers and Movers", "in CSMT"],
+ "lead": "Office relocation and home shifting in CSMT, Fort and the old city around the terminus. Heavy trucks may enter only from midnight to 7 am, so we move by day in small vehicles or load a truck at night.",
+ "facts": ["Trucks enter midnight to 7 am", "Byculla 5 km, Wadala 11 km by road", "Booking 7 days a week"],
+ "quote_option": "Office / shop shifting",
+
+ "intro_h2": "Movers and Packers in CSMT, Fort and the Market Lanes",
+ "answer": "Neha Logistics works as packers and movers in CSMT, Fort, Ballard Estate and the market streets around the terminus. We pack, load, move and unload offices, shops and homes. South Mumbai admits heavy trucks only between midnight and 7 am, so daytime moves use mini tempos and pickups. Crews come from Kalyan East, about 62 km away. A 1 BHK within Mumbai is ₹6,000 to ₹10,000, indicative.",
+ "intro": [
+  "The terminus stands where Mumbai's oldest trading streets meet its office district. North and west of the station are Crawford Market, Manish Market, Lohar Chawl and the wholesale lanes of Masjid Bunder. South of it are the banks and company offices of Fort and Ballard Estate. To the east, P D'Mello Road runs along the port wall past the dock gates.",
+  "People live here too, mostly in old buildings. Fort, Dhobi Talao and the lanes behind the markets are full of four and five-storey blocks with wooden stairs, tiny lifts or none, and shops on the ground floor. Offices in the heritage buildings on D N Road have the same stairs and lifts. A move from any of them is carried down by hand to a vehicle waiting on the nearest wide road.",
+  "Our crew brings the cartons, bubble wrap, stretch film and blankets, packs files and household goods room by room, and labels each carton."
+ ],
+ "glance": [
+  ["Services", "Office and shop relocation, home shifting, packing, car and bike transport, storage"],
+  ["Heavy vehicles", "Allowed into South Mumbai from midnight to 7 am only"],
+  ["Daytime vehicles", "Mini tempo and pickup"],
+  ["1 BHK within Mumbai", "₹6,000 to ₹10,000, indicative"],
+  ["Main roads", "P D'Mello Road along the port, D N Road through Fort, Mohammed Ali Road to Byculla"]
+ ],
+
+ "moves": {
+  "h2": "Who Moves Around CSMT",
+  "text": "Offices first, then shops and the families who live above them. Trade goods from the markets are a separate line of work.",
+  "items": [
+   ["Offices in Fort and Ballard Estate", "Law firms, shipping agents and accountants move files, computers, furniture and safes, mostly on a Sunday or after working hours. See [office relocation](/office-relocation-services/)."],
+   ["Flats in old buildings", "Homes in Fort, Dhobi Talao and the lanes behind Crawford Market are in walk-up blocks with steep wooden stairs. Furniture is wrapped upstairs and carried down piece by piece to a pickup, or to a truck that comes before 7 am."],
+   ["Colaba and Cuffe Parade", "Further south are the apartment blocks off Colaba Causeway and the towers of Cuffe Parade. They have lifts and managers, and the same night-only rule for trucks. See [home shifting](/home-shifting-services/)."],
+   ["Shops and showrooms", "Shops in Manish Market, on Lohar Chawl and along D N Road shift stock, racks and counters after closing. The tempo loads at the lane mouth."],
+   ["Moves out of Mumbai", "A family or a firm leaving the city has its goods packed in the day and loaded on a truck that enters after midnight. Cars go by [carrier](/car-transport-services/) and bikes upright in a [truck](/bike-transport-services/)."],
+   ["Market and port-side goods", "Retailers from the suburbs buy at Crawford Market and Masjid Bunder, and cargo agents on P D'Mello Road send lots to Bhiwandi. We carry these by [tempo](/tempo-service-in-mumbai/), as [part loads](/part-load-transport/) or as [full trucks](/full-truck-load-transport/) at night."]
+  ]
+ },
+
+ "access": {
+  "h2": "Getting a Vehicle In and Out of the CSMT Area",
+  "lead": "Space is the constraint around CSMT. There is little legal parking, many lanes are one-way, and a tempo may stand only as long as it takes to load.",
+  "paras": [
+   "Goods vehicles come into the area by two roads. P D'Mello Road runs down the eastern side beside the port and carries most of the commercial traffic. Mohammed Ali Road and Sir J J Road come down the middle from [Byculla](/packers-and-movers-in-byculla/) to Crawford Market. The Sindoor bridge, rebuilt on the site of the old Carnac bridge and opened in July 2025, links P D'Mello Road with the Masjid Bunder side again and shortens the run to the market lanes.",
+   "Once inside, the vehicle is limited by the lane. Around Masjid Bunder and behind Crawford Market the lanes are a few metres wide and full of handcarts for most of the day. We agree a loading point on a road the tempo can reach, and the crew carries the goods to it."
+  ],
+  "areas": [
+   ["Crawford Market and Manish Market", "The market stands at a crowded junction beside the police headquarters. Tempos stop on the side roads for a few minutes at a time. Early morning, before the shops have their shutters fully up, is the easiest hour."],
+   ["Masjid Bunder lanes", "Wholesale lanes between Masjid station and Mohammed Ali Road, with homes on the upper floors. Goods come out by hand or handcart to Yusuf Meherali Road or to the Sindoor bridge side, and the tempo waits there."],
+   ["Fort and D N Road", "Offices, banks and showrooms along Dr Dadabhai Naoroji Road and the streets off it, with flats in the lanes behind. Loading is easiest on Sundays and after 8 pm, once the office traffic has gone."],
+   ["Ballard Estate", "A planned grid of office buildings with tree-lined roads and room to stop. For a tempo it is the simplest part of the area, and it is next to the port gates."],
+   ["P D'Mello Road and the dock gates", "The road trucks use at night. Godowns and cargo offices line it, and the port gates open off it. A truck for a Fort or Ballard Estate move comes in this way after midnight."]
+  ]
+ },
+
+ "clock": {
+  "h2": "When a Move Can Happen Around CSMT",
+  "lead": "The South Mumbai order closes the area to heavy vehicles from 7 am to midnight. Set office traffic and market hours beside it and the workable slots are easy to see.",
+  "rows": [
+   {"label": "Road traffic around CSMT and Fort", "bands": [[9, 12, "slow", "Office and market rush"], [17, 21, "slow", "Evening rush"]]},
+   {"label": "Mini tempo and pickup", "bands": [[6, 9, "best", "Before shops open"], [13, 16.5, "ok", "After lunch"], [21, 24, "ok", "Late evening"]]},
+   {"label": "14 ft truck and larger", "bands": [[0, 5.5, "best", "Load and clear by 5.30 am"], [5.5, 7, "ok", ""]]}
+  ],
+  "paras": [
+   "The Mumbai Traffic Police order in force since 1 February 2026 keeps heavy vehicles out of South Mumbai between 7 am and midnight and admits them only from midnight to 7 am. Essential goods are exempt. No weight limit appears in the published reports, so we bring every truck of 14 ft or more at night.",
+   "CSMT is the far end of the restricted zone, so a truck spends longer inside it than it would at Byculla. We plan for the vehicle to be loaded and moving north by about 5.30 am. That leaves a margin for the port road and for Sion before the citywide peak-hour ban starts at 8 am further up.",
+   "Tempos have the day. From about 9 am until lunch the market lanes and D N Road are at their fullest, and they fill again after 5 pm when offices empty. The clear slots are early morning and mid-afternoon. Sunday is the best day for an office move in Fort because the roads and the lifts are free."
+  ]
+ },
+
+ "fit": {
+  "h2": "Which Vehicle Fits Where Around CSMT",
+  "paras": [
+   "Most moves here are done in small vehicles. A 1 RK fits one mini tempo. A 1 BHK needs two pickup loads and a 2 BHK more, with the crew staying at the building between runs.",
+   "A truck makes sense for a 2 BHK or larger, a whole office or a move to another city, when the building will let goods out after midnight. A 14 ft truck takes a 2 BHK and a 19 ft truck a 3 BHK. Vehicle sizes are listed under [tempo and truck hire](/tempo-service-in-mumbai/)."
+  ],
+  "cols": ["Masjid Bunder and market lanes", "Fort and D N Road", "Ballard Estate", "P D'Mello Road godowns"],
+  "rows": [
+   ["t:to lane mouth", "y", "y", "y"],
+   ["t:to lane mouth", "y", "y", "y"],
+   ["n", "t:midnight to 7 am", "t:midnight to 7 am", "t:midnight to 7 am"],
+   ["n", "n", "t:midnight to 7 am", "t:midnight to 7 am"],
+   ["n", "n", "n", "t:midnight to 7 am"]
+  ]
+ },
+
+ "distance": {
+  "h2": "CSMT by Road: Distances to Suburbs and Highways",
+  "lead": "Road distances from the CSMT station area. Almost everything lies to the north.",
+  "paras": [
+   "Byculla is 5 km up the road and [Wadala](/packers-and-movers-in-wadala/) about 11 km. Bandra is 15.5 km, Chembur 17 km and Andheri 22 km. Thane is 34 km, and Nerul in Navi Mumbai is 32.5 km by way of Sion and the Vashi bridge.",
+   "For a move out of the region, the Mumbai-Pune Expressway at Kalamboli is 42 km away, the Mumbai-Goa highway at Palaspe Phata 43 km, the NH48 junction for Gujarat 45 km and Padgha on the Nashik highway 69 km. Our base in Kalyan East is about 62 km from CSMT, the longest run to any area we cover.",
+   "For goods customers, the Wadala truck terminal is 13 km away and the airport cargo complex 24 km. The JNPA port at Nhava Sheva is 36 km by the shortest road, across the tolled Atal Setu from Sewri. Trucks reach the bridge by the port road, as the Eastern Freeway is closed to them."
+  ]
+ },
+
+ "trips": {"rows": ["byculla", "wadala", "bandra", "andheri", "thane", "nerul", "pune", "nashik"]},
+
+ "pricing": {
+  "h2": "Packers and Movers Charges in CSMT",
+  "lead": "Indicative charges by home size for moves from the CSMT area. An office is quoted from a count of desks, cupboards and cartons, since no two are alike.",
+  "paras": [
+   "Any move from CSMT to an address in Mumbai or Navi Mumbai sits in the first band, and one to Thane, Kalyan or Dombivli in the second. Here the stairs, the carry to the vehicle and the choice between several tempo trips and one night truck decide where in the band a job lands.",
+   "Goods vehicles pay a toll at the Mumbai entry points at Vashi, Mulund and the Airoli bridge. The rate reported from 1 October 2026 is ₹90 per trip for a light commercial vehicle and ₹180 for a truck. Packing material, labour and transport are inside our charge, and GST, tolls and insurance are shown apart."
+  ],
+  "drivers": [
+   ["Stairs", "Third and fourth floors without a usable lift are normal in Fort and the market lanes. Every cupboard and carton comes down by hand."],
+   ["Carry to the vehicle", "Where the tempo cannot enter the lane, the crew walks each load to the road. Tell us roughly how far that is, or send a photo from the building door."],
+   ["Day or night", "Several pickup trips by day and one truck after midnight cost differently. The night option needs your building's consent and someone to hand over the keys."],
+   ["Building permissions", "Heritage and office buildings often restrict goods in the lift and limit moves to Sundays. A short slot may mean a second visit."]
+  ]
+ },
+
+ "services": {
+  "h2": "Moving Services You Can Book Around CSMT",
+  "text": "All six are offered here. The day belongs to tempos and pickups, and the hours after midnight to trucks.",
+  "items": [
+   ["office-relocation-services", "Offices in Fort, Ballard Estate and the streets off D N Road moved on Sundays or at night, with files packed in numbered cartons."],
+   ["home-shifting-services", "Flats in Fort, Dhobi Talao, Colaba and the market lanes shifted by pickup in the day or by truck before 7 am."],
+   ["packing-and-unpacking-services", "Packing done on site by the crew, with separate cartons for glass, crockery and light fittings, and unpacking on request."],
+   ["car-transport-services", "A car sent to another city by carrier or closed container. We fix the handover point with you, since carriers enter only at night."],
+   ["bike-transport-services", "Motorcycles and scooters carried upright and strapped down, with one price per bike."],
+   ["warehouse-and-storage", "Storage for office furniture between two leases, or for a household while repairs or a new flat are pending."]
+  ]
+ },
+
+ "outstation": {
+  "h2": "Moving From CSMT to Another City",
+  "paras": [
+   "Every outstation move from CSMT first travels the length of the island city. The truck goes up P D'Mello Road and the port road to Sion, then east over the Vashi bridge for Pune, Goa and Bangalore, or north through Thane for Nashik and Nagpur. For Gujarat and Delhi it crosses to the Western Express Highway.",
+   "Pune is about 149 km by road and Nashik about 182 km. The truck is loaded after midnight and is clear of Mumbai ahead of the morning traffic. A small lot does not need its own truck. A few cartons, a bike or one cupboard leave by tempo and join a shared vehicle, as our [intercity](/intercity-transport/) page explains."
+  ],
+  "routes": ["pune", "nashik", "surat", "gujarat", "delhi", "bangalore", "kolkata"]
+ },
+
+ "checklist": {
+  "h2": "What We Need to Know Before a Move Near CSMT",
+  "text": "Send these on WhatsApp and we can quote without a second call.",
+  "items": [
+   "The building name and street, with the nearest road a tempo can stand on.",
+   "What is moving: the home size, or for an office the number of desks, cupboards, computers and cartons of files.",
+   "The floor, the stairs and the lift. Say if the lift is too small for furniture or may not be used for goods.",
+   "How far the crew must carry from the door to the vehicle.",
+   "The hours your building allows goods to move, and if it permits loading after midnight.",
+   "For a night truck, the name and number of the person who will be on site, plus any dismantling, unpacking or insurance you want."
+  ]
+ },
+
+ "faq_h2": "Packers and Movers in CSMT and Fort: Common Questions",
+ "faqs": [
+  ["What do packers and movers in CSMT and Fort charge?", "For a move within Mumbai or to Navi Mumbai, the indicative bands are ₹4,000 to ₹7,000 for a 1 RK, ₹6,000 to ₹10,000 for a 1 BHK and ₹9,000 to ₹15,000 for a 2 BHK, covering packing material, labour and transport. Offices are quoted from an inventory."],
+  ["Are trucks allowed near CSMT in the daytime?", "Heavy vehicles are not. South Mumbai admits them only from midnight to 7 am under the order in force since 1 February 2026. Daytime moves here are done with mini tempos and pickups."],
+  ["How do you shift a flat in Fort if a truck cannot come in the day?", "There are two ways. We pack in the day and run the goods out in pickups, one load after another. Or we pack in the evening and load a truck after midnight, if your building allows it. The quote compares both."],
+  ["Do you shift offices in Fort and Ballard Estate?", "Yes. The crew packs files, computers and equipment into numbered cartons, wraps the furniture and delivers to the new office at the hour both buildings allow, often a Sunday. If the new office is not ready, we can arrange [storage](/warehouse-and-storage/)."],
+  ["Can you come to CSMT at short notice?", "If a crew is free, yes. We are based in Kalyan East, about 62 km away, so a move here takes a team for the whole day. Three or four days of notice is comfortable."],
+  ["Is packing material included?", "Yes. Cartons, bubble wrap, stretch film and blankets come with the crew, and material for a normal household is part of the quote. Light fittings, glass and crockery get their own cartons. More on our [packing and unpacking](/packing-and-unpacking-services/) page."],
+  ["Can the tempo come to the door in Masjid Bunder or behind Crawford Market?", "In most lanes it cannot. The crew carries the goods to the lane mouth or to a nearby main road, and the tempo loads there. Tell us the lane and we will suggest the loading point."],
+  ["Can I hire only a tempo from Crawford Market or Masjid Bunder?", "Yes. A mini tempo with driver to an address in Mumbai or Navi Mumbai is usually ₹1,200 to ₹2,500, and to Thane, Kalyan or Dombivli ₹2,000 to ₹3,500. Several shopkeepers can share one vehicle, with drops in order along a route."]
+ ],
+
+ "nearby": ["byculla", "wadala", "bandra", "chembur", "santacruz", "andheri"],
+ "nearby_text": "CSMT is the southern end of the area we cover. These are the nearest pages, with road distances from the station.",
+
+ "sources": [
+  ["Free Press Journal, July 2025: Sindoor bridge opens in place of the Carnac bridge", "https://www.freepressjournal.in/mumbai/sindoor-bridge-finally-opens-easing-east-west-commute-in-south-mumbai-video"],
+  ["Free Press Journal: vehicle restrictions on the Atal Setu", "https://www.freepressjournal.in/amp/mumbai/mumbai-trans-harbour-link-mthl-all-you-need-to-know-about-vehicle-restrictions-speed-limit-on-atal-setu"]
+ ],
+
+ "images": {
+  "hero": {
+   "file": "csmt-terminus-heritage-building", "width": 1400, "height": 875,
+   "alt": "The stone facade and clock of Chhatrapati Shivaji Maharaj Terminus, seen from the gate",
+   "caption": "Chhatrapati Shivaji Maharaj Terminus, with part of its dome under repair netting.",
+   "credit": {"author": "Manukrishnan80", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Maharaj_Terminus_(52417).jpg", "changes": "cropped and resized"}
+  },
+  "intro": {
+   "file": "csmt-crawford-market-street", "width": 1400, "height": 600,
+   "alt": "Crawford Market's clock tower and tiled roofs behind a road with a goods tempo, a truck and taxis",
+   "caption": "The side of Crawford Market. Vehicles stop on roads like this one, and the goods are carried out to them.",
+   "credit_label": "Crawford Market street",
+   "credit": {"author": "DesiBoy101", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Side_view_of_Crawford_Market_in_Mumbai.jpg", "changes": "cropped and resized"}
+  },
+  "access": {
+   "file": "csmt-ballard-estate-road", "width": 1400, "height": 933,
+   "alt": "A tree-lined road in Ballard Estate with a taxi, parked cars and stone office buildings on both sides",
+   "caption": "A road in Ballard Estate, with room for a tempo to stop.",
+   "credit_label": "Ballard Estate road",
+   "credit": {"author": "AroundTheGlobe", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Road_at_Ballard_Pier.JPG", "changes": "cropped and resized"}
+  },
+  "check": {
+   "file": "csmt-crawford-market-clock-tower", "width": 1400, "height": 1750,
+   "alt": "The clock tower of Crawford Market with its tiled conical roof and carved wooden gable",
+   "caption": "The Crawford Market clock tower.",
+   "credit_label": "Crawford Market tower",
+   "credit": {"author": "DesiBoy101", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0", "source": "Wikimedia Commons", "source_url": "https://commons.wikimedia.org/wiki/File:Watchtower_of_Crawford_Market,_Mumbai.jpg", "changes": "cropped and resized"}
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "furniture-under-plastic-sheets": {
+  "alt": "A sofa, an armchair and a side chair draped in loose clear plastic sheets in an empty room with a brick fireplace and tall windows",
+  "caption": "Loose plastic keeps dust off furniture in an empty room. For storage, damp wood should never be sealed airtight in plastic.",
+  "credit_label": "Furniture under plastic",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "MART  PRODUCTION",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/furniture-covered-with-plastics-7415019/",
+   "changes": "cropped and resized"
+  }
+ },
+ "monsoon-rain-anushaktinagar-towers": {
+  "alt": "A wet road lined with trees beside a tall residential tower in Anushaktinagar, Mumbai, with monsoon cloud hiding the hill behind",
+  "caption": "A July day in Anushaktinagar, Mumbai. Goods that go into storage during the monsoon months need to be packed dry.",
+  "credit_label": "Monsoon, Anushaktinagar",
+  "width": 1280,
+  "height": 853,
+  "credit": {
+   "author": "S.J.Saravanan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anushaktinagar_%2B_Monsoon_%3D_Awesome.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

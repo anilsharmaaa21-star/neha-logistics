@@ -1,0 +1,32 @@
+{
+ "forklift-moving-wrapped-pallet-warehouse": {
+  "alt": "Forklift carrying a pallet of shrink-wrapped bottle packs past rows of stacked, wrapped pallets inside a large warehouse",
+  "caption": "Goods wrapped onto a pallet move as one piece at every transfer, which suits a shared load that is handled more than once.",
+  "credit_label": "Forklift with a pallet",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Léster Lau",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/forklift-in-warehouse-17229385/",
+   "changes": "cropped and resized"
+  }
+ },
+ "truck-loaded-with-mixed-goods-tarpaulin": {
+  "alt": "Men loading sacks, mattresses and bundles onto a small open truck parked beside a larger truck under a green tarpaulin",
+  "caption": "A shared truck carries many senders' goods side by side, so every piece needs the receiver's name and phone number on it.",
+  "credit_label": "Loading a mixed load",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Speak Media Uganda",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/men-loading-cargo-onto-truck-at-rural-station-34249581/",
+   "changes": "cropped and resized"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "mid-rise-housing-society-blocks": {
+  "alt": "Two seven-storey housing blocks with balconies and laundry hanging out, behind trees and overgrown scrub under a hazy sky",
+  "caption": "In buildings like these, the society office sets the shifting hours and may ask for a letter before goods go out.",
+  "credit_label": "Housing blocks",
+  "width": 1400,
+  "height": 934,
+  "credit": {
+   "author": "Manukrishnan80",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buildings_in_Mumbai_(22964).jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "fragile-cartons-stacked-in-van": {
+  "alt": "Cardboard cartons with red Fragile, Handle With Care labels stacked inside the back of a van, with a paper delivery form on one box",
+  "caption": "A fragile label tells the crew how to stack a carton. The delivery papers are where any damage gets written down.",
+  "credit_label": "Fragile cartons in a van",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Tima Miroshnichenko",
+   "license": "Pexels licence",
+   "license_url": "https://www.pexels.com/license/",
+   "source": "Pexels",
+   "source_url": "https://www.pexels.com/photo/close-up-photo-of-stacked-carton-boxes-6169669/",
+   "changes": "cropped and resized"
+  }
+ }
+}
