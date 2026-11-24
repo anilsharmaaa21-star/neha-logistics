@@ -40,7 +40,7 @@
 
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/clash-display-variable.woff2" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=f7661550">
+<link rel="stylesheet" href="/assets/css/style.css?v=852d9130">
 <script>document.documentElement.classList.add('js');</script>
 
 <!-- Structured data -->
@@ -395,7 +395,7 @@
       },
       "articleSection": "Moving guides",
       "keywords": "no entry timing for heavy vehicles in Mumbai, truck no entry time in Mumbai, no entry timing for heavy vehicles in Thane, heavy vehicle ban Mumbai, house shifting in Mumbai",
-      "wordCount": 2921
+      "wordCount": 2993
     },
     {
       "@type": "FAQPage",
@@ -532,7 +532,7 @@
         <a class="menu-mail" href="mailto:nehalogisticpackersandmovers@gmail.com">nehalogisticpackersandmovers@gmail.com</a>
         <p class="menu-label">Visit us</p>
         <p class="menu-addr">Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306</p>
-        <a class="btn btn-white btn-arrow" href="/contact-us/#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a class="btn btn-white btn-arrow" href="#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
       </div>
     </div>
   </nav>
@@ -549,9 +549,9 @@
   </div>
 </section>
 
-<article class="sec post" aria-labelledby="page-title">
-  <div class="container">
-    <div class="post-body cprose">
+<div class="sec post">
+  <div class="container post-grid">
+    <article class="post-body cprose" aria-labelledby="page-title">
 
       <div class="post-answer rv">
         <p class="post-answer-label">Short answer</p>
@@ -697,9 +697,29 @@
         <p>The timings come from the news reports listed under Sources, checked on 19 November 2026 and again on the day of publishing. We could not find the Mumbai Traffic Police notice itself online, so where two reports disagree we say so. The distances and the 300-pair count come from our own routing dataset on OpenStreetMap roads. Orders change at short notice, so confirm the hours before a move. For a quote that allows for them, see our <a href="/">packers and movers in Mumbai</a> page or <a href="/contact-us/">contact us</a>.</p>
       </div>
 
-    </div>
+    </article>
+<aside class="post-aside" aria-labelledby="sq-title">
+  <div class="side-quote" id="quote">
+    <p class="side-quote-label"><span></span>Free moving quote</p>
+    <h2 id="sq-title" class="side-quote-title">Planning a move? Get a written price.</h2>
+    <p class="side-quote-text">Share both addresses. We call back with a price and a vehicle that suits your lanes and the truck hours.</p>
+    <form class="side-quote-form" data-quote-form data-form-name="Blog sidebar form" novalidate>
+      <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field"><label for="sqName">Your name</label><input id="sqName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Patil" required></div>
+      <div class="field"><label for="sqPhone">Mobile number</label><input id="sqPhone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile" pattern="[0-9]{10}" maxlength="10" required></div>
+      <div class="side-quote-pair">
+        <div class="field"><label for="sqFrom">Moving from</label><input id="sqFrom" name="from" type="text" placeholder="e.g. Kalyan" required></div>
+        <div class="field"><label for="sqTo">Moving to</label><input id="sqTo" name="to" type="text" placeholder="e.g. Andheri" required></div>
+      </div>
+      <div class="field"><label for="sqSize">What are you moving?</label><select id="sqSize" name="size"><option selected>Local household</option><option>Domestic household</option><option>Office / shop shifting</option><option>Car</option><option>Bike</option><option>Goods transport (tempo / truck)</option><option>Part load (a few items)</option><option>Full truck load</option></select></div>
+      <button class="btn btn-black btn-block" type="submit">Get my free quote <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="side-quote-alt"><a href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> Call us</a><a href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20moving%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a></p>
   </div>
-</article>
+</aside>
+  </div>
+</div>
 
 <section class="sec sec--tight" aria-label="Photo credits and sources">
   <div class="container"><div class="credits rv">
@@ -726,7 +746,7 @@
     <div class="ftr-cta">
       <p class="ftr-cta-title">Tell us what you are moving.<br>We will send a written quote.</p>
       <div class="ftr-cta-btns">
-        <a class="btn btn-white btn-arrow" href="/contact-us/#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a class="btn btn-white btn-arrow" href="#quote">Get a free quote <span class="btn-dot"><svg class="ic"><use href="#i-arrow"/></svg></span></a>
         <a class="btn btn-ghost" href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> +91 92032 09423</a>
       </div>
     </div>
@@ -804,8 +824,8 @@
 <div class="mobile-bar" aria-label="Quick contact">
   <a href="tel:+919203209423"><svg class="ic"><use href="#i-phone"/></svg> Call</a>
   <a href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20moving%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a>
-  <a href="/contact-us/#quote" class="mobile-bar-cta">Free Quote</a>
+  <a href="#quote" class="mobile-bar-cta">Free Quote</a>
 </div>
-<script src="/assets/js/main.js?v=702b0061" defer></script>
+<script src="/assets/js/main.js?v=799d1025" defer></script>
 </body>
 </html>

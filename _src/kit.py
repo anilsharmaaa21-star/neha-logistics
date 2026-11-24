@@ -7,6 +7,7 @@ Used by build.py. Two ways to use it:
      {{steps}}             the four "how it works" cards
      {{quote_section}}     dark quote panel with the quote form (Web3Forms email) (id="quote")
      {{quote_options}}     just the <option> list for a hand-written form
+     {{sidebar_quote}}     compact sticky quote form for the blog post sidebar (id="quote")
      {{cta_band}}          photo call-to-action band
      {{area_groups}}       the three area blocks with locality chips (hub page)
      {{chips_mumbai}} {{chips_navi}} {{chips_thane}}   locality chips for one group
@@ -123,6 +124,29 @@ def quote_section(selected='Local household', title='Get a Free Moving Quote in 
   </div>
 </section>'''
 
+
+def sidebar_quote(selected='Local household'):
+    """Compact quote form for the sticky sidebar on blog posts ({{sidebar_quote}}). Same handler as the big form."""
+    return f'''<aside class="post-aside" aria-labelledby="sq-title">
+  <div class="side-quote" id="quote">
+    <p class="side-quote-label"><span></span>Free moving quote</p>
+    <h2 id="sq-title" class="side-quote-title">Planning a move? Get a written price.</h2>
+    <p class="side-quote-text">Share both addresses. We call back with a price and a vehicle that suits your lanes and the truck hours.</p>
+    <form class="side-quote-form" data-quote-form data-form-name="Blog sidebar form" novalidate>
+      <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field"><label for="sqName">Your name</label><input id="sqName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Patil" required></div>
+      <div class="field"><label for="sqPhone">Mobile number</label><input id="sqPhone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile" pattern="[0-9]{{10}}" maxlength="10" required></div>
+      <div class="side-quote-pair">
+        <div class="field"><label for="sqFrom">Moving from</label><input id="sqFrom" name="from" type="text" placeholder="e.g. Kalyan" required></div>
+        <div class="field"><label for="sqTo">Moving to</label><input id="sqTo" name="to" type="text" placeholder="e.g. Andheri" required></div>
+      </div>
+      <div class="field"><label for="sqSize">What are you moving?</label><select id="sqSize" name="size">{quote_options(selected)}</select></div>
+      <button class="btn btn-black btn-block" type="submit">Get my free quote <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="side-quote-alt"><a href="tel:{TEL}"><svg class="ic"><use href="#i-phone"/></svg> Call us</a><a href="{WA}" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a></p>
+  </div>
+</aside>'''
 
 def cta_band(title="Planning a Move? Let's Make It Easy.",
              text='Tell us what you are moving and where. We will share a clear, written quote before anything is booked.'):
@@ -598,6 +622,7 @@ def expand(text, paths):
         '{{quote_section}}': quote_section,
         '{{quote_options}}': quote_options,
         '{{cta_band}}': cta_band,
+        '{{sidebar_quote}}': sidebar_quote,
         '{{area_groups}}': lambda: area_groups(paths),
         '{{chips_mumbai}}': lambda: chips('mumbai', paths),
         '{{chips_navi}}': lambda: chips('navi', paths),

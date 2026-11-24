@@ -361,7 +361,7 @@
         'Pickup date': date,
         'Notes': notes || '-'
       }, {
-        formName: 'Quote form',
+        formName: form.getAttribute('data-form-name') || 'Quote form',
         subject: 'New moving quote request: ' + name + ' (' + from + ' to ' + to + ')',
         botcheck: honeypot(form),
         msgEl: msgEl,
