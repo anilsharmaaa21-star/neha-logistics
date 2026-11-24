@@ -1,0 +1,47 @@
+{
+ "lucknow-gomti-riverfront-path": {
+  "alt": "A paved path through lawns, palms and hedges on the Gomti riverfront in Lucknow, under grey monsoon clouds",
+  "caption": "The Gomti riverfront in Lucknow.",
+  "credit_label": "Gomti riverfront, Lucknow",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "virusism",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gomti_River_Front_9.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "lucknow-gomti-river-bridges": {
+  "alt": "Two concrete road bridges over the Gomti river in Lucknow, with a small red and white boat moored by the bank",
+  "caption": "Road bridges over the Gomti. A home on the north bank, in areas such as Aliganj, means one more river crossing for the truck.",
+  "credit_label": "Gomti bridges, Lucknow",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "ThrillPill03",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boat_parked_on_the_shore_of_Gomti_river,_Lucknow.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "lucknow-raebareli-road-apartment-block": {
+  "alt": "A new ten-storey apartment block with balconies on Raebareli Road, Lucknow, next to an unfinished concrete frame",
+  "caption": "A new apartment block on Raebareli Road. In buildings like this the lift size and the guard desk rules shape the unloading.",
+  "credit_label": "Raebareli Road, Lucknow",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Pandey Sudhir",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Under_construction_properties_in_raebareli_road_lucknow.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

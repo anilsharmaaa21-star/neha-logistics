@@ -1,0 +1,76 @@
+{
+ "dest": "Prayagraj (Civil Lines)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1434.1,
+   1005
+  ],
+  "andheri": [
+   "Andheri",
+   1421.8,
+   996
+  ],
+  "thane": [
+   "Thane",
+   1400.0,
+   975
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1393.7,
+   973
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1415.9,
+   993
+  ],
+  "panvel": [
+   "Panvel",
+   1423.9,
+   994
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Nashik highway, Padgha",
+   28.5,
+   23,
+   28.5
+  ],
+  [
+   "Nashik highway, Padgha",
+   "Nagpur ring road",
+   723.1,
+   493,
+   751.6
+  ],
+  [
+   "Nagpur ring road",
+   "Jabalpur bypass",
+   286.9,
+   202,
+   1038.5
+  ],
+  [
+   "Jabalpur bypass",
+   "Rewa",
+   230.4,
+   164,
+   1268.9
+  ],
+  [
+   "Rewa",
+   "Prayagraj (Civil Lines)",
+   126.6,
+   93,
+   1395.6
+  ]
+ ],
+ "total_km": 1395.6,
+ "total_min": 976,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

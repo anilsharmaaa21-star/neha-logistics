@@ -1,0 +1,32 @@
+{
+ "slug": "surat",
+ "name": "Surat",
+ "updated": "2026-11-20",
+ "dest": [
+  "Surat (Athwa Gate)",
+  21.1857,
+  72.8108
+ ],
+ "waypoints": [
+  [
+   "Bhiwandi",
+   19.2999,
+   73.0655
+  ],
+  [
+   "Manor, joins NH48",
+   19.7259,
+   72.9287
+  ],
+  [
+   "Achhad, Gujarat border",
+   20.219,
+   72.882
+  ],
+  [
+   "Navsari",
+   20.9563,
+   72.9296
+  ]
+ ]
+}

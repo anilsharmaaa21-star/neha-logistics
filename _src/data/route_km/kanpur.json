@@ -1,0 +1,76 @@
+{
+ "dest": "Kanpur (Mall Road)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1371.2,
+   1001
+  ],
+  "andheri": [
+   "Andheri",
+   1402.8,
+   1002
+  ],
+  "thane": [
+   "Thane",
+   1337.1,
+   971
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1330.8,
+   969
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1353.0,
+   989
+  ],
+  "panvel": [
+   "Panvel",
+   1361.0,
+   990
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Nashik highway, Padgha",
+   28.5,
+   23,
+   28.5
+  ],
+  [
+   "Nashik highway, Padgha",
+   "Indore bypass",
+   541.5,
+   395,
+   569.9
+  ],
+  [
+   "Indore bypass",
+   "Guna",
+   301.8,
+   291,
+   871.7
+  ],
+  [
+   "Guna",
+   "Jhansi",
+   192.2,
+   176,
+   1063.9
+  ],
+  [
+   "Jhansi",
+   "Kanpur (Mall Road)",
+   219.9,
+   161,
+   1283.8
+  ]
+ ],
+ "total_km": 1283.8,
+ "total_min": 1046,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

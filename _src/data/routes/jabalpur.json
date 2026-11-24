@@ -1,0 +1,30 @@
+{
+ "slug": "jabalpur",
+ "dest": [
+  "Jabalpur (railway station)",
+  23.165,
+  79.9513
+ ],
+ "waypoints": [
+  [
+   "Samruddhi entry, Amane",
+   19.323,
+   73.1725
+  ],
+  [
+   "Samruddhi end, Nagpur",
+   21.0317,
+   78.9939
+  ],
+  [
+   "Seoni",
+   22.091,
+   79.5508
+  ],
+  [
+   "Lakhnadon",
+   22.6012,
+   79.6091
+  ]
+ ]
+}

@@ -455,6 +455,14 @@ use[href="#i-whatsapp"], use[href="#i-star"] { fill: currentColor; stroke: none;
 @keyframes shake { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
 .form-msg { margin: 0; font-size: .86rem; min-height: 1.2em; color: var(--ink-soft); }
 .form-msg.is-error { color: #C0262E; }
+.form-msg.is-ok { color: #157A3C; font-weight: 600; }
+.form-msg a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.hp-field { display: none !important; }
+.quote-form button[disabled], .ftr-form button[disabled] { opacity: .6; cursor: progress; }
+.ftr-form-msg { margin-top: 10px; color: rgba(255, 255, 255, .75); }
+.ftr-form-msg:empty { display: none; }
+.ftr-form-msg.is-error { color: #FF9A9F; }
+.ftr-form-msg.is-ok { color: #8FE3AE; }
 
 /* =========================================================
    FAQ + GUIDE

@@ -3,6 +3,7 @@ no leftover {{tokens}}, and no photo is reused across city pages.
 
   python _src/tools/check_site.py        (run after python _src/build.py)
 """
+import html
 import json
 import re
 import sys
@@ -51,6 +52,58 @@ for page in sorted(pages):
         print(rel)
         for o in out:
             print('   ', o)
+
+# titles, descriptions, canonicals and social images across the whole site
+titles, descs = Counter(), Counter()
+meta_rows = []
+for page in sorted(pages):
+    s = page.read_text(encoding='utf-8')
+    if 'noindex' in (re.search(r'<meta name="robots" content="([^"]*)"', s) or [None, ''])[1]:
+        continue
+    rel = '/' + str(page.relative_to(ROOT).parent).replace('\\', '/').strip('.').strip('/') + '/'
+    rel = '/' if rel == '//' else rel
+    t = html.unescape(re.search(r'<title>(.*?)</title>', s).group(1))
+    d = html.unescape(re.search(r'<meta name="description" content="(.*?)">', s).group(1))
+    titles[t] += 1
+    descs[d] += 1
+    out = []
+    if len(t) > 60:
+        out.append(f'title {len(t)} characters')
+    if not 70 <= len(d) <= 160:
+        out.append(f'description {len(d)} characters')
+    can = re.search(r'<link rel="canonical" href="([^"]+)">', s)
+    if not can or can.group(1) != 'https://nehalogistics.com' + rel:
+        out.append(f'canonical {can.group(1) if can else "missing"}')
+    for prop in ('og:title', 'og:description', 'og:image', 'og:image:alt', 'og:url', 'twitter:image'):
+        if f'property="{prop}"' not in s and f'name="{prop}"' not in s:
+            out.append(f'{prop} missing')
+    og = re.search(r'property="og:image" content="https://nehalogistics.com(/[^"]+)"', s)
+    if og and not exists(og.group(1)):
+        out.append(f'og:image file missing: {og.group(1)}')
+    if out:
+        problems += len(out)
+        print(rel, '; '.join(out))
+for t, n in titles.items():
+    if n > 1:
+        problems += 1
+        print(f'title used on {n} pages: {t}')
+for d, n in descs.items():
+    if n > 1:
+        problems += 1
+        print(f'description used on {n} pages: {d}')
+for f in ('robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt'):
+    if not (ROOT / f).is_file():
+        problems += 1
+        print(f'{f} missing')
+sm = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
+for loc in re.findall(r'<loc>https://nehalogistics.com(/[^<]*)</loc>', sm):
+    if not exists(loc):
+        problems += 1
+        print(f'sitemap lists a missing page: {loc}')
+for loc in re.findall(r'<image:loc>https://nehalogistics.com(/[^<]*)</image:loc>', sm):
+    if not exists(loc):
+        problems += 1
+        print(f'sitemap lists a missing image: {loc}')
 
 # the same photo on two city pages
 seen = Counter()

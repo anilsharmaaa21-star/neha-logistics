@@ -1,0 +1,47 @@
+{
+ "mahad-savitri-river": {
+  "alt": "The wide, calm Savitri river near Mahad with a small boat, a low wall in front and green hills on the far bank",
+  "caption": "The Savitri river near Mahad. In the July 2021 floods it rose into the low-lying parts of the town.",
+  "credit_label": "Savitri river, Mahad",
+  "width": 1280,
+  "height": 800,
+  "credit": {
+   "author": "Kalpeshsawant",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Savitri_river.JPG",
+   "changes": "cropped and resized"
+  }
+ },
+ "mahad-gandharpale-caves-highway": {
+  "alt": "A row of rock-cut Buddhist caves with railings along a dry hillside at Gandharpale near Mahad, with a stone retaining wall below",
+  "caption": "The Gandharpale caves, cut into the hillside near Mahad at the end of the drive.",
+  "credit_label": "Gandharpale caves, Mahad",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Prof Ranga Sai",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gandharpale_Buddhist_caves_Mahad_India.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "raigad-fort-hills-near-mahad": {
+  "alt": "Stone walls and a ruined tower of Raigad fort above a rocky slope and a small pond",
+  "caption": "Raigad fort is in the hills east of Mahad; villages on the roads below it are often reached by narrower roads than the highway.",
+  "credit_label": "Raigad fort",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Gbaadkar",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Raigad_Fort-Rigad.JPG",
+   "changes": "cropped and resized"
+  }
+ }
+}

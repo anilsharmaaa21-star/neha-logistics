@@ -261,26 +261,78 @@
     });
   }
 
-  /* ---------- Forms → WhatsApp ---------- */
-  function openWhatsApp(text) {
-    window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  /* ---------- Forms → Web3Forms (email) ---------- */
+  // Every form on the site posts to Web3Forms, which emails the lead to the
+  // inbox tied to this access key (nehalogisticpackersandmovers@gmail.com).
+  // If the request fails, the visitor gets a WhatsApp link with the same text.
+  var WEB3FORMS_KEY = '0b603efe-6f03-4c3b-bc6a-bc74db6892d6';
+  var WEB3FORMS_URL = 'https://api.web3forms.com/submit';
+  function waLink(text) {
+    return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+  }
+  function safe(v) {
+    return String(v).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
+  }
+  // state: 'error', 'ok' or nothing (neutral, e.g. "Sending…")
+  function setMsg(el, html, state) {
+    if (!el) return;
+    el.innerHTML = html;
+    el.classList.toggle('is-error', state === 'error');
+    el.classList.toggle('is-ok', state === 'ok');
+  }
+  function honeypot(form) {
+    var b = form.querySelector('input[name="botcheck"]');
+    return !!(b && b.checked);
+  }
+  function sendLead(fields, opts) {
+    // FormData keeps this a "simple" CORS request (no preflight), which Web3Forms accepts.
+    var body = new FormData();
+    body.append('access_key', WEB3FORMS_KEY);
+    body.append('subject', opts.subject);
+    body.append('from_name', 'Neha Logistics Website');
+    body.append('Form', opts.formName);
+    body.append('Page', document.title + ' – ' + location.href.split('#')[0]);
+    Object.keys(fields).forEach(function (k) { body.append(k, fields[k]); });
+    if (opts.botcheck) body.append('botcheck', 'true');
+    if (opts.button) { opts.button.disabled = true; opts.button.setAttribute('aria-busy', 'true'); }
+    setMsg(opts.msgEl, 'Sending your request…');
+    return fetch(WEB3FORMS_URL, {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: body
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        if (!r.ok || !j.success) throw new Error(j.message || ('HTTP ' + r.status));
+        return j;
+      });
+    }).then(function () {
+      setMsg(opts.msgEl, opts.okHtml, 'ok');
+      if (opts.onOk) opts.onOk();
+    }, function () {
+      setMsg(opts.msgEl, 'Sorry, the form could not be sent. Please <a href="' + waLink(opts.waText) +
+        '" target="_blank" rel="noopener">send it on WhatsApp</a> or call <a href="tel:+919203209423">92032 09423</a>.', 'error');
+    }).then(function () {
+      if (opts.button) { opts.button.disabled = false; opts.button.removeAttribute('aria-busy'); }
+    });
   }
   function formatDate(v) {
     if (!v) return 'Flexible';
     var p = v.split('-');
     return p.length === 3 ? p[2] + '-' + p[1] + '-' + p[0] : v;
   }
-  // Every quote form (hero card, home quote section, contact page) shares one handler.
-  // Fields used: name, phone, from, to, size (required) and date, msg (optional).
+  // Every quote form (home, contact, service and city pages) shares one handler.
+  // Fields used: name, phone, from, to (required) and size, date, msg (optional).
   function bindQuoteForm(form) {
     var f = form.elements;
     var msgEl = form.querySelector('.form-msg');
+    var btn = form.querySelector('button[type="submit"]');
     if (f.date) {
       var t = new Date();
       f.date.min = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
     }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (btn && btn.disabled) return;
       var name = f.name.value.trim();
       var phone = f.phone.value.replace(/\D/g, '');
       var from = f.from.value.trim();
@@ -292,16 +344,36 @@
       if (!from) { errors.push('pickup location'); f.from.classList.add('is-invalid'); }
       if (!to) { errors.push('delivery location'); f.to.classList.add('is-invalid'); }
       if (errors.length) {
-        msgEl.textContent = 'Please add ' + errors.join(', ') + '.';
-        msgEl.classList.add('is-error');
+        setMsg(msgEl, 'Please add ' + errors.join(', ') + '.', 'error');
         return;
       }
-      msgEl.classList.remove('is-error');
-      msgEl.textContent = 'Opening WhatsApp… If it does not open, call us on 92032 09423.';
-      var notes = f.msg && f.msg.value.trim();
-      openWhatsApp('Hi Neha Logistics, I need a moving quote.\nName: ' + name + '\nMobile: ' + phone +
-        '\nFrom: ' + from + '\nTo: ' + to + '\nMoving: ' + f.size.value +
-        '\nDate: ' + formatDate(f.date ? f.date.value : '') + (notes ? '\nNotes: ' + notes : ''));
+      var size = f.size ? f.size.value : '';
+      var date = formatDate(f.date ? f.date.value : '');
+      var notes = f.msg ? f.msg.value.trim() : '';
+      var waText = 'Hi Neha Logistics, I need a moving quote.\nName: ' + name + '\nMobile: ' + phone +
+        '\nFrom: ' + from + '\nTo: ' + to + '\nMoving: ' + size + '\nDate: ' + date + (notes ? '\nNotes: ' + notes : '');
+      sendLead({
+        'Name': name,
+        'Mobile': '+91 ' + phone,
+        'Moving from': from,
+        'Moving to': to,
+        'What is moving': size || '-',
+        'Pickup date': date,
+        'Notes': notes || '-'
+      }, {
+        formName: 'Quote form',
+        subject: 'New moving quote request: ' + name + ' (' + from + ' to ' + to + ')',
+        botcheck: honeypot(form),
+        msgEl: msgEl,
+        button: btn,
+        waText: waText,
+        okHtml: 'Thank you, ' + safe(name) + '. Your request has reached us and we will call you on ' + phone +
+          ' shortly. Need it faster? <a href="' + waLink(waText) + '" target="_blank" rel="noopener">Send it on WhatsApp</a>.',
+        onOk: function () {
+          form.reset();
+          if (f.size && size) f.size.value = size;
+        }
+      });
     });
     f.phone.addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 10); });
   }
@@ -310,13 +382,29 @@
   var footerForm = document.getElementById('footerForm');
   if (footerForm) {
     var fPhone = document.getElementById('fPhone');
+    var fMsg = document.getElementById('footerMsg');
+    var fBtn = footerForm.querySelector('button[type="submit"]');
     fPhone.addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 10); });
     footerForm.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (fBtn && fBtn.disabled) return;
       var v = fPhone.value.replace(/\D/g, '');
-      if (!/^[6-9]\d{9}$/.test(v)) { fPhone.focus(); fPhone.style.borderColor = '#E8323C'; return; }
+      if (!/^[6-9]\d{9}$/.test(v)) {
+        fPhone.focus(); fPhone.style.borderColor = '#E8323C';
+        setMsg(fMsg, 'Please enter a valid 10-digit mobile number.', 'error');
+        return;
+      }
       fPhone.style.borderColor = '';
-      openWhatsApp('Hi Neha Logistics, please call me back about a move. My number: ' + v);
+      sendLead({ 'Mobile': '+91 ' + v, 'Request': 'Please call me back about a move.' }, {
+        formName: 'Footer call-back box',
+        subject: 'Call-back request: +91 ' + v,
+        botcheck: honeypot(footerForm),
+        msgEl: fMsg,
+        button: fBtn,
+        waText: 'Hi Neha Logistics, please call me back about a move. My number: ' + v,
+        okHtml: 'Thanks! We will call you on ' + v + ' shortly.',
+        onOk: function () { footerForm.reset(); }
+      });
     });
   }
 

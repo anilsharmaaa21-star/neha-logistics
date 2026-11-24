@@ -1,0 +1,76 @@
+{
+ "dest": "Chennai (Egmore)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1233.7,
+   909
+  ],
+  "andheri": [
+   "Andheri",
+   1238.0,
+   911
+  ],
+  "thane": [
+   "Thane",
+   1231.5,
+   898
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1228.4,
+   900
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1208.0,
+   885
+  ],
+  "panvel": [
+   "Panvel",
+   1194.7,
+   872
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Expressway start, Kalamboli",
+   30.4,
+   26,
+   30.4
+  ],
+  [
+   "Expressway start, Kalamboli",
+   "Kolhapur",
+   338.0,
+   276,
+   368.4
+  ],
+  [
+   "Kolhapur",
+   "Bangalore (Electronic City)",
+   633.6,
+   461,
+   1002.0
+  ],
+  [
+   "Bangalore (Electronic City)",
+   "Krishnagiri",
+   76.9,
+   74,
+   1078.8
+  ],
+  [
+   "Krishnagiri",
+   "Chennai (Egmore)",
+   280.4,
+   206,
+   1359.3
+  ]
+ ],
+ "total_km": 1359.3,
+ "total_min": 1044,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

@@ -6,7 +6,7 @@
 <title>About Neha Logistics | Packers and Movers, Kalyan East</title>
 <meta name="description" content="Neha Logistics is a packers and movers firm on Malangad Road, Kalyan East. Where we are, how a quote and a move work, and what our crew does and does not do.">
 <link rel="canonical" href="https://nehalogistics.com/about-us/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#0B0D0C">
 <meta name="geo.region" content="IN-MH">
 <meta name="geo.placename" content="Kalyan, Maharashtra">
@@ -18,14 +18,16 @@
 <meta property="og:title" content="About Neha Logistics, Packers and Movers in Kalyan East">
 <meta property="og:description" content="Neha Logistics is a packers and movers firm on Malangad Road, Kalyan East. Where we are, how a quote and a move work, and what our crew does and does not do.">
 <meta property="og:url" content="https://nehalogistics.com/about-us/">
-<meta property="og:image" content="https://nehalogistics.com/assets/img/og-image.jpg">
+<meta property="og:image" content="https://nehalogistics.com/assets/og/goods-truck-indian-highway.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Neha Logistics packers and movers truck in Mumbai">
+<meta property="og:image:alt" content="Heavy cargo trucks parked on a highway in Deeg, Uttar Pradesh, India, showcasing Indian logistics">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About Neha Logistics, Packers and Movers in Kalyan East">
 <meta name="twitter:description" content="Neha Logistics is a packers and movers firm on Malangad Road, Kalyan East. Where we are, how a quote and a move work, and what our crew does and does not do.">
-<meta name="twitter:image" content="https://nehalogistics.com/assets/img/og-image.jpg">
+<meta name="twitter:image" content="https://nehalogistics.com/assets/og/goods-truck-indian-highway.jpg">
+<meta name="twitter:image:alt" content="Heavy cargo trucks parked on a highway in Deeg, Uttar Pradesh, India, showcasing Indian logistics">
 
 <!-- Icons -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -38,7 +40,7 @@
 
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/clash-display-variable.woff2" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=244b253e">
+<link rel="stylesheet" href="/assets/css/style.css?v=98a33197">
 <script>document.documentElement.classList.add('js');</script>
 
 <!-- Structured data -->
@@ -52,7 +54,12 @@
       "name": "Neha Logistics",
       "alternateName": "Neha Logistics Packers and Movers",
       "url": "https://nehalogistics.com/",
-      "logo": "https://nehalogistics.com/assets/img/icon-512.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nehalogistics.com/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
       "image": [
         "https://nehalogistics.com/assets/img/og-image.jpg",
         "https://nehalogistics.com/assets/img/neha-logistics-truck-mumbai-1400.webp"
@@ -67,6 +74,17 @@
         "Bike transport",
         "Household storage",
         "Goods transport"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.2075,
+        "longitude": 73.14
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=19.2075%2C73.14",
+      "knowsLanguage": [
+        "en",
+        "hi",
+        "mr"
       ],
       "telephone": "+91-9203209423",
       "email": "nehalogisticpackersandmovers@gmail.com",
@@ -255,9 +273,12 @@
       "inLanguage": "en-IN",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://nehalogistics.com/assets/img/og-image.jpg"
+        "url": "https://nehalogistics.com/assets/og/goods-truck-indian-highway.jpg"
       },
       "dateModified": "2026-11-20",
+      "mainEntity": {
+        "@id": "https://nehalogistics.com/#business"
+      },
       "breadcrumb": {
         "@id": "https://nehalogistics.com/about-us/#breadcrumb"
       }
@@ -661,10 +682,12 @@
       <div class="ftr-col ftr-ask">
         <h3>Want a call back?</h3>
         <form class="ftr-form" id="footerForm" novalidate>
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="visually-hidden" for="fPhone">Your mobile number</label>
-          <input id="fPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="Your mobile number">
-          <button type="submit" aria-label="Request a call back on WhatsApp"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" maxlength="10" placeholder="Your mobile number">
+          <button type="submit" aria-label="Request a call back"><svg class="ic"><use href="#i-arrow"/></svg></button>
         </form>
+        <p class="form-msg ftr-form-msg" id="footerMsg" role="status" aria-live="polite"></p>
         <address>
           <strong>Neha Logistics</strong><br>
           Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306<br>
@@ -699,6 +722,6 @@
   <a href="https://wa.me/919203209423?text=Hi%20Neha%20Logistics%2C%20I%20need%20a%20moving%20quote." target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> WhatsApp</a>
   <a href="/contact-us/#quote" class="mobile-bar-cta">Free Quote</a>
 </div>
-<script src="/assets/js/main.js?v=1bf038da" defer></script>
+<script src="/assets/js/main.js?v=702b0061" defer></script>
 </body>
 </html>

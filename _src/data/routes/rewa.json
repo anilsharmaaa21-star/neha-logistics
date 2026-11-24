@@ -1,0 +1,30 @@
+{
+ "slug": "rewa",
+ "dest": [
+  "Rewa (Sirmour Chowk)",
+  24.5436,
+  81.3011
+ ],
+ "waypoints": [
+  [
+   "Samruddhi entry, Amane",
+   19.323,
+   73.1725
+  ],
+  [
+   "Samruddhi end, Nagpur",
+   21.0317,
+   78.9939
+  ],
+  [
+   "Jabalpur bypass",
+   23.235,
+   79.9281
+  ],
+  [
+   "Maihar",
+   24.2492,
+   80.7589
+  ]
+ ]
+}

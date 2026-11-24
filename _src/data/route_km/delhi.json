@@ -1,0 +1,76 @@
+{
+ "dest": "Delhi (Connaught Place)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1335.5,
+   911
+  ],
+  "andheri": [
+   "Andheri",
+   1314.2,
+   892
+  ],
+  "thane": [
+   "Thane",
+   1310.3,
+   890
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1310.3,
+   899
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1328.8,
+   909
+  ],
+  "panvel": [
+   "Panvel",
+   1340.8,
+   914
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Chinchoti, joins NH48",
+   40.8,
+   37,
+   40.8
+  ],
+  [
+   "Chinchoti, joins NH48",
+   "Ahmedabad",
+   450.7,
+   321,
+   491.5
+  ],
+  [
+   "Ahmedabad",
+   "Udaipur bypass",
+   259.9,
+   190,
+   751.4
+  ],
+  [
+   "Udaipur bypass",
+   "Shahjahanpur, Haryana border",
+   549.7,
+   401,
+   1301.1
+  ],
+  [
+   "Shahjahanpur, Haryana border",
+   "Delhi (Connaught Place)",
+   123.1,
+   104,
+   1424.2
+  ]
+ ],
+ "total_km": 1424.2,
+ "total_min": 1053,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

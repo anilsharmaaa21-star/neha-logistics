@@ -1,0 +1,76 @@
+{
+ "dest": "Amravati (Rajkamal Chowk)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   655.2,
+   481
+  ],
+  "andheri": [
+   "Andheri",
+   642.9,
+   472
+  ],
+  "thane": [
+   "Thane",
+   621.1,
+   452
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   614.8,
+   450
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   637.0,
+   469
+  ],
+  "panvel": [
+   "Panvel",
+   645.0,
+   470
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Samruddhi entry, Amane",
+   27.4,
+   23,
+   27.4
+  ],
+  [
+   "Samruddhi entry, Amane",
+   "Samruddhi near Shirdi",
+   190.7,
+   132,
+   218.0
+  ],
+  [
+   "Samruddhi near Shirdi",
+   "Samruddhi, Buldhana district",
+   203.6,
+   140,
+   421.7
+  ],
+  [
+   "Samruddhi, Buldhana district",
+   "Karanja (Lad) interchange",
+   132.8,
+   107,
+   554.5
+  ],
+  [
+   "Karanja (Lad) interchange",
+   "Amravati (Rajkamal Chowk)",
+   60.5,
+   58,
+   614.9
+  ]
+ ],
+ "total_km": 614.9,
+ "total_min": 461,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

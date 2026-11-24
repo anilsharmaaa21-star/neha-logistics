@@ -1,0 +1,47 @@
+{
+ "nashik-godavari-river-bank": {
+  "alt": "The Godavari river in Nashik with stone steps, a small temple and a shelter on the far bank, and apartment blocks behind the trees",
+  "caption": "The Godavari at Nashik. The old city around the river ghats has tight lanes, while newer housing spreads west and south.",
+  "credit_label": "Godavari at Nashik",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "Vinitagangurde",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Godavari-_Nashik.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "kasara-ghat-nh160-igatpuri": {
+  "alt": "A curving two-lane highway with yellow crash barriers climbing green hills in the Kasara ghat near Igatpuri, with a truck and a car on the bend",
+  "caption": "The Kasara ghat climb between Kasara and Igatpuri, the steepest part of the drive and the place where loads must be tied tight.",
+  "credit_label": "Kasara ghat, NH160",
+  "width": 1280,
+  "height": 853,
+  "credit": {
+   "author": "Kashif Pathan",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NH3_Highway_Kasara_Ghat,_Igatpuri,_Maharashtra_India.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "nashik-city-view-from-pandavleni": {
+  "alt": "Nashik city seen from the Pandavleni hill, with trees and a domed building in front and low-rise and mid-rise housing spreading to the hills",
+  "caption": "Nashik from the Pandavleni caves on its southern edge: mostly low and mid-rise buildings, so stairs and lift size matter as much as the gate.",
+  "credit_label": "Nashik from Pandavleni",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Anannyadeb",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Nashik_city_from_the_Pandavlena_Caves.JPG",
+   "changes": "cropped and resized"
+  }
+ }
+}

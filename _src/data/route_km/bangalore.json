@@ -1,0 +1,76 @@
+{
+ "dest": "Bangalore (MG Road)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   991.1,
+   734
+  ],
+  "andheri": [
+   "Andheri",
+   995.4,
+   736
+  ],
+  "thane": [
+   "Thane",
+   988.8,
+   724
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   985.8,
+   725
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   965.3,
+   710
+  ],
+  "panvel": [
+   "Panvel",
+   952.0,
+   697
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Expressway start, Kalamboli",
+   30.4,
+   26,
+   30.4
+  ],
+  [
+   "Expressway start, Kalamboli",
+   "Kolhapur",
+   338.0,
+   276,
+   368.4
+  ],
+  [
+   "Kolhapur",
+   "Belagavi",
+   112.8,
+   80,
+   481.2
+  ],
+  [
+   "Belagavi",
+   "Chitradurga",
+   300.1,
+   224,
+   781.3
+  ],
+  [
+   "Chitradurga",
+   "Bangalore (MG Road)",
+   199.2,
+   151,
+   980.5
+  ]
+ ],
+ "total_km": 980.5,
+ "total_min": 758,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

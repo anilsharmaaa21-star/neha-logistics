@@ -1,0 +1,32 @@
+{
+ "slug": "gujarat",
+ "name": "Gujarat",
+ "updated": "2026-11-20",
+ "dest": [
+  "Ahmedabad (Ashram Road)",
+  23.0327,
+  72.5702
+ ],
+ "waypoints": [
+  [
+   "Chinchoti, joins NH48",
+   19.3858,
+   72.8976
+  ],
+  [
+   "Achhad, Gujarat border",
+   20.219,
+   72.882
+  ],
+  [
+   "Expressway entry near Gandevi",
+   20.8739,
+   73.0739
+  ],
+  [
+   "Vadodara, end of expressway",
+   22.4325,
+   73.0832
+  ]
+ ]
+}

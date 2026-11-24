@@ -1,0 +1,30 @@
+{
+ "slug": "kolkata",
+ "dest": [
+  "Kolkata (Esplanade)",
+  22.5633,
+  88.3504
+ ],
+ "waypoints": [
+  [
+   "Samruddhi end, Nagpur",
+   21.0317,
+   78.9939
+  ],
+  [
+   "Raipur",
+   21.2273,
+   81.6117
+  ],
+  [
+   "Sambalpur",
+   21.481,
+   83.9975
+  ],
+  [
+   "Kharagpur",
+   22.3253,
+   87.2389
+  ]
+ ]
+}

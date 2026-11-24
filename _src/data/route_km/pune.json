@@ -1,0 +1,62 @@
+{
+ "dest": "Pune (Shivajinagar)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   149.0,
+   123
+  ],
+  "andheri": [
+   "Andheri",
+   153.3,
+   124
+  ],
+  "thane": [
+   "Thane",
+   146.8,
+   112
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   143.7,
+   114
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   123.3,
+   99
+  ],
+  "panvel": [
+   "Panvel",
+   110.0,
+   86
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Expressway start, Kalamboli",
+   30.4,
+   26,
+   30.4
+  ],
+  [
+   "Expressway start, Kalamboli",
+   "Lonavala",
+   52.7,
+   39,
+   83.0
+  ],
+  [
+   "Lonavala",
+   "Pune (Shivajinagar)",
+   61.1,
+   50,
+   144.1
+  ]
+ ],
+ "total_km": 144.1,
+ "total_min": 115,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

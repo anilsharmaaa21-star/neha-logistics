@@ -28,6 +28,7 @@ from datetime import date
 from pathlib import Path
 
 import kit
+import seo
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / '_src'
@@ -40,10 +41,13 @@ BUSINESS = {
     "name": "Neha Logistics",
     "alternateName": "Neha Logistics Packers and Movers",
     "url": SITE + "/",
-    "logo": SITE + "/assets/img/icon-512.png",
+    "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/icon-512.png", "width": 512, "height": 512},
     "image": [SITE + "/assets/img/og-image.jpg", SITE + "/assets/img/neha-logistics-truck-mumbai-1400.webp"],
     "description": "Neha Logistics is a Kalyan-based packers and movers company offering home shifting, office relocation, packing and unpacking, car and bike transport, storage and goods transport across Mumbai, Navi Mumbai and Thane, and from Mumbai to cities across India.",
     "knowsAbout": ["Packers and movers", "Home shifting", "Office relocation", "Packing and unpacking", "Car transport", "Bike transport", "Household storage", "Goods transport"],
+    "geo": {"@type": "GeoCoordinates", "latitude": 19.2075, "longitude": 73.14},
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=19.2075%2C73.14",
+    "knowsLanguage": ["en", "hi", "mr"],
     "telephone": "+91-9203209423",
     "email": "nehalogisticpackersandmovers@gmail.com",
     "priceRange": "₹₹",
@@ -93,14 +97,16 @@ BASE = """<!doctype html>
 <meta property="og:title" content="{{og_title}}">
 <meta property="og:description" content="{{description}}">
 <meta property="og:url" content="{{canonical}}">
-<meta property="og:image" content="{{site}}/assets/img/og-image.jpg">
+<meta property="og:image" content="{{og_image}}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Neha Logistics packers and movers truck in Mumbai">
+<meta property="og:image:alt" content="{{og_image_alt}}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{og_title}}">
 <meta name="twitter:description" content="{{description}}">
-<meta name="twitter:image" content="{{site}}/assets/img/og-image.jpg">
+<meta name="twitter:image" content="{{og_image}}">
+<meta name="twitter:image:alt" content="{{og_image_alt}}">
 
 <!-- Icons -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -171,7 +177,8 @@ def parse_page(path):
 
 def finish(meta, content, head_extra='', source='(generated)'):
     """Fill in the defaults every page needs, whether hand-written or generated."""
-    meta.setdefault('robots', 'index, follow, max-image-preview:large')
+    meta.setdefault('robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
+    meta['_updated_set'] = 'updated' in meta
     meta.setdefault('og_title', meta['title'])
     meta.setdefault('page_type', 'WebPage')
     meta.setdefault('body_class', '')
@@ -221,9 +228,20 @@ def schema_for(meta):
         "@type": meta['page_type'], "@id": url + "#webpage", "url": url, "name": meta['title'],
         "description": meta['description'], "isPartOf": {"@id": SITE + "/#website"},
         "about": {"@id": SITE + "/#business"}, "inLanguage": "en-IN",
-        "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + "/assets/img/" + meta.get('primary_image', 'og-image.jpg')},
+        "primaryImageOfPage": {"@type": "ImageObject", "url": meta.get('_primary_image') or SITE + "/assets/img/og-image.jpg"},
         "dateModified": meta['updated']
     }
+    if meta['page_type'] in ('AboutPage', 'ContactPage'):
+        page["mainEntity"] = {"@id": SITE + "/#business"}
+    if meta['page_type'] == 'CollectionPage':
+        # the pages this hub lists, in the order they appear
+        seen = []
+        for href in re.findall(r'<a\b[^>]*href="(/[^"#]*)"', meta['_content']):
+            if href in PAGE_LABELS and href not in seen and href != meta['path'] and href not in ('/', '/contact-us/', '/faq/', '/about-us/'):
+                seen.append(href)
+        if seen:
+            page["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(seen), "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "url": SITE + h, "name": PAGE_LABELS[h]} for i, h in enumerate(seen)]}
     trail = meta.get('breadcrumb') or []
     if trail:
         page["breadcrumb"] = {"@id": url + "#breadcrumb"}
@@ -238,7 +256,8 @@ def schema_for(meta):
             "@type": "Service", "@id": url + "#service", "name": meta['service'], "serviceType": meta['service'],
             "url": url, "description": meta['description'], "provider": {"@id": SITE + "/#business"},
             "areaServed": ([{"@type": "Place", "name": meta['area'][0], "containedInPlace": {"@type": "AdministrativeArea", "name": meta['area'][1] + ", Maharashtra, India"}}]
-                           if meta.get('area') else [{"@type": "City", "name": n} for n in ["Mumbai", "Navi Mumbai", "Thane", "Kalyan"]])
+                           if meta.get('area') else [{"@type": "Place", "name": n} for n in meta['route_area']] if meta.get('route_area')
+                           else [{"@type": "City", "name": n} for n in ["Mumbai", "Navi Mumbai", "Thane", "Kalyan"]])
         })
     for im in meta.get('images') or []:
         # licensed photos: creator, licence and source, so image search can show the credit
@@ -251,7 +270,9 @@ def schema_for(meta):
         # credited stock photos and AI illustrations on root pages (data/images.json)
         graph += kit.image_schema(meta['_content'])
     faqs = faq_items(meta['_content'])
-    if faqs:
+    if faqs and meta['page_type'] == 'FAQPage':
+        page["mainEntity"] = faqs          # the page itself is the FAQPage: one FAQPage only
+    elif faqs:
         graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": faqs})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
 
@@ -286,6 +307,9 @@ def out_path(path):
     return ROOT / path.strip('/') / 'index.html' if path != '/' else ROOT / 'index.html'
 
 
+PAGE_LABELS = {}
+
+
 def build(write=True):
     """Render every page. write=False renders in memory only and returns {path: html} (used by the checkers)."""
     sprite = read(SRC / 'partials' / 'sprite.html').strip()
@@ -298,6 +322,9 @@ def build(write=True):
     if dupes:
         raise SystemExit(f'duplicate paths: {dupes}')
 
+    PAGE_LABELS.clear()
+    PAGE_LABELS.update({p['path']: p.get('sitemap_label', p['title'].split('|')[0].strip()) for p in pages})
+    store = seo.load_lastmod()
     header = kit.expand(header, paths)
     footer = kit.expand(footer, paths)
     for p in pages:
@@ -309,7 +336,12 @@ def build(write=True):
         content = content.replace('{{breadcrumb}}', breadcrumb_html(p))
         content = content.replace('{{sitemap_list}}', sitemap_list(pages))
         content = content.replace('{{credits}}', kit.credits_html(content, p.get('sources') or []))
+        seo.resolve_date(p, content, store, TODAY)   # the date moves only when this page's content changed
+        og_url, og_alt = seo.og_image(p, content, write)
+        hero = seo.hero_stem(content)
+        p['_primary_image'] = f'{SITE}/assets/img/{hero}-1400.webp' if hero and seo.best_file(hero) and seo.best_file(hero).name.endswith('-1400.webp') else og_url
         content = content.replace('{{updated}}', human_date(p['updated']))
+        p['_final'] = content
         content = root_relative(content)
 
         hdr = header
@@ -326,6 +358,8 @@ def build(write=True):
             '{{title}}': esc(p['title']),
             '{{description}}': esc(p['description']),
             '{{og_title}}': esc(p['og_title']),
+            '{{og_image}}': og_url,
+            '{{og_image_alt}}': esc(og_alt),
             '{{canonical}}': SITE + p['path'],
             '{{robots}}': p['robots'],
             '{{site}}': SITE,
@@ -347,22 +381,18 @@ def build(write=True):
         if not write:
             continue
         dest = out_path(p['path'])
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(page_html, encoding='utf-8')
+        changed = seo.write_if_changed(dest, page_html)
+        if not changed:
+            continue
         print(f'  {p["path"]:<34} -> {dest.relative_to(ROOT)}' + (f'  !! leftover tokens {leftover}' if leftover else ''))
 
     if not write:
         return rendered
-    # sitemap.xml
-    urls = []
-    for p in sorted(pages, key=lambda x: (-float(x['priority']), x['path'])):
-        if 'noindex' in p['robots']:
-            continue
-        urls.append(f'  <url>\n    <loc>{SITE}{p["path"]}</loc>\n    <lastmod>{p["updated"]}</lastmod>\n'
-                    f'    <changefreq>{p["changefreq"]}</changefreq>\n    <priority>{p["priority"]}</priority>\n  </url>')
-    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>\n'
-    (ROOT / 'sitemap.xml').write_text(xml, encoding='utf-8')
-    print(f'  sitemap.xml with {len(urls)} URLs')
+    # search and AI files: each is rewritten only when its text changes
+    seo.save_lastmod(store, set(paths))
+    xml, n = seo.sitemap_xml(pages)
+    for name, text in (('sitemap.xml', xml), ('llms.txt', seo.llms_txt(pages)), ('llms-full.txt', seo.llms_full(pages))):
+        print(f'  {name:<14} ' + ('updated' if seo.write_if_changed(ROOT / name, text) else 'unchanged') + (f' ({n} URLs)' if name == 'sitemap.xml' else ''))
     return rendered
 
 

@@ -1,0 +1,76 @@
+{
+ "dest": "Mahad",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   154.0,
+   118
+  ],
+  "andheri": [
+   "Andheri",
+   165.7,
+   129
+  ],
+  "thane": [
+   "Thane",
+   163.0,
+   118
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   159.9,
+   120
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   136.1,
+   103
+  ],
+  "panvel": [
+   "Panvel",
+   126.2,
+   92
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Palaspe Phata",
+   38.0,
+   32,
+   38.0
+  ],
+  [
+   "Palaspe Phata",
+   "Pen bypass",
+   27.7,
+   20,
+   65.6
+  ],
+  [
+   "Pen bypass",
+   "Kolad",
+   48.1,
+   34,
+   113.8
+  ],
+  [
+   "Kolad",
+   "Mangaon",
+   17.7,
+   13,
+   131.4
+  ],
+  [
+   "Mangaon",
+   "Mahad",
+   29.3,
+   22,
+   160.7
+  ]
+ ],
+ "total_km": 160.7,
+ "total_min": 122,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

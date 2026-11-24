@@ -1,0 +1,47 @@
+{
+ "chennai-skyline-houses-and-towers": {
+  "alt": "Chennai spreading to the horizon in low houses and apartment blocks, with office towers and a transmission mast against a blue sky",
+  "caption": "Chennai, a flat coastal city of low houses and newer towers.",
+  "credit_label": "Chennai skyline",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "VtTN",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chennai_Skyline.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "bangalore-chennai-highway-trucks-rocky-hills": {
+  "alt": "A four-lane divided highway curving between rocky hills, with a bus and tanker trucks on the Bangalore to Chennai stretch",
+  "caption": "The Bangalore to Chennai highway runs through rocky hill country before it drops to the coastal plain.",
+  "credit_label": "Bangalore to Chennai highway",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Soham Banerjee",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HIghway_Chennai_Bangalore.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "chennai-apartments-and-metro-from-st-thomas-mount": {
+  "alt": "Office and apartment blocks in Chennai seen from St. Thomas Mount, with an overhead metro line and a long flyover in front",
+  "caption": "Chennai from St. Thomas Mount. Flyovers and metro pillars decide where a loaded truck can turn and stop.",
+  "credit_label": "Chennai from St. Thomas Mount",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Karthikeyan321",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chennai-Skyline-from-Mount.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

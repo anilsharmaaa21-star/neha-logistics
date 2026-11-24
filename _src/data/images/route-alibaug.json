@@ -1,0 +1,47 @@
+{
+ "alibaug-kolaba-fort-shore": {
+  "alt": "Kolaba fort standing in the sea off Alibaug beach at low tide, with wet sand in the foreground under a grey sky",
+  "caption": "Kolaba fort off Alibaug beach at low tide.",
+  "credit_label": "Kolaba fort, Alibaug",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "Chirag Upadhyay",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kolaba_Fort_-_Alibag.JPG",
+   "changes": "cropped and resized"
+  }
+ },
+ "alibaug-karle-khind-road": {
+  "alt": "A two-lane road curving through tall trees and roadside grass at Karle Khind on the way to Alibaug",
+  "caption": "The road climbs through Karle Khind before Alibaug: narrower and slower than the highway, so a long truck takes it gently.",
+  "credit_label": "Karle Khind, Alibaug road",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Dinesh Valke from Thane, India",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Karle_Khind,_Alibag_(51344741966).jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "mandwa-jetty-ferry-boats": {
+  "alt": "Two passenger ferry boats moored at the covered Mandwa jetty, with people on the jetty and a long pier in the distance",
+  "caption": "Passenger boats at Mandwa jetty. Boats suit people and hand luggage; a household goes by road in one truck.",
+  "credit_label": "Mandwa jetty",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Pratishkhedekar",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ferry_boats_at_Mandwa_sporting_PWPI_flags_01.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

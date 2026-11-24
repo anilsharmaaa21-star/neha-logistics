@@ -1,0 +1,47 @@
+{
+ "pune-mula-mutha-river-koregaon-park": {
+  "alt": "The Mula-Mutha river and a road bridge in Pune, with green banks and apartment blocks on the far side under a hazy sky",
+  "caption": "The Mula-Mutha river seen from Koregaon Park, Pune.",
+  "credit_label": "Pune from Koregaon Park",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "Randy Breese",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Pune_city_as_seen_from_The_Westin_Koregaon_Park.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "pune-housing-towers-katraj-view": {
+  "alt": "Residential towers and low-rise buildings spreading across Pune, seen from a terrace near Katraj on a clear day",
+  "caption": "Pune spreads across the plateau in towers and walk-up buildings; access at the new building decides the unloading plan.",
+  "credit_label": "Pune from Katraj",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Khushi jain12",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Katraj_Jain_temple_pune_city_view.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "khandala-ghat-trucks-mumbai-pune-expressway": {
+  "alt": "Tankers and trucks climbing the Mumbai-Pune Expressway through green hills in the Khandala ghat",
+  "caption": "Loaded trucks climb the Khandala ghat in the left lanes of the Expressway, the slowest stretch of the trip.",
+  "credit_label": "Khandala ghat, Expressway",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Raman Patel",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khandala_Ghat,_Mumbai_Pune_Exp_Way_-_panoramio.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

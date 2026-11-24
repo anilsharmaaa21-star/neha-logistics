@@ -1,0 +1,32 @@
+{
+ "slug": "gurgaon",
+ "name": "Gurgaon",
+ "updated": "2026-11-20",
+ "dest": [
+  "Gurgaon (Cyber City)",
+  28.4973,
+  77.0918
+ ],
+ "waypoints": [
+  [
+   "Chinchoti, joins NH48",
+   19.3858,
+   72.8976
+  ],
+  [
+   "Vadodara, end of expressway",
+   22.4325,
+   73.0832
+  ],
+  [
+   "Kishangarh",
+   26.5756,
+   74.8249
+  ],
+  [
+   "Jaipur (Bhankrota)",
+   26.8702,
+   75.6936
+  ]
+ ]
+}

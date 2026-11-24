@@ -1,0 +1,76 @@
+{
+ "dest": "Hyderabad (Abids)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   707.4,
+   531
+  ],
+  "andheri": [
+   "Andheri",
+   711.7,
+   533
+  ],
+  "thane": [
+   "Thane",
+   705.2,
+   521
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   702.1,
+   523
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   681.7,
+   508
+  ],
+  "panvel": [
+   "Panvel",
+   668.4,
+   494
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Expressway start, Kalamboli",
+   30.4,
+   26,
+   30.4
+  ],
+  [
+   "Expressway start, Kalamboli",
+   "Pune (Hadapsar, NH65 start)",
+   124.9,
+   97,
+   155.2
+  ],
+  [
+   "Pune (Hadapsar, NH65 start)",
+   "Solapur bypass",
+   173.0,
+   123,
+   328.2
+  ],
+  [
+   "Solapur bypass",
+   "Humnabad, Karnataka",
+   216.4,
+   153,
+   544.6
+  ],
+  [
+   "Humnabad, Karnataka",
+   "Hyderabad (Abids)",
+   157.5,
+   123,
+   702.1
+  ]
+ ],
+ "total_km": 702.1,
+ "total_min": 523,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

@@ -43,10 +43,12 @@
       <div class="ftr-col ftr-ask">
         <h3>Want a call back?</h3>
         <form class="ftr-form" id="footerForm" novalidate>
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="visually-hidden" for="fPhone">Your mobile number</label>
-          <input id="fPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="Your mobile number">
-          <button type="submit" aria-label="Request a call back on WhatsApp"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" maxlength="10" placeholder="Your mobile number">
+          <button type="submit" aria-label="Request a call back"><svg class="ic"><use href="#i-arrow"/></svg></button>
         </form>
+        <p class="form-msg ftr-form-msg" id="footerMsg" role="status" aria-live="polite"></p>
         <address>
           <strong>Neha Logistics</strong><br>
           Shop No. 2, Jai Malhar Darshan, Malangad Road, Dwarli Gaon, Kalyan, Maharashtra 421306<br>

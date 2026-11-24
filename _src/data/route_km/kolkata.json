@@ -1,0 +1,76 @@
+{
+ "dest": "Kolkata (Esplanade)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1906.3,
+   1357
+  ],
+  "andheri": [
+   "Andheri",
+   1893.9,
+   1348
+  ],
+  "thane": [
+   "Thane",
+   1872.1,
+   1328
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1865.9,
+   1326
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1888.1,
+   1345
+  ],
+  "panvel": [
+   "Panvel",
+   1896.0,
+   1346
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Samruddhi end, Nagpur",
+   733.6,
+   503,
+   733.6
+  ],
+  [
+   "Samruddhi end, Nagpur",
+   "Raipur",
+   300.1,
+   226,
+   1033.7
+  ],
+  [
+   "Raipur",
+   "Sambalpur",
+   277.8,
+   196,
+   1311.5
+  ],
+  [
+   "Sambalpur",
+   "Kharagpur",
+   420.8,
+   299,
+   1732.3
+  ],
+  [
+   "Kharagpur",
+   "Kolkata (Esplanade)",
+   133.6,
+   101,
+   1865.9
+  ]
+ ],
+ "total_km": 1865.9,
+ "total_min": 1326,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

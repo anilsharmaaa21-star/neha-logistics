@@ -1,0 +1,76 @@
+{
+ "dest": "Bhopal (New Market)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   844.5,
+   630
+  ],
+  "andheri": [
+   "Andheri",
+   832.1,
+   621
+  ],
+  "thane": [
+   "Thane",
+   810.3,
+   601
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   804.1,
+   599
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   826.3,
+   618
+  ],
+  "panvel": [
+   "Panvel",
+   834.2,
+   619
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Mumbai-Nashik highway, Padgha",
+   27.0,
+   22,
+   27.0
+  ],
+  [
+   "Mumbai-Nashik highway, Padgha",
+   "Dhule",
+   269.8,
+   190,
+   296.8
+  ],
+  [
+   "Dhule",
+   "Khalghat, Narmada bridge",
+   173.3,
+   122,
+   470.1
+  ],
+  [
+   "Khalghat, Narmada bridge",
+   "Dewas",
+   126.7,
+   104,
+   596.9
+  ],
+  [
+   "Dewas",
+   "Bhopal (New Market)",
+   153.6,
+   179,
+   750.5
+  ]
+ ],
+ "total_km": 750.5,
+ "total_min": 617,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

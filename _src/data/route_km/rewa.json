@@ -1,0 +1,76 @@
+{
+ "dest": "Rewa (Sirmour Chowk)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1298.2,
+   908
+  ],
+  "andheri": [
+   "Andheri",
+   1285.9,
+   899
+  ],
+  "thane": [
+   "Thane",
+   1264.1,
+   878
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1257.8,
+   876
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1280.0,
+   896
+  ],
+  "panvel": [
+   "Panvel",
+   1288.0,
+   897
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Samruddhi entry, Amane",
+   27.4,
+   23,
+   27.4
+  ],
+  [
+   "Samruddhi entry, Amane",
+   "Samruddhi end, Nagpur",
+   712.8,
+   484,
+   740.2
+  ],
+  [
+   "Samruddhi end, Nagpur",
+   "Jabalpur bypass",
+   301.3,
+   213,
+   1041.5
+  ],
+  [
+   "Jabalpur bypass",
+   "Maihar",
+   152.6,
+   109,
+   1194.1
+  ],
+  [
+   "Maihar",
+   "Rewa (Sirmour Chowk)",
+   70.4,
+   52,
+   1264.5
+  ]
+ ],
+ "total_km": 1264.5,
+ "total_min": 881,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

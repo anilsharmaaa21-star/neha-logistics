@@ -1,0 +1,76 @@
+{
+ "dest": "Jabalpur (railway station)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1073.1,
+   748
+  ],
+  "andheri": [
+   "Andheri",
+   1060.8,
+   739
+  ],
+  "thane": [
+   "Thane",
+   1038.9,
+   718
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1032.7,
+   716
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1054.9,
+   736
+  ],
+  "panvel": [
+   "Panvel",
+   1062.8,
+   737
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Samruddhi entry, Amane",
+   27.4,
+   23,
+   27.4
+  ],
+  [
+   "Samruddhi entry, Amane",
+   "Samruddhi end, Nagpur",
+   712.8,
+   484,
+   740.2
+  ],
+  [
+   "Samruddhi end, Nagpur",
+   "Seoni",
+   151.2,
+   109,
+   891.4
+  ],
+  [
+   "Seoni",
+   "Lakhnadon",
+   61.1,
+   46,
+   952.5
+  ],
+  [
+   "Lakhnadon",
+   "Jabalpur (railway station)",
+   88.1,
+   66,
+   1040.6
+  ]
+ ],
+ "total_km": 1040.6,
+ "total_min": 728,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

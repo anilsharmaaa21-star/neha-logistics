@@ -1,0 +1,32 @@
+{
+ "slug": "delhi",
+ "name": "Delhi",
+ "updated": "2026-11-20",
+ "dest": [
+  "Delhi (Connaught Place)",
+  28.6318,
+  77.2194
+ ],
+ "waypoints": [
+  [
+   "Chinchoti, joins NH48",
+   19.3858,
+   72.8976
+  ],
+  [
+   "Ahmedabad",
+   22.9882,
+   72.6287
+  ],
+  [
+   "Udaipur bypass",
+   24.5978,
+   73.7889
+  ],
+  [
+   "Shahjahanpur, Haryana border",
+   27.9914,
+   76.4512
+  ]
+ ]
+}

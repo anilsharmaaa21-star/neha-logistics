@@ -1,0 +1,32 @@
+{
+ "slug": "prayagraj",
+ "name": "Prayagraj",
+ "updated": "2026-11-20",
+ "dest": [
+  "Prayagraj (Civil Lines)",
+  25.4523,
+  81.833
+ ],
+ "waypoints": [
+  [
+   "Nashik highway, Padgha",
+   19.3643,
+   73.1757
+  ],
+  [
+   "Nagpur ring road",
+   21.0692,
+   79.1321
+  ],
+  [
+   "Jabalpur bypass",
+   23.2386,
+   79.945
+  ],
+  [
+   "Rewa",
+   24.5519,
+   81.3455
+  ]
+ ]
+}

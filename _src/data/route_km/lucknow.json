@@ -1,0 +1,76 @@
+{
+ "dest": "Lucknow (Hazratganj)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1454.5,
+   1057
+  ],
+  "andheri": [
+   "Andheri",
+   1492.0,
+   1057
+  ],
+  "thane": [
+   "Thane",
+   1420.4,
+   1027
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1414.1,
+   1025
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1436.3,
+   1045
+  ],
+  "panvel": [
+   "Panvel",
+   1444.3,
+   1046
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Nashik highway, Padgha",
+   28.5,
+   23,
+   28.5
+  ],
+  [
+   "Nashik highway, Padgha",
+   "Indore bypass",
+   533.1,
+   387,
+   561.6
+  ],
+  [
+   "Indore bypass",
+   "Sagar",
+   408.0,
+   303,
+   969.6
+  ],
+  [
+   "Sagar",
+   "Kanpur",
+   372.2,
+   265,
+   1341.9
+  ],
+  [
+   "Kanpur",
+   "Lucknow (Hazratganj)",
+   74.6,
+   51,
+   1416.5
+  ]
+ ],
+ "total_km": 1416.5,
+ "total_min": 1030,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

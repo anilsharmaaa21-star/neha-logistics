@@ -1,0 +1,32 @@
+{
+ "slug": "indore",
+ "name": "Indore",
+ "updated": "2026-11-20",
+ "dest": [
+  "Indore (Rajwada)",
+  22.7185,
+  75.8556
+ ],
+ "waypoints": [
+  [
+   "Mumbai-Nashik highway, Padgha",
+   19.3652,
+   73.1756
+  ],
+  [
+   "Nashik",
+   19.9937,
+   73.7962
+  ],
+  [
+   "Dhule",
+   20.8913,
+   74.7959
+  ],
+  [
+   "Bijasan ghat, MP border",
+   21.5662,
+   75.052
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "kanpur-ganga-river-bithoor-boats": {
+  "alt": "Passenger boats with blue canopies moored on the Ganga at Bithoor near Kanpur, with people on the bank and a long bridge across the river",
+  "caption": "The Ganga at Bithoor, on the northern edge of Kanpur.",
+  "credit_label": "Ganga at Bithoor",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "Utkarsh Nandan Oreya",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ganga_river_at_bithoor_Kanpur.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "kanpur-city-street-and-rooftops": {
+  "alt": "A tree-lined main road in Kanpur seen from a balcony, with buses, cars, a fuel station roof and low buildings stretching to the horizon",
+  "caption": "A main road in Kanpur. Wide roads like this take a big truck; older lanes behind them often need a smaller vehicle.",
+  "credit_label": "Kanpur street view",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Imsaransh12",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kanpur_City.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "jhansi-city-view-from-fort": {
+  "alt": "A stone bastion of Jhansi fort on a rocky hill, with houses of Jhansi city spreading below it in the haze",
+  "caption": "Jhansi fort above the city. At Jhansi the route enters Uttar Pradesh and turns onto NH27 for Kanpur.",
+  "credit_label": "Jhansi fort and city",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Shahrukhalam334",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jhansi_fort_and_view_of_jhansi_city.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

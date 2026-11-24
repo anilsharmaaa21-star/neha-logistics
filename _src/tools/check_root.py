@@ -2,6 +2,8 @@
 
   python _src/tools/check_root.py home-shifting-services      (one or more slugs)
   python _src/tools/check_root.py all
+  python _src/tools/check_root.py pune           (a route page: the slug after "mumbai-to-")
+  python _src/tools/check_root.py routes         (every route page that exists)
   python _src/tools/check_root.py faq --sections     (also prints the words in each section)
 
 Renders the whole site in memory (nothing is written, so it is safe to run while
@@ -48,6 +50,8 @@ PAGES = {
     '/cancellation-refund-policy/': (None, 'policy'),
     '/disclaimer/': (None, 'policy'),
 }
+for _city, _slug, *_ in kit.PLACES['routes']:   # route pages: /packers-and-movers-mumbai-to-{slug}/
+    PAGES[kit.route_path(_slug)] = (f'mumbai to {_city.lower()}', 'route')
 MIN_W, MAX_W = 1400, 1600
 SECTIONS = False
 GENERIC_ANCHORS = {'click here', 'here', 'read more', 'learn more', 'this page', 'this link', 'more', 'link', 'page', 'see more', 'know more'}
@@ -214,8 +218,11 @@ def run(targets):
     # fixed sentences of the service-page template count as shared text
     svc = {f'/{x["slug"]}/' for x in kit.SERVICES}
     shared |= {s for s, ps in index.items() if len(svc & set(ps)) >= len(svc) - 1}
-    kit_src = html.unescape((SRC / 'kit.py').read_text(encoding='utf-8'))
-    shared |= {s for s in index if s in kit_src}   # sentences written into the templates themselves
+    def norm(t):   # tags out, spaces collapsed, no space before punctuation
+        t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(t)))
+        return re.sub(r' ([,.;:!?])', r'\1', t).strip()
+    kit_src = norm(''.join((SRC / f).read_text(encoding='utf-8') for f in ('kit.py', 'route.py', 'city.py')))
+    shared |= {s for s in index if norm(s) in kit_src}   # sentences written into the templates themselves
     fig_pages = defaultdict(set)   # a photo shown as a captioned figure on two root pages
     for p in PAGES:
         if p in pages:
@@ -257,5 +264,12 @@ if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if a != '--sections'] or ['all']
     # accept "faq", "/faq/" and the "C:/Program Files/Git/faq/" that Git Bash makes of "/faq/"
     norm = lambda a: '/' + re.sub(r'^.*?/Git/', '', a.replace('\\', '/')).strip('/') + '/'
-    targets = list(PAGES) if args == ['all'] else [norm(a) for a in args]
+    def norm2(a):
+        p = norm(a)
+        return p if p in PAGES or p.startswith('/packers-and-movers-') else kit.route_path(p.strip('/'))
+    built = set(build.build(write=False)) if args in (['all'], ['routes']) else set()
+    if args == ['routes']:
+        targets = [p for p in PAGES if PAGES[p][1] == 'route' and p in built]
+    else:
+        targets = [p for p in PAGES if p in built or PAGES[p][1] != 'route'] if args == ['all'] else [norm2(a) for a in args]
     sys.exit(1 if run(targets) else 0)

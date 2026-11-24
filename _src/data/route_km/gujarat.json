@@ -1,0 +1,76 @@
+{
+ "dest": "Ahmedabad (Ashram Road)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   517.0,
+   379
+  ],
+  "andheri": [
+   "Andheri",
+   495.7,
+   359
+  ],
+  "thane": [
+   "Thane",
+   491.8,
+   358
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   491.8,
+   367
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   510.3,
+   376
+  ],
+  "panvel": [
+   "Panvel",
+   522.3,
+   382
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Chinchoti, joins NH48",
+   40.8,
+   37,
+   40.8
+  ],
+  [
+   "Chinchoti, joins NH48",
+   "Achhad, Gujarat border",
+   102.7,
+   72,
+   143.5
+  ],
+  [
+   "Achhad, Gujarat border",
+   "Expressway entry near Gandevi",
+   84.0,
+   62,
+   227.5
+  ],
+  [
+   "Expressway entry near Gandevi",
+   "Vadodara, end of expressway",
+   182.7,
+   125,
+   410.2
+  ],
+  [
+   "Vadodara, end of expressway",
+   "Ahmedabad (Ashram Road)",
+   91.5,
+   73,
+   501.7
+  ]
+ ],
+ "total_km": 501.7,
+ "total_min": 369,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

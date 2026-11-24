@@ -1,0 +1,32 @@
+{
+ "slug": "bhopal",
+ "name": "Bhopal",
+ "updated": "2026-11-20",
+ "dest": [
+  "Bhopal (New Market)",
+  23.2352,
+  77.4003
+ ],
+ "waypoints": [
+  [
+   "Mumbai-Nashik highway, Padgha",
+   19.3652,
+   73.1756
+  ],
+  [
+   "Dhule",
+   20.8913,
+   74.7959
+  ],
+  [
+   "Khalghat, Narmada bridge",
+   22.1738,
+   75.4568
+  ],
+  [
+   "Dewas",
+   22.9638,
+   76.055
+  ]
+ ]
+}

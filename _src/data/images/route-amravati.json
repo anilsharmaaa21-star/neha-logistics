@@ -1,0 +1,47 @@
+{
+ "amravati-city-view-from-hill": {
+  "alt": "Amravati seen from a forested hill at dusk, with a lake and low buildings under a cloudy sky and rays of evening light",
+  "caption": "Amravati from a hilltop, with the city low on the horizon beyond the forest.",
+  "credit_label": "Amravati from a hill",
+  "width": 1400,
+  "height": 875,
+  "credit": {
+   "author": "Ankitfunk",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amravati_City_Form_peak.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "samruddhi-expressway-concrete-lanes": {
+  "alt": "Empty concrete lanes of the Samruddhi expressway running straight across flat open country, with crash barriers, power lines and one truck far ahead",
+  "caption": "Most of the drive to Amravati is long, straight expressway like this, where a goods vehicle keeps to 80 km/h.",
+  "credit_label": "Samruddhi expressway",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Amitbalani",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samruddhi_Expressway.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "amravati-city-road-bus-traffic": {
+  "alt": "A red state transport bus, a car and cyclists on a divided city road in Amravati, with shops and an old temple spire behind",
+  "caption": "A main road in Amravati; on busy roads like this the truck may park while a smaller vehicle reaches the lane.",
+  "credit_label": "Amravati city road",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Ashish Bijwe",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amravati-City-Bus.jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

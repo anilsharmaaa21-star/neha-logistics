@@ -470,7 +470,7 @@ def city_page(c, paths):
         cr = im['credit']
         schema_imgs.append({'file': im['file'] + '-1400.webp', 'caption': im.get('caption') or im['alt'], 'author': cr['author'],
                             'license': cr.get('license_url') or cr['source_url'], 'source_url': cr['source_url'],
-                            'credit': f'{cr["author"]} / {cr["source"]}'})
+                            'credit': f'{cr["author"]} / {cr["source"]}', 'alt': im['alt']})
     meta = {
         'path': path, 'title': c['title'], 'description': c['description'],
         'og_title': f'Packers and Movers in {c["name"]} | Neha Logistics',

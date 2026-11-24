@@ -1,0 +1,76 @@
+{
+ "dest": "Indore (Rajwada)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   597.6,
+   443
+  ],
+  "andheri": [
+   "Andheri",
+   585.2,
+   435
+  ],
+  "thane": [
+   "Thane",
+   563.4,
+   414
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   557.2,
+   412
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   579.4,
+   432
+  ],
+  "panvel": [
+   "Panvel",
+   587.3,
+   432
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Mumbai-Nashik highway, Padgha",
+   27.0,
+   22,
+   27.0
+  ],
+  [
+   "Mumbai-Nashik highway, Padgha",
+   "Nashik",
+   113.7,
+   80,
+   140.7
+  ],
+  [
+   "Nashik",
+   "Dhule",
+   156.1,
+   110,
+   296.8
+  ],
+  [
+   "Dhule",
+   "Bijasan ghat, MP border",
+   87.7,
+   62,
+   384.5
+  ],
+  [
+   "Bijasan ghat, MP border",
+   "Indore (Rajwada)",
+   172.7,
+   138,
+   557.2
+  ]
+ ],
+ "total_km": 557.2,
+ "total_min": 412,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

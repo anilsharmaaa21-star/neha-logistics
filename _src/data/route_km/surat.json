@@ -1,0 +1,76 @@
+{
+ "dest": "Surat (Athwa Gate)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   291.8,
+   216
+  ],
+  "andheri": [
+   "Andheri",
+   270.5,
+   197
+  ],
+  "thane": [
+   "Thane",
+   266.6,
+   195
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   266.6,
+   204
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   285.1,
+   213
+  ],
+  "panvel": [
+   "Panvel",
+   297.1,
+   219
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Bhiwandi",
+   14.8,
+   13,
+   14.8
+  ],
+  [
+   "Bhiwandi",
+   "Manor, joins NH48",
+   62.1,
+   55,
+   76.8
+  ],
+  [
+   "Manor, joins NH48",
+   "Achhad, Gujarat border",
+   59.3,
+   42,
+   136.1
+  ],
+  [
+   "Achhad, Gujarat border",
+   "Navsari",
+   100.3,
+   72,
+   236.5
+  ],
+  [
+   "Navsari",
+   "Surat (Athwa Gate)",
+   32.6,
+   25,
+   269.1
+  ]
+ ],
+ "total_km": 269.1,
+ "total_min": 207,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

@@ -5,7 +5,7 @@ Used by build.py. Two ways to use it:
 1. Tokens inside any page in _src/pages (hand-written pages):
      {{service_cards}}     photo cards for the six services (links to the service pages)
      {{steps}}             the four "how it works" cards
-     {{quote_section}}     dark quote panel with the WhatsApp form (id="quote")
+     {{quote_section}}     dark quote panel with the quote form (Web3Forms email) (id="quote")
      {{quote_options}}     just the <option> list for a hand-written form
      {{cta_band}}          photo call-to-action band
      {{area_groups}}       the three area blocks with locality chips (hub page)
@@ -109,6 +109,7 @@ def quote_section(selected='Local household', title='Get a Free Moving Quote in 
       </ul>
     </div>
     <form class="quote-form rv" id="quoteForm" data-quote-form novalidate>
+      <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="field"><label for="qName">Your name</label><input id="qName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Patil" required></div>
       <div class="field"><label for="qPhone">Mobile number</label><input id="qPhone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile" pattern="[0-9]{{10}}" maxlength="10" required></div>
       <div class="field"><label for="qFrom">Pickup from</label><input id="qFrom" name="from" type="text" placeholder="e.g. Andheri East" required></div>
@@ -116,7 +117,7 @@ def quote_section(selected='Local household', title='Get a Free Moving Quote in 
       <div class="field"><label for="qSize">What are you moving?</label><select id="qSize" name="size">{quote_options(selected)}</select></div>
       <div class="field"><label for="qDate">Pickup date</label><input id="qDate" name="date" type="date"></div>
       <div class="field field--full"><label for="qMsg">Anything else? <span class="opt">(optional)</span></label><textarea id="qMsg" name="msg" rows="2" placeholder="Home size, floor, lift, big items, or the goods and their weight…"></textarea></div>
-      <button class="btn btn-black btn-block field--full" type="submit"><svg class="ic"><use href="#i-whatsapp"/></svg> Get free quote on WhatsApp</button>
+      <button class="btn btn-black btn-block field--full" type="submit">Get my free quote <svg class="ic"><use href="#i-arrow"/></svg></button>
       <p class="form-msg field--full" id="formMsg" role="status" aria-live="polite"></p>
     </form>
   </div>
@@ -793,5 +794,9 @@ def service_page(s):
 
 def generated_pages():
     import city  # city pages live in city.py (one JSON per locality in data/cities)
+    import route  # route pages live in route.py (one JSON per route in data/routes)
     out = [service_page(s) for s in SERVICES]
-    return out + city.pages([m['path'] for m, _ in out])
+    svc_paths = [m['path'] for m, _ in out]
+    routes = route.pages(svc_paths)
+    out += city.pages(svc_paths + [m['path'] for m, _ in routes])   # city pages link the route pages that exist
+    return out + routes

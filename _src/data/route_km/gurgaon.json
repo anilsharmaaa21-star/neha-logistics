@@ -1,0 +1,76 @@
+{
+ "dest": "Gurgaon (Cyber City)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   1317.6,
+   896
+  ],
+  "andheri": [
+   "Andheri",
+   1296.3,
+   877
+  ],
+  "thane": [
+   "Thane",
+   1292.5,
+   875
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   1292.5,
+   884
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   1311.0,
+   894
+  ],
+  "panvel": [
+   "Panvel",
+   1322.9,
+   899
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Chinchoti, joins NH48",
+   40.8,
+   37,
+   40.8
+  ],
+  [
+   "Chinchoti, joins NH48",
+   "Vadodara, end of expressway",
+   369.4,
+   259,
+   410.2
+  ],
+  [
+   "Vadodara, end of expressway",
+   "Kishangarh",
+   576.6,
+   427,
+   986.8
+  ],
+  [
+   "Kishangarh",
+   "Jaipur (Bhankrota)",
+   95.3,
+   74,
+   1082.1
+  ],
+  [
+   "Jaipur (Bhankrota)",
+   "Gurgaon (Cyber City)",
+   285.9,
+   197,
+   1367.9
+  ]
+ ],
+ "total_km": 1367.9,
+ "total_min": 994,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

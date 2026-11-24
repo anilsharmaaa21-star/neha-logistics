@@ -1,0 +1,76 @@
+{
+ "dest": "Nagpur (Zero Mile)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   794.0,
+   551
+  ],
+  "andheri": [
+   "Andheri",
+   781.7,
+   542
+  ],
+  "thane": [
+   "Thane",
+   759.8,
+   521
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   753.6,
+   519
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   775.8,
+   539
+  ],
+  "panvel": [
+   "Panvel",
+   783.7,
+   540
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Samruddhi entry, Amane",
+   27.4,
+   23,
+   27.4
+  ],
+  [
+   "Samruddhi entry, Amane",
+   "Chhatrapati Sambhajinagar",
+   275.3,
+   185,
+   302.6
+  ],
+  [
+   "Chhatrapati Sambhajinagar",
+   "Samruddhi, Buldhana district",
+   119.1,
+   86,
+   421.7
+  ],
+  [
+   "Samruddhi, Buldhana district",
+   "Samruddhi near Wardha",
+   252.8,
+   180,
+   674.5
+  ],
+  [
+   "Samruddhi near Wardha",
+   "Nagpur (Zero Mile)",
+   79.2,
+   55,
+   753.7
+  ]
+ ],
+ "total_km": 753.7,
+ "total_min": 530,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}

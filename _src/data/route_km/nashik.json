@@ -1,0 +1,69 @@
+{
+ "dest": "Nashik (CBS)",
+ "origins": {
+  "csmt": [
+   "South Mumbai (CSMT)",
+   181.8,
+   135
+  ],
+  "andheri": [
+   "Andheri",
+   169.4,
+   127
+  ],
+  "thane": [
+   "Thane",
+   147.6,
+   106
+  ],
+  "office": [
+   "Our office, Kalyan East",
+   141.4,
+   104
+  ],
+  "nerul": [
+   "Nerul, Navi Mumbai",
+   163.6,
+   123
+  ],
+  "panvel": [
+   "Panvel",
+   171.5,
+   124
+  ]
+ },
+ "legs": [
+  [
+   "Our office, Kalyan East",
+   "Padgha, Nashik highway",
+   27.0,
+   22,
+   27.0
+  ],
+  [
+   "Padgha, Nashik highway",
+   "Kasara",
+   52.2,
+   37,
+   79.2
+  ],
+  [
+   "Kasara",
+   "Igatpuri",
+   16.3,
+   12,
+   95.5
+  ],
+  [
+   "Igatpuri",
+   "Nashik (CBS)",
+   45.8,
+   33,
+   141.4
+  ]
+ ],
+ "total_km": 141.4,
+ "total_min": 104,
+ "_built": "2026-11-20",
+ "_source": "OSRM (router.project-osrm.org) on OpenStreetMap road data. origins: [label, km, free-flow minutes]; legs: [from, to, km, free-flow minutes, cumulative km]."
+}
