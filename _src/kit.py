@@ -127,11 +127,8 @@ def quote_section(selected='Local household', title='Get a Free Moving Quote in 
 
 def sidebar_quote(selected='Local household'):
     """Compact quote form for the sticky sidebar on blog posts ({{sidebar_quote}}). Same handler as the big form."""
-    return f'''<aside class="post-aside" aria-labelledby="sq-title">
+    return f'''<aside class="post-aside" aria-label="Free moving quote">
   <div class="side-quote" id="quote">
-    <p class="side-quote-label"><span></span>Free moving quote</p>
-    <h2 id="sq-title" class="side-quote-title">Planning a move? Get a written price.</h2>
-    <p class="side-quote-text">Share both addresses. We call back with a price and a vehicle that suits your lanes and the truck hours.</p>
     <form class="side-quote-form" data-quote-form data-form-name="Blog sidebar form" novalidate>
       <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="field"><label for="sqName">Your name</label><input id="sqName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Patil" required></div>

@@ -1146,10 +1146,6 @@ ol.cprose-list { list-style: decimal; }
 .post-grid .post-body { max-width: 820px; margin-inline: 0; }
 .post-aside { position: relative; }
 .side-quote { position: sticky; top: 96px; max-height: calc(100vh - 116px); overflow-y: auto; scrollbar-width: thin; padding: 26px 24px 22px; border-radius: var(--r); background: var(--ink); color: rgba(255, 255, 255, .78); box-shadow: 0 40px 80px -48px rgba(11, 13, 12, .7); }
-.side-quote-label { display: flex; align-items: center; gap: 9px; margin: 0 0 12px; font-size: .74rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
-.side-quote-label span { width: 8px; height: 8px; border-radius: 50%; background: #3DB2FF; }
-.side-quote-title { margin: 0 0 8px; font-size: 1.45rem; line-height: 1.12; color: #fff; }
-.side-quote-text { margin: 0 0 18px; font-size: .9rem; line-height: 1.55; }
 .side-quote-form { display: grid; gap: 12px; }
 .side-quote-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .side-quote .field { gap: 5px; }
