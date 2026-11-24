@@ -986,7 +986,7 @@ Traffic rules, lifts and the things that change a plan on the day.
 
 **Q:** When can a big truck enter Mumbai?
 
-Since 1 February 2026 the Mumbai Traffic Police keep heavy vehicles off city roads from 8 to 11 am and 5 to 9 pm, and South Mumbai takes them only from midnight to 7 am. Mini tempos and pickups are light vehicles, which is why daytime city moves often use them. The truck hours for every zone are charted on our [full truck load page](https://nehalogistics.com/full-truck-load-transport/).
+Since 1 February 2026 the Mumbai Traffic Police keep heavy vehicles off city roads from 8 to 11 am and 5 to 9 pm, and South Mumbai takes them only from midnight to 7 am. Mini tempos and pickups are light vehicles, which is why daytime city moves often use them. The truck hours for every zone are charted on our [full truck load page](https://nehalogistics.com/full-truck-load-transport/), and our [guide to heavy vehicle no entry timings](https://nehalogistics.com/blog/no-entry-timing-heavy-vehicles-mumbai/) shows which moving trucks count as heavy.
 
 **Q:** What if the lift stops working on the day?
 
@@ -18721,6 +18721,291 @@ More moves from Mumbai to north and central India.
 - [CGST Rules, rule 138(14) and Annexure (used personal and household effects), CBIC](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html)
 
 - [PIB, Ministry of Road Transport and Highways, Bharat series and the 12-month re-registration rule](https://pib.gov.in/PressReleasePage.aspx?PRID=1749764)
+
+---
+
+URL: https://nehalogistics.com/blog/
+Title: Moving Guides for Mumbai, Thane and Navi Mumbai | Blog
+Updated: 2026-11-24
+Summary: Moving guides from the Neha Logistics team in Kalyan East: truck hours, vehicle sizes and shifting rules for Mumbai, Thane and Navi Mumbai, with our own data.
+
+# Moving Guides for the Mumbai Region
+
+Notes from the crews and planners at our Kalyan East office: the truck rules, road distances and building practices that decide how a move in Mumbai, Thane and Navi Mumbai actually runs. Each guide shows where its figures come from.
+
+## Latest Guides
+
+Moving guides 24 November 2026
+
+### [No Entry Timing for Heavy Vehicles in Mumbai: A House Shifting Guide](https://nehalogistics.com/blog/no-entry-timing-heavy-vehicles-mumbai/)
+
+The 2026 truck hours for Mumbai, South Mumbai, Thane and Navi Mumbai, which moving vehicles count as heavy under the Motor Vehicles Act, and open hours worked out for 300 local moves from our road dataset.
+
+[Read the guide](https://nehalogistics.com/blog/no-entry-timing-heavy-vehicles-mumbai/)
+
+## Planning a Move? Let's Make It Easy.
+
+Tell us what you are moving and where. We will share a clear, written quote before anything is booked.
+
+[Get a free quote](https://nehalogistics.com/contact-us/#quote) Call 92032 09423
+
+---
+
+URL: https://nehalogistics.com/blog/no-entry-timing-heavy-vehicles-mumbai/
+Title: No Entry Timing for Heavy Vehicles in Mumbai (2026 Guide)
+Updated: 2026-11-24
+Summary: Mumbai's no entry timing for heavy vehicles in 2026, with Thane and Navi Mumbai, explained for house shifting: which trucks it covers and when to load.
+
+# No Entry Timing for Heavy Vehicles in Mumbai: A House Shifting Guide
+
+The no entry timing for heavy vehicles in Mumbai changed on 1 February 2026. Here is what the order covers, how Thane and Navi Mumbai differ, and how we plan a move around it, with road data from the 25 localities we serve.
+
+By the Neha Logistics planning team, Kalyan East Published 24 November 2026 Updated 24 November 2026 9 min read
+
+Short answer
+
+Since 1 February 2026 the Mumbai Traffic Police keep heavy vehicles off city roads from 8 am to 11 am and from 5 pm to 9 pm. In South Mumbai a heavy vehicle may enter only between midnight and 7 am, and the Eastern Freeway is closed to heavy vehicles all day. Vehicles carrying essential goods such as milk and vegetables are exempt. The mini tempos, pickups and most 14 ft trucks that carry a 1 BHK or 2 BHK home are light vehicles, so the order does not touch them.
+
+In this guide
+
+- Timings by area
+
+- Is your moving truck a heavy vehicle?
+
+- Our data: open hours on 12 common moves
+
+- South Mumbai
+
+- Thane, Kalyan and Dombivli
+
+- Navi Mumbai and the toll nakas
+
+- How we plan a moving day
+
+- Questions people ask
+
+## No entry timing for heavy vehicles in Mumbai, Thane and Navi Mumbai
+
+Three police commissionerates cover the roads our crews drive, and each handles trucks differently. Mumbai has a standing daily order. Thane and Navi Mumbai, as far as we could find, issue orders for a few weeks at a time or for single festival and VIP days. Here are the rules as we found them in November 2026.
+
+Table: Heavy vehicle hours in the Mumbai region, November 2026
+
+| Area | Heavy trucks barred | Heavy trucks may run | Status |
+| --- | --- | --- | --- |
+| Mumbai city and suburbs | 8 to 11 am and 5 to 9 pm | Midnight to 8 am, 11 am to 5 pm, 9 pm to midnight | Standing order since 1 Feb 2026 |
+| South Mumbai | 7 am to midnight | Midnight to 7 am | Standing order since 1 Feb 2026 |
+| Eastern Freeway | At all hours | Never | Standing ban |
+| Thane, Kalyan, Dombivli, Badlapur | Only while a temporary order runs; the 2025 order barred multi-axle trucks 6 to 11 am and 5 to 11 pm | Any hour when no order runs | No standing daily ban found |
+| Navi Mumbai and Panvel | Event days only | Any hour on normal days | No standing daily ban found |
+
+The Free Press Journal reported the Mumbai morning ban as 8 to 11 am. Lokmat Times gave 7 to 11 am. We plan as if 7 am to 11 am is closed, and we check the traffic police's posts the day before a move.
+
+The same rules, drawn as a 24-hour day:
+
+When heavy trucks may run in the Mumbai region Police limits on heavy and multi-axle trucks by area, midnight to midnight. Mini tempos and pickups are light vehicles.
+
+Heavy trucks in South Mumbai
+
+Heavy trucks allowed No heavy trucks, 7 am to midnight
+
+Heavy trucks in Mumbai city
+
+8 to 11 am 5 to 9 pm
+
+Multi-axle trucks, Thane police limits
+
+6 to 11 am 5 to 11 pm
+
+Heavy trucks, Navi Mumbai police limits
+
+No fixed daily ban found. Event-day orders are announced separately.
+
+Sources: [Free Press Journal, 30 Jan 2026: Mumbai heavy-vehicle hours from 1 February](https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not), [Free Press Journal, 20 Sep 2025: Thane peak-hour order for multi-axle vehicles](https://www.freepressjournal.in/mumbai/thane-traffic-police-restricts-heavy-vehicles-during-peak-hours-to-ease-congestion-until-october-2-check-timings-restrictions-more), [Free Press Journal, Oct 2025: an event-day heavy-vehicle ban in Navi Mumbai](https://www.freepressjournal.in/amp/mumbai/heavy-vehicles-banned-across-navi-mumbai-on-october-8-for-nmia-inauguration-by-pm-modi). Checked 2026-11-19. Orders change, so confirm before you fix a time.
+
+Counted in hours, a heavy truck gets 7 a day in South Mumbai and 17 in the rest of the city, or 16 if the morning ban starts at 7 am. Under an order like Thane's 2025 one it gets 13 hours. On a normal day in Navi Mumbai it gets all 24.
+
+## Is your moving truck a heavy vehicle?
+
+The news reports on the Mumbai order do not give a weight limit, so the Motor Vehicles Act is the best guide. Section 2 of the Act sorts goods vehicles by gross vehicle weight, the loaded weight printed on the registration certificate. Up to 7,500 kg is a light motor vehicle. Above 12,000 kg is a heavy goods vehicle. Anything in between is a medium goods vehicle.
+
+A 14 ft truck carrying a 2 BHK from [Thane](https://nehalogistics.com/packers-and-movers-in-thane/) to [Andheri](https://nehalogistics.com/packers-and-movers-in-andheri/) is, in most cases, well under 12,000 kg on paper. The 19 to 20 ft trucks are harder to call. Some models are registered as medium, some as heavy, and at a check post a six-wheel truck with a tall body gets stopped more often than its papers deserve. So when we plan a move into Mumbai we treat anything above 19 ft as heavy, and the driver keeps a copy of the RC in the cabin.
+
+Table: Vehicles used for house shifting and where they fall under the Motor Vehicles Act
+
+| Vehicle | Typical payload | Legal class (GVW on the RC) | Usually carries | Mumbai peak-hour order |
+| --- | --- | --- | --- | --- |
+| Mini tempo (Tata Ace) | About 750 kg | Light, far under 7,500 kg | 1 RK, a few items, a bike | Does not apply |
+| Pickup (Bolero, Dost) | 1.2 to 1.5 t | Light | 1 RK or a light 1 BHK | Does not apply |
+| 14 ft truck | 3.5 to 4 t | Light in most cases; check the RC | Most 1 BHK and 2 BHK homes | Usually does not apply |
+| 19 to 20 ft truck | 7 to 9 t | Medium or heavy, by model | 3 BHK, a 2 BHK with heavy furniture | We plan as if it applies |
+| 32 ft container, car carrier | 7 to 15 t | Heavy | Large homes, intercity moves, cars | Applies |
+
+Payloads are typical figures for each vehicle class from our vehicle planning list. The legal class comes from the gross vehicle weight on each vehicle's registration certificate, so two trucks of the same length can fall in different classes.
+
+A Tata Ace with a caged body. Mini tempos like this are light motor vehicles, so the heavy vehicle hours do not apply to them. Photo: [JUNGAL9992](https://commons.wikimedia.org/wiki/File:Tata_ACE_HT.jpg) / Wikimedia Commons, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) (cropped and resized)
+
+An Eicher truck on MH-43 plates, the Navi Mumbai (Vashi) registration series. Trucks in this class sit near the line between medium and heavy. Photo: [KARL-SEBASTIAN SCHULTE](https://commons.wikimedia.org/wiki/File:India_2013_(11799428846).jpg) / Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) (cropped and resized)
+
+Car carriers are the one case where almost every customer is affected. The open trailers that move cars between cities are heavy vehicles, so a car leaving Mumbai on a carrier through our [car transport service](https://nehalogistics.com/car-transport-services/) has to be loaded inside the open hours.
+
+## Our data: how many hours a heavy truck gets on 12 common moves
+
+To see how often the order touches a real move, we used the road dataset behind our locality pages: driving routes between the 25 localities we serve, worked out on OpenStreetMap roads with the OSRM router. That gives 300 pairs of localities. For each pair we noted which police areas the route passes through and laid the closed hours of each area on top.
+
+Of the 300 pairs, 195 (65%) have at least one end inside Mumbai city limits, so the peak-hour order applies to a heavy truck on those trips. Another 47 (16% of all pairs) start or end in South Mumbai, which in our set means CSMT and Byculla, and those get only the seven hours after midnight. Just 36 pairs (12%) stay inside Navi Mumbai, where no standing order applies. The trips that touch Mumbai are also longer: the median road distance is 30.3 km, against 23.4 km for the rest.
+
+Which truck rule applies to 300 local moves Every pair of the 25 localities we serve, grouped by the strictest police area the trip touches.
+
+- Touches South Mumbai 7 open hours for a heavy truck 47 pairs
+
+- Touches Mumbai city or suburbs 16 to 17 open hours 148 pairs
+
+- Thane belt to Navi Mumbai Open all day unless a Thane order runs 54 pairs
+
+- Inside the Thane belt only Open all day unless a Thane order runs 15 pairs
+
+- Inside Navi Mumbai only Open all day on normal days 36 pairs
+
+Source: Neha Logistics calculation, 24 Nov 2026, on OpenStreetMap road data (OSRM routing) and the police orders listed on this page. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+Twelve trips we are often asked about are below. Clear-road time is the router's figure for an empty road; we double it when planning a loaded truck.
+
+Table: Open hours for a heavy truck on 12 common moves
+
+| Move | Road km | Clear-road drive | Police areas crossed | Open hours (Mumbai order) | Open hours if a Thane order runs |
+| --- | --- | --- | --- | --- | --- |
+| [Kalyan East](https://nehalogistics.com/packers-and-movers-in-kalyan-east/) to Andheri | 48.7 | 44 min | Thane, Mumbai | 17 | 13 |
+| Thane to [Bandra](https://nehalogistics.com/packers-and-movers-in-bandra/) | 29.5 | 26 min | Thane, Mumbai | 17 | 13 |
+| [Dombivli](https://nehalogistics.com/packers-and-movers-in-dombivli/) to Thane | 22.9 | 22 min | Thane | 24 | 13 |
+| Kalyan to [Kharghar](https://nehalogistics.com/packers-and-movers-in-kharghar/) | 31.2 | 29 min | Thane, Navi Mumbai | 24 | 13 |
+| [Badlapur](https://nehalogistics.com/packers-and-movers-in-badlapur/) to Ulwe | 53.3 | 50 min | Thane, Navi Mumbai | 24 | 13 |
+| Kharghar to [Chembur](https://nehalogistics.com/packers-and-movers-in-chembur/) | 22.3 | 18 min | Navi Mumbai, Mumbai | 17 | 17 |
+| [Airoli](https://nehalogistics.com/packers-and-movers-in-airoli/) to Goregaon | 23.6 | 25 min | Navi Mumbai, Mumbai | 17 | 17 |
+| Andheri to Kharghar | 35.5 | 32 min | Mumbai, Navi Mumbai | 17 | 17 |
+| Santacruz to [Wadala](https://nehalogistics.com/packers-and-movers-in-wadala/) | 9.5 | 11 min | Mumbai | 17 | 17 |
+| Ghansoli to [Nerul](https://nehalogistics.com/packers-and-movers-in-nerul/) | 9.7 | 10 min | Navi Mumbai | 24 | 24 |
+| CSMT to [Panvel](https://nehalogistics.com/packers-and-movers-in-panvel/) | 41.4 | 40 min | South Mumbai, Mumbai, Navi Mumbai | 7 | 7 |
+| [Byculla](https://nehalogistics.com/packers-and-movers-in-byculla/) to Kalyan | 53.1 | 43 min | South Mumbai, Mumbai, Thane | 7 | 6 |
+
+Road km and clear-road minutes: Neha Logistics dataset on OpenStreetMap roads (OSRM), built 19 Nov 2026. Open hours use the 8 am start for Mumbai's morning ban; take one hour off if it starts at 7 am. They apply to heavy trucks only.
+
+A move that stays on the Navi Mumbai side, or inside the Kalyan and Dombivli belt, rarely has to think about the clock at all. A move with one end in South Mumbai leaves a heavy truck only the night, which is why South Mumbai moves usually go in light vehicles.
+
+## South Mumbai: seven hours, all of them at night
+
+A goods tempo loading on a Kalbadevi street in South Mumbai, where heavy trucks may run only from midnight to 7 am. Photo: [Udaykumar PR](https://commons.wikimedia.org/wiki/File:Kalbadevi,Mumbai_-_panoramio_(6).jpg) / Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) (cropped to leave out a watermark, resized)
+
+Kalbadevi, Girgaon, Byculla and the lanes around CSMT have old buildings, narrow streets and few goods lifts. A heavy truck may move there only from midnight to 7 am, and most housing societies will not allow loading at that hour because of the noise. So we plan South Mumbai moves by day, in light vehicles. A 2 BHK goes in a 14 ft truck, or in two trips of a smaller [tempo](https://nehalogistics.com/tempo-service-in-mumbai/) when the lane is tight.
+
+## No entry timing for heavy vehicles in Thane, Kalyan and Dombivli
+
+Our office is on Malangad Road in Kalyan East, so these are the roads we drive most. We found no standing daily ban for the Thane Police Commissionerate. The Thane Traffic Police issue temporary orders instead. The order that ran from 20 September to 2 October 2025 barred multi-axle vehicles, ten wheels and above, from 6 am to 11 am and from 5 pm to 11 pm. Its check points included Gandhari Chowk and Bapgaon in Kalyan, the Shahad bridge road, Kharwai Naka in Ambernath, the Anandnagar check naka at Kopri, the Model check post on LBS Road and Gaimukh on Ghodbunder Road.
+
+Lokmat Times also reported a peak-hour ban for vehicles with ten or more wheels on NH48 and Ghodbunder Road, five hours each morning and evening, ordered on the Mira Bhayandar side. Kalyan-Shil Road had night closures in 2026 for Metro Line 12 girder work. Moves inside [Kalyan](https://nehalogistics.com/packers-and-movers-in-kalyan/) and Dombivli mostly use 14 ft trucks, so none of this stops them, but it decides when the bigger truck goes out for a 3 BHK.
+
+## Navi Mumbai and the toll nakas
+
+Navi Mumbai has no standing daily ban that we could find. The Navi Mumbai traffic police announce bans for single days, for example 6 am to 10 pm on 8 October 2025 for the airport inauguration, and on festival and VIP days. A heavy truck going from [Kharghar](https://nehalogistics.com/packers-and-movers-in-kharghar/) or Nerul into Mumbai meets the Mumbai order at Vashi or Airoli, so the Mumbai end of the trip sets the hours.
+
+Goods vehicles also pay at the five Mumbai entry points, which cars have crossed free since October 2024. From 1 October 2026 the reported rates per trip are Rs 90 for a light commercial vehicle, Rs 180 for a truck and Rs 225 for a heavy motor vehicle.
+
+The Eastern Freeway tunnel, signed for Navi Mumbai and Thane. Heavy vehicles may not use the freeway at any hour. Photo: [Rsrikanth05](https://commons.wikimedia.org/wiki/File:Eastern-Freeway-Tunnel-South.jpg) / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) (cropped and resized)
+
+## How we plan a moving day around the closed hours
+
+Most local moves go in light vehicles and need no special timing. This plan is for the harder case: a 3 BHK from Kalyan East to Andheri in a 19 ft truck, which we treat as heavy. Packing and loading happen at home on day one. The truck leaves after 9 pm, once the Mumbai evening ban ends, and parks near the new building overnight. Unloading starts the next morning, inside the society's shifting hours.
+
+A 3 BHK move from Kalyan East to Andheri in a 19 ft truck Two days on one timeline. The top row is the Mumbai rule for heavy trucks.
+
+Mumbai heavy vehicle order
+
+8 to 11 am 5 to 9 pm
+
+Day 1 at Kalyan East: packing and loading
+
+Packing Loading
+
+Day 1 night: drive to Andheri
+
+Day 2 at Andheri: unloading and placing
+
+Unloading
+
+Source: Neha Logistics move planning, 24 Nov 2026. A planning example, not a fixed schedule. A full kitchen, a no-lift building or a long carry from the gate adds time.
+
+If a Thane order is running, the truck leaves Kalyan after 11 pm instead. A family that wants to finish in one day can split the load between two 14 ft trucks, which drive straight through the afternoon. Our [home shifting service page](https://nehalogistics.com/home-shifting-services/) shows a normal 2 BHK day hour by hour.
+
+### Before you fix the date
+
+- Ask both societies for their shifting hours and book the goods lift. Some close the gate to goods vehicles after 6 pm or on Sundays.
+
+- Tell us the floor, the lift size and the width of the gate. A light vehicle is often possible, and then the timing question goes away.
+
+- Ask the mover for the vehicle's registration class if a truck above 19 ft is planned.
+
+- Avoid Ganesh immersion days and announced VIP days, when extra truck bans are common, and check the traffic police posts the evening before.
+
+- Keep a parking spot near the gate, so the truck is not circling the block during a ban window.
+
+## Questions people ask about truck hours
+
+**Q:** What is the no entry timing for heavy vehicles in Mumbai?
+
+Since 1 February 2026, heavy vehicles may not run on Mumbai roads from 8 am to 11 am and from 5 pm to 9 pm. One report gives the morning start as 7 am. In South Mumbai they may enter only from midnight to 7 am, and the Eastern Freeway is closed to them all day. Vehicles carrying essential goods are exempt.
+
+**Q:** Does the no entry rule apply to tempos used for house shifting?
+
+Usually not. Mini tempos, pickups and most 14 ft trucks are light motor vehicles, under 7,500 kg gross weight. The order targets heavy vehicles, which the Motor Vehicles Act puts above 12,000 kg.
+
+**Q:** What is the no entry time in Thane for heavy vehicles?
+
+We found no standing daily ban there. The Thane Traffic Police issue temporary orders; the one from 20 September to 2 October 2025 barred multi-axle trucks from 6 to 11 am and 5 to 11 pm.
+
+**Q:** Can a truck enter South Mumbai in the daytime for a house shift?
+
+A heavy truck cannot; it may enter only from midnight to 7 am. A 14 ft truck or a tempo can work by day.
+
+**Q:** Is there a no entry timing for heavy vehicles in Navi Mumbai?
+
+Not on normal days, as far as we could find; the police announce bans for single event days. A truck crossing into Mumbai at Vashi or Airoli follows the Mumbai hours.
+
+How we made this guide
+
+The timings come from the news reports listed under Sources, checked on 19 November 2026 and again on the day of publishing. We could not find the Mumbai Traffic Police notice itself online, so where two reports disagree we say so. The distances and the 300-pair count come from our own routing dataset on OpenStreetMap roads. Orders change at short notice, so confirm the hours before a move. For a quote that allows for them, see our [packers and movers in Mumbai](https://nehalogistics.com/) page or [contact us](https://nehalogistics.com/contact-us/).
+
+### Photo credits
+
+- Top photo: [Andrew Thomas from Shrewsbury, UK](https://commons.wikimedia.org/wiki/File:Cargo_Truck,_Mumbai_-_India,_April_25_2014._(14070936012).jpg) / Wikimedia Commons, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) (cropped and resized).
+
+- Tata Ace mini truck: [JUNGAL9992](https://commons.wikimedia.org/wiki/File:Tata_ACE_HT.jpg) / Wikimedia Commons, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) (cropped and resized).
+
+- Eicher truck, Maharashtra: [KARL-SEBASTIAN SCHULTE](https://commons.wikimedia.org/wiki/File:India_2013_(11799428846).jpg) / Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) (cropped and resized).
+
+- Kalbadevi street, South Mumbai: [Udaykumar PR](https://commons.wikimedia.org/wiki/File:Kalbadevi,Mumbai_-_panoramio_(6).jpg) / Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) (cropped to leave out a watermark, resized).
+
+- Eastern Freeway tunnel: [Rsrikanth05](https://commons.wikimedia.org/wiki/File:Eastern-Freeway-Tunnel-South.jpg) / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) (cropped and resized).
+
+### Sources we checked
+
+- [Free Press Journal, 30 Jan 2026: heavy vehicles barred from Mumbai at peak hours from 1 February](https://www.freepressjournal.in/mumbai/mumbai-traffic-update-heavy-vehicles-banned-in-city-from-february-1-during-peak-hours-whats-allowed-whats-not)
+
+- [Lokmat Times, 30 Jan 2026: Mumbai heavy vehicle timings (reports a 7 am start)](https://www.lokmattimes.com/mumbai/mumbai-traffic-update-heavy-vehicles-banned-during-peak-hours-in-city-check-timings-a517/)
+
+- [Lokmat Times: peak-hour ban for heavy vehicles on NH48 and Ghodbunder Road](https://www.lokmattimes.com/mumbai/mumbai-traffic-update-heavy-vehicle-ban-during-peak-hours-on-nh48-and-ghodbunder-road-a525)
+
+- [Free Press Journal, 20 Sep 2025: Thane peak-hour order for multi-axle vehicles](https://www.freepressjournal.in/mumbai/thane-traffic-police-restricts-heavy-vehicles-during-peak-hours-to-ease-congestion-until-october-2-check-timings-restrictions-more)
+
+- [Free Press Journal, Oct 2025: heavy vehicles banned across Navi Mumbai on 8 October](https://www.freepressjournal.in/amp/mumbai/heavy-vehicles-banned-across-navi-mumbai-on-october-8-for-nmia-inauguration-by-pm-modi)
+
+- [Motor Vehicles Act, 1988, section 2: definitions of light, medium and heavy goods vehicles](https://lawgist.in/motor-vehicles-act-1988/2)
+
+- [OpenStreetMap contributors: road data used for our distance dataset (OSRM routing)](https://www.openstreetmap.org/copyright)
+
+## Planning a Move? Let's Make It Easy.
+
+Tell us what you are moving and where. We will share a clear, written quote before anything is booked.
+
+[Get a free quote](https://nehalogistics.com/contact-us/#quote) Call 92032 09423
 
 ---
 

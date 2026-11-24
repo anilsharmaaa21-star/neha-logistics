@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://nehalogistics.com/sitemap/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-24</lastmod>
   </url>
   <url>
     <loc>https://nehalogistics.com/services/</loc>
@@ -441,6 +441,21 @@
     <image:image><image:loc>https://nehalogistics.com/assets/img/lucknow-gomti-riverfront-path-1400.webp</image:loc></image:image>
     <image:image><image:loc>https://nehalogistics.com/assets/img/lucknow-gomti-river-bridges-1400.webp</image:loc></image:image>
     <image:image><image:loc>https://nehalogistics.com/assets/img/lucknow-raebareli-road-apartment-block-1400.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nehalogistics.com/blog/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/mumbai-container-truck-flyover-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/eastern-freeway-tunnel-mmrda-1400.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nehalogistics.com/blog/no-entry-timing-heavy-vehicles-mumbai/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/mumbai-container-truck-flyover-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/tata-ace-mini-truck-loaded-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/eicher-truck-maharashtra-highway-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/kalbadevi-street-goods-tempo-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://nehalogistics.com/assets/img/eastern-freeway-tunnel-mmrda-1400.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://nehalogistics.com/privacy-policy/</loc>

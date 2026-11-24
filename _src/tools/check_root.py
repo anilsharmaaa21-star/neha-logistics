@@ -49,10 +49,12 @@ PAGES = {
     '/terms-and-conditions/': (None, 'policy'),
     '/cancellation-refund-policy/': (None, 'policy'),
     '/disclaimer/': (None, 'policy'),
+    '/blog/no-entry-timing-heavy-vehicles-mumbai/': ('no entry timing for heavy vehicles', 'blog'),
 }
 for _city, _slug, *_ in kit.PLACES['routes']:   # route pages: /packers-and-movers-mumbai-to-{slug}/
     PAGES[kit.route_path(_slug)] = (f'mumbai to {_city.lower()}', 'route')
 MIN_W, MAX_W = 1400, 1600
+KIND_WORDS = {'blog': (1600, 1800)}   # blog posts: words of the article itself (headings, prose, lists, FAQs, captions), tables and charts not counted
 SECTIONS = False
 GENERIC_ANCHORS = {'click here', 'here', 'read more', 'learn more', 'this page', 'this link', 'more', 'link', 'page', 'see more', 'know more'}
 
@@ -102,8 +104,12 @@ def check(path, pages, shared, sent_index):
 
     total = len(words(strip(main)))
     prose = strip(main, prose_only=True)
-    if not MIN_W <= total <= MAX_W:
-        err.append(f'{total} words in <main> (target {MIN_W} to {MAX_W})')
+    lo, hi = KIND_WORDS.get(kind, (MIN_W, MAX_W))
+    if kind == 'blog':
+        art = re.search(r'<article\b.*?</article>', main, re.S)
+        total = len(words(strip(art.group(0) if art else main, prose_only=True)))
+    if not lo <= total <= hi:
+        err.append(f'{total} words in <main> (target {lo} to {hi})')
 
     title = html.unescape(re.search(r'<title>(.*?)</title>', page).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', page).group(1))

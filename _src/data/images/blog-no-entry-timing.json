@@ -1,0 +1,78 @@
+{
+ "_note": "Photos for /blog/no-entry-timing-heavy-vehicles-mumbai/. All from Wikimedia Commons, fetched with _src/tools/photos.py on 24 Nov 2026. Do not edit author or licence text.",
+ "mumbai-container-truck-flyover": {
+  "alt": "A container truck with a blue cab turning on a Mumbai road under a flyover, with a red BEST bus and a taxi nearby",
+  "caption": "A container truck under a Mumbai flyover. Trucks this size are the ones the peak-hour order keeps off city roads.",
+  "credit_label": "Container truck, Mumbai",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Andrew Thomas from Shrewsbury, UK",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cargo_Truck,_Mumbai_-_India,_April_25_2014._(14070936012).jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "kalbadevi-street-goods-tempo": {
+  "alt": "A small goods tempo with its rear open, a worker standing among sacks, parked on a narrow Kalbadevi street lined with old balconied buildings",
+  "caption": "A goods tempo loading on a Kalbadevi street in South Mumbai, where heavy trucks may run only from midnight to 7 am.",
+  "credit_label": "Kalbadevi street, South Mumbai",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Udaykumar PR",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kalbadevi,Mumbai_-_panoramio_(6).jpg",
+   "changes": "cropped to leave out a watermark, resized"
+  }
+ },
+ "eastern-freeway-tunnel-mmrda": {
+  "alt": "Twin tunnel mouths on Mumbai's Eastern Freeway with an MMRDA sign above them and a few cars on the concrete road",
+  "caption": "The Eastern Freeway tunnel, signed for Navi Mumbai and Thane. Heavy vehicles may not use the freeway at any hour.",
+  "credit_label": "Eastern Freeway tunnel",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "Rsrikanth05",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eastern-Freeway-Tunnel-South.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "tata-ace-mini-truck-loaded": {
+  "alt": "A white Tata Ace mini truck with a high caged cargo body parked on a tiled forecourt beside a house",
+  "caption": "A Tata Ace with a caged body. Mini tempos like this are light motor vehicles, so the heavy vehicle hours do not apply to them.",
+  "credit_label": "Tata Ace mini truck",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "JUNGAL9992",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tata_ACE_HT.jpg",
+   "changes": "cropped and resized"
+  }
+ },
+ "eicher-truck-maharashtra-highway": {
+  "alt": "Rear view of an orange Eicher goods truck with a black tarpaulin and MH-43 number plates on a highway with green hills",
+  "caption": "An Eicher truck on MH-43 plates, the Navi Mumbai (Vashi) registration series. Trucks in this class sit near the line between medium and heavy.",
+  "credit_label": "Eicher truck, Maharashtra",
+  "width": 1400,
+  "height": 933,
+  "credit": {
+   "author": "KARL-SEBASTIAN SCHULTE",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:India_2013_(11799428846).jpg",
+   "changes": "cropped and resized"
+  }
+ }
+}

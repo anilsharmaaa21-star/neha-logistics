@@ -26,7 +26,7 @@ ROOT = SRC.parent
 SITE = 'https://nehalogistics.com'
 LASTMOD = SRC / 'data' / 'lastmod.json'
 OG_DIR = ROOT / 'assets' / 'og'
-GROUP_ORDER = ['Main pages', 'Company', 'Services', 'Areas we serve', 'Intercity routes', 'Policies', 'Other pages']
+GROUP_ORDER = ['Main pages', 'Company', 'Services', 'Areas we serve', 'Intercity routes', 'Blog', 'Policies', 'Other pages']
 
 
 def write_if_changed(path, text):
@@ -167,7 +167,7 @@ def llms_txt(pages):
            '- Payment by cash, UPI or bank transfer. Bookings seven days a week.',
            '- Not to be confused with other businesses using the name "Neha Logistics" elsewhere in India.', '']
     labels = {'Main pages': 'Main pages', 'Company': 'About and contact', 'Services': 'Services',
-              'Areas we serve': 'Areas served (Mumbai, Navi Mumbai, Thane, Kalyan)', 'Intercity routes': 'House shifting from Mumbai to other cities',
+              'Areas we serve': 'Areas served (Mumbai, Navi Mumbai, Thane, Kalyan)', 'Intercity routes': 'House shifting from Mumbai to other cities', 'Blog': 'Moving guides (blog)',
               'Policies': 'Policies', 'Other pages': 'Other pages'}
     for g in sorted(groups, key=lambda k: GROUP_ORDER.index(k) if k in GROUP_ORDER else 99):
         if g == 'Policies':

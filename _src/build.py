@@ -91,7 +91,7 @@ BASE = """<!doctype html>
 <meta name="geo.placename" content="Kalyan, Maharashtra">
 
 <!-- Open Graph / social -->
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{og_type}}">
 <meta property="og:locale" content="en_IN">
 <meta property="og:site_name" content="Neha Logistics">
 <meta property="og:title" content="{{og_title}}">
@@ -269,6 +269,18 @@ def schema_for(meta):
     if not meta.get('images'):
         # credited stock photos and AI illustrations on root pages (data/images.json)
         graph += kit.image_schema(meta['_content'])
+    art = meta.get('article')
+    if art:
+        # blog posts: a BlogPosting that points at the page, the business as author and publisher
+        graph.append({
+            "@type": "BlogPosting", "@id": url + "#article", "headline": art['headline'], "description": meta['description'],
+            "datePublished": art['published'], "dateModified": meta['updated'], "inLanguage": "en-IN",
+            "mainEntityOfPage": {"@id": url + "#webpage"}, "image": page["primaryImageOfPage"],
+            "author": {"@type": "Organization", "@id": SITE + "/#business", "name": "Neha Logistics", "url": SITE + "/about-us/"},
+            "publisher": {"@id": SITE + "/#business"}, "articleSection": art.get('section', 'Moving guides'),
+            "keywords": ', '.join(art.get('keywords', [])),
+            "wordCount": len(strip_tags(meta["_content"]).split())
+        })
     faqs = faq_items(meta['_content'])
     if faqs and meta['page_type'] == 'FAQPage':
         page["mainEntity"] = faqs          # the page itself is the FAQPage: one FAQPage only
@@ -283,7 +295,7 @@ def sitemap_list(pages):
         if 'noindex' in p['robots'] or p.get('sitemap_hide'):
             continue
         groups.setdefault(p.get('sitemap_group', 'Other pages'), []).append(p)
-    order = ['Main pages', 'Company', 'Policies', 'Services', 'Areas we serve', 'Intercity routes', 'Other pages']
+    order = ['Main pages', 'Company', 'Policies', 'Services', 'Areas we serve', 'Intercity routes', 'Blog', 'Other pages']
     out = ['<div class="sitemap-grid">']
     for g in sorted(groups, key=lambda k: order.index(k) if k in order else 99):
         out.append(f'<div class="sitemap-group rv"><h2>{esc(g)}</h2><ul>')
@@ -358,6 +370,7 @@ def build(write=True):
             '{{title}}': esc(p['title']),
             '{{description}}': esc(p['description']),
             '{{og_title}}': esc(p['og_title']),
+            '{{og_type}}': 'article' if p.get('article') else 'website',
             '{{og_image}}': og_url,
             '{{og_image_alt}}': esc(og_alt),
             '{{canonical}}': SITE + p['path'],
