@@ -1,0 +1,15 @@
+{
+  "name": "neha-logistics-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neha Logistics website: static HTML pages with a small Node.js server for Hostinger",
+  "main": "server.js",
+  "scripts": {
+    "build": "node _src/deploy/build-dist.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

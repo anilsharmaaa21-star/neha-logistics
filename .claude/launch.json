@@ -6,6 +6,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "5520", "--bind", "127.0.0.1"],
       "port": 5520
+    },
+    {
+      "name": "neha-node",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server.js", "5521"],
+      "port": 5521
     }
   ]
 }
